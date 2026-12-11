@@ -1,18 +1,80 @@
 <?php /* #?ini charset="utf-8"?
 
+# slash (design slashnews): the special folders ask, show, past, comments, lists, legal and the credits page
+# match their objects in the starter content (slash_scratch_content.php sets the ids).
+
+[full_folder_about_credit_information]
+Source=node/view/full.tpl
+MatchFile=full/credit.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1534
+
+[line_folder_about_credit_information]
+Source=node/view/line.tpl
+MatchFile=line/credit.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1534
+
+[full_lists]
+Source=node/view/full.tpl
+MatchFile=full/lists.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1532
+
+[full_ask_hnd]
+Source=node/view/full.tpl
+MatchFile=full/ask.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1528
+
+[full_show_hnd]
+Source=node/view/full.tpl
+MatchFile=full/show.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1529
+
+[full_comments]
+Source=node/view/full.tpl
+MatchFile=full/comments.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1531
+
+[full_legal]
+Source=node/view/full.tpl
+MatchFile=full/legal.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1533
+
+[full_past]
+Source=node/view/full.tpl
+MatchFile=full/past.tpl
+Subdir=templates
+Match[class_identifier]=folder
+Match[object]=1530
+
+[line_bug_report_form]
+Source=node/view/line.tpl
+MatchFile=line/bug_report_form.tpl
+Subdir=templates
+Match[class_identifier]=bug_report_form
+
+
+
+
+###
+
 [full_user_diggs]
 Source=node/view/full.tpl
 MatchFile=full/user_diggs.tpl
 Subdir=templates
 Match[class_identifier]=folder
-Match[parent_class_identifier]=user
-
-# A member's own category (url .../submitted): the stories the member submitted, by owner
-[full_user_submitted]
-Source=node/view/full.tpl
-MatchFile=full/user_submitted.tpl
-Subdir=templates
-Match[class_identifier]=category
 Match[parent_class_identifier]=user
 
 [full_user]
@@ -49,10 +111,9 @@ MatchFile=full/bug_report_form.tpl
 Subdir=templates
 Match[class_identifier]=bug_report_form
 
-# /c: the category cards (owner request 2026-12-09); was full/category.tpl
 [full_category_root_folder]
 Source=node/view/full.tpl
-MatchFile=full/category_index.tpl
+MatchFile=full/category.tpl
 Subdir=templates
 Match[class_identifier]=folder
 Match[object]=721

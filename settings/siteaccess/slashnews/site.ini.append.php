@@ -18,18 +18,18 @@ EmailReceiver=info@example.invalid
 SessionNamePerSiteAccess=disabled
 
 [SiteSettings]
-SiteName=diggClone
-SiteURL=clone.digg.one
+SiteName=slash
+SiteURL=demo.slashnews.earth
 LoginPage=embedded
-AdditionalLoginFormActionURL=https://edit.clone.digg.one/user/login
-SiteDescription=diggClone is a community news site: members submit stories, digg the ones they like and discuss them.
+AdditionalLoginFormActionURL=https://edit.demo.slashnews.earth/user/login
+SiteDescription=slash is a social news site: members submit stories, vote them up and discuss them.
 RootNodeDepth=2
 IndexPage=/content/view/full/707
 DefaultPage=/content/view/full/707
-MetaDataArray[author]=diggClone
-MetaDataArray[copyright]=diggClone
-MetaDataArray[description]=diggClone is a community news site: members submit stories, digg the ones they like and discuss them.
-MetaDataArray[keywords]=diggClone, social news, community, stories, voting, news
+MetaDataArray[author]=slash
+MetaDataArray[copyright]=slash
+MetaDataArray[description]=slash is a social news site: members submit stories, vote them up and discuss them.
+MetaDataArray[keywords]=slash, social news, community, stories, voting, news
 
 [UserSettings]
 RegistrationEmail=info@example.invalid
@@ -38,10 +38,10 @@ RegistrationEmail=info@example.invalid
 CheckValidity=false
 RequireUserLogin=false
 RelatedSiteAccessList[]
-RelatedSiteAccessList[]=clone
+RelatedSiteAccessList[]=slashnews
 RelatedSiteAccessList[]=edit
 ShowHiddenNodes=false
-PathPrefix=digg
+PathPrefix=slash
 PathPrefixExclude[]
 PathPrefixExclude[]=media
 PathPrefixExclude[]=users
@@ -51,8 +51,9 @@ TranslationList=
 StaticCache=disabled
 
 [DesignSettings]
-SiteDesign=digg
+SiteDesign=slashnews
 AdditionalSiteDesignList[]
+AdditionalSiteDesignList[]=digg
 AdditionalSiteDesignList[]=digg_account
 AdditionalSiteDesignList[]=ezwebin
 AdditionalSiteDesignList[]=standard

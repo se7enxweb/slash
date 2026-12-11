@@ -3,30 +3,30 @@
 # your password never reaches a commit), keep the block of your database engine and fill in your own values.
 # The matching starter database is in dba/ (README.md, "Installation").
 
-# PostgreSQL (recommended; dba/diggclone.postgresql.sql)
+# PostgreSQL (recommended; dba/slash.postgresql.sql)
 [DatabaseSettings]
 DatabaseImplementation=ezpostgresql
 Server=localhost
 Port=5432
-User=diggclone
+User=slash
 Password=
-Database=diggclone
+Database=slash
 Charset=utf8
 Socket=disabled
 
-# MariaDB or MySQL (dba/diggclone.mysql.sql): use this block instead of the one above
+# MariaDB or MySQL (dba/slash.mysql.sql): use this block instead of the one above
 #[DatabaseSettings]
 #DatabaseImplementation=ezmysqli
 #Server=localhost
 #Port=3306
-#User=diggclone
+#User=slash
 #Password=
-#Database=diggclone
+#Database=slash
 #Charset=utf8mb4
 #Socket=disabled
 
-# SQLite 3 for a quick local try (dba/diggclone.sqlite copied to var/storage/sqlite3/diggclone.sqlite; a name
+# SQLite 3 for a quick local try (dba/slash.sqlite copied to var/storage/sqlite3/slash.sqlite; a name
 # without a slash is a file in var/storage/sqlite3/): use this block instead
 #[DatabaseSettings]
 #DatabaseImplementation=sqlite3
-#Database=diggclone.sqlite
+#Database=slash.sqlite

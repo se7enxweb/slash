@@ -218,4 +218,4 @@ expect GET /rs/stats/overview from 127.0.0.1 answered                 # from the
 #set         error-page 404 errors/4xx.html
 
 # --- this site (install-site.sh, 20261125) ---
-include     exponential-admin-host.rules                       # the admin on edit.clone.digg.one, last
+include     exponential-admin-host.rules                       # the admin on edit.demo.slashnews.earth, last

@@ -1,25 +1,21 @@
 {
-    "name": "se7enxweb/clone.digg.one",
-    "description": "diggClone: the complete social news website behind digg.one (submit, digg, upcoming and popular stories, categories, spy, feeds, top users, members, moderation, a REST API for bots) on Exponential 6.0.15, the same design and extensions as digg.one. Install it turnkey with composer create-project, import the included database and go live.",
-    "homepage": "https://clone.digg.one",
+    "name": "se7enxweb/slash",
+    "description": "slash: the complete social news website behind slashnews.earth (submit, vote, discuss, ask and show, categories, feeds, top users, members, moderation, quotes) on Exponential 6.0.15 and the diggClone engine. Install it with composer create-project, import the included database (PostgreSQL, MariaDB/MySQL or SQLite) and go live.",
+    "homepage": "https://project.slashnews.earth",
     "license": "GPL-2.0-or-later",
     "type": "project",
     "keywords": [
-        "digg",
-        "diggclone",
+        "slash",
+        "slashnews",
         "social news",
         "news aggregator",
         "voting",
+        "diggclone",
         "exponential",
         "cms",
         "php"
     ],
     "authors": [
-        {
-            "name": "Exponential Foundation",
-            "homepage": "https://foundation.exponential.earth",
-            "role": "Copyright holder (Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.)"
-        },
         {
             "name": "7x",
             "email": "info@se7enx.com",
@@ -28,9 +24,9 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/se7enxweb/clone.digg.one/issues",
-        "source": "https://github.com/se7enxweb/clone.digg.one",
-        "docs": "https://doc.exponential.earth"
+        "issues": "https://github.com/se7enxweb/slash/issues",
+        "source": "https://github.com/se7enxweb/slash",
+        "docs": "https://project.slashnews.earth"
     },
     "suggest": {
         "php-64bit": "For support of more than 30 languages, a 64bit php installation on all involved prod/dev machines is required",
@@ -142,8 +138,10 @@
         "se7enxweb/sevenx_smarty": "~1.0.0",
         "se7enxweb/sevenx-themes-react": "~0.0.1.7",
         "symfony/notifier": "^5.4 || ^6.4 || ^7.4 || ^8.0",
-        "se7enxweb/sevenx_digg": "^1.1.8",
-        "se7enxweb/sevenx_diggclone": "^1.1.33"
+        "se7enxweb/sevenx_digg": "^1.1.9",
+        "se7enxweb/sevenx_diggclone": "^1.1.33",
+        "se7enxweb/sevenx_slash": "dev-main",
+        "se7enxweb/sevenx_themes_slash": "dev-main"
     },
     "replace": {
         "se7enxweb/ezpublish": "6.0.15",
@@ -174,7 +172,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.9.x-dev"
+            "dev-main": "0.0.x-dev"
         },
         "symfony-app-dir": "app",
         "symfony-bin-dir": "bin",

@@ -18,7 +18,7 @@ expect GET https://www.example.org/admin/content/view/full/2   404 by EXP-SYSVIE
 # The layout editor (Exponential Layouts) saves with PUT and PATCH and discards a draft with DELETE.
 method      GET HEAD POST OPTIONS PUT PATCH DELETE
 
-site edit.clone.digg.one {
+site edit.demo.slashnews.earth {
   [EXP-AH-SYS]    unblock [EXP-SYSVIEW] [EXP-MODULES]         # the admin uses system URLs (/content/view/full/2) and its modules
   expect GET /content/view/full/2 with pass          answered
   expect GET /class/grouplist with pass               answered

@@ -5,7 +5,7 @@ EmailReceiver=info@example.invalid
 
 [SiteSettings]
 SiteName=DiggClone : Web Editor
-SiteURL=edit.clone.digg.one
+SiteURL=edit.demo.slashnews.earth
 DefaultPage=content/dashboard
 LoginPage=custom
 

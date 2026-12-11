@@ -19,6 +19,8 @@ ActiveExtensions[]=powercontent
 ActiveExtensions[]=ezownerchange
 ActiveExtensions[]=sevenx_digg
 ActiveExtensions[]=sevenx_diggclone
+ActiveExtensions[]=sevenx_slash
+ActiveExtensions[]=sevenx_themes_slash
 ActiveExtensions[]=ezpm
 ActiveExtensions[]=jvembedtag
 ActiveExtensions[]=ezjscore
@@ -71,9 +73,9 @@ LogoutRedirect=/
 VerifyUserType=
 
 [SiteSettings]
-DefaultAccess=clone
+DefaultAccess=slashnews
 SiteList[]
-SiteList[]=clone
+SiteList[]=slashnews
 SiteList[]=edit
 #RootNodeDepth=1
 
@@ -81,12 +83,12 @@ SiteList[]=edit
 ForceVirtualHost=true
 CheckValidity=false
 AvailableSiteAccessList[]
-AvailableSiteAccessList[]=clone
+AvailableSiteAccessList[]=slashnews
 AvailableSiteAccessList[]=edit
 MatchOrder=host
 HostMatchMapItems[]
-HostMatchMapItems[]=clone.digg.one;clone
-HostMatchMapItems[]=edit.clone.digg.one;edit
+HostMatchMapItems[]=demo.slashnews.earth;slashnews
+HostMatchMapItems[]=edit.demo.slashnews.earth;edit
 
 [DesignSettings]
 DesignLocationCache=enabled

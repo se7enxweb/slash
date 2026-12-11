@@ -17,7 +17,6 @@ FrontendCSSFileList[]=digg_widgets.css
 # full/category_index.tpl, parts/digg_category_card.tpl)
 FrontendCSSFileList[]=digg_category_cards.css
 # light and dark mode of the pages made ready for it, and the header switch (digg_theme.css)
-FrontendCSSFileList[]=digg_theme.css
 [JavaScriptSettings]
 # JavaScriptList[]=insertmedia.js
 # a link with data-digg-lightbox opens its image over the page (design digg_account)

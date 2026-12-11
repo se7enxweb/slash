@@ -16,7 +16,7 @@ EmailReceiver=info@example.invalid
 
 [SiteSettings]
 SiteName=diggClone : Web Editor
-SiteURL=edit.clone.digg.one
+SiteURL=edit.demo.slashnews.earth
 DefaultPage=content/dashboard
 LoginPage=custom
 
@@ -27,7 +27,7 @@ RegistrationEmail=info@example.invalid
 RequireUserLogin=true
 RelatedSiteAccessList[]
 RelatedSiteAccessList[]=edit
-RelatedSiteAccessList[]=clone
+RelatedSiteAccessList[]=slashnews
 ShowHiddenNodes=true
 ForceVirtualHost=true
 
@@ -45,7 +45,7 @@ ContentObjectLocale=eng-US
 ShowUntranslatedObjects=enabled
 SiteLanguageList[]=eng-US
 TextTranslation=enabled
-TranslationSA[clone]=English (United States)
+TranslationSA[slashnews]=English (United States)
 
 [FileSettings]
 VarDir=var/site
