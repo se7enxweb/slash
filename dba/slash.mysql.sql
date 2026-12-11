@@ -4755,7 +4755,7 @@ INSERT INTO `ezcontentobject` VALUES
 (48,2,736,2,3,1796965800,'security',14,1727011720,'c4ddb1599a77f126231ff50cdd8ec4df',1,1),
 (48,2,737,2,3,1796965800,'software',14,1727011774,'d5ba65a46fe8024072cc0fd2291dfe39',1,1),
 (48,2,738,2,3,1796965800,'technology',14,1727011797,'f8423ff4fbc7326799913d4601eda78f',1,1),
-(48,11,756,2,3,1796968106,'stories',14,1727169747,'7b950134371fabdea4b46cf806f94c0d',1,1),
+(48,12,756,2,3,1797017097,'stories',14,1727169747,'7b950134371fabdea4b46cf806f94c0d',1,1),
 (48,6,757,2,3,1796972323,'top users',14,1727170627,'e23f388c03c41b8f9c31fee09eeb3d3f',1,1),
 (48,6,758,2,3,1796972323,'top stories',14,1727170747,'db0125873816dc5fc3b29a4f42b4f9aa',1,1),
 (1,1,759,2,3,1727171756,'Websites',14,1727171756,'25e1216c9e99a88fdd22dfb47102aca6',1,1),
@@ -5469,12 +5469,19 @@ INSERT INTO `ezcontentobject_attribute` VALUES
 (0,391,738,0,NULL,'','ezkeyword',7250,'eng-US',3,0,'',2),
 (0,392,738,0,NULL,'','ezdatetime',7251,'eng-US',3,0,'',2),
 (0,386,756,0,NULL,'stories','ezstring',7427,'eng-US',3,0,'stories',11),
+(0,386,756,0,NULL,'stories','ezstring',7427,'eng-US',3,0,'stories',12),
 (0,387,756,0,NULL,'','ezstring',7428,'eng-US',3,0,'',11),
+(0,387,756,0,NULL,'','ezstring',7428,'eng-US',3,0,'',12),
 (0,388,756,0,1045487555,'<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<section xmlns:image=\"http://ez.no/namespaces/ezpublish3/image/\" xmlns:xhtml=\"http://ez.no/namespaces/ezpublish3/xhtml/\" xmlns:custom=\"http://ez.no/namespaces/ezpublish3/custom/\"><paragraph><strong>Welcome!</strong> This is a community news site where members submit stories, digg the ones they like and talk about them in the comments: the members, not an editor, decide what rises to the top. <link url_id=\"117\">Join</link>, pick a <link url_id=\"158\">category</link> and share your first story, or read <link url_id=\"161\">how this site works</link>.</paragraph></section>\n','ezxmltext',7429,'eng-US',3,0,'',11),
+(0,388,756,0,1045487555,'<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<section xmlns:image=\"http://ez.no/namespaces/ezpublish3/image/\" xmlns:xhtml=\"http://ez.no/namespaces/ezpublish3/xhtml/\" xmlns:custom=\"http://ez.no/namespaces/ezpublish3/custom/\"><paragraph><strong>Welcome!</strong> This is a community news site where members submit stories, vote up the ones they like and talk about them in the comments: the members, not an editor, decide what rises to the top. <link url_id=\"117\">Join</link>, pick a <link url_id=\"158\">category</link> and share your first story, or read <link url_id=\"161\">how this site works</link>.</paragraph></section>\n','ezxmltext',7429,'eng-US',3,0,'',12),
 (0,389,756,0,1045487555,'','ezxmltext',7430,'eng-US',3,0,'',11),
+(0,389,756,0,1045487555,'','ezxmltext',7430,'eng-US',3,0,'',12),
 (7431,390,756,0,1,'','ezboolean',7431,'eng-US',3,1,'',11),
+(7431,390,756,0,1,'','ezboolean',7431,'eng-US',3,1,'',12),
 (0,391,756,0,NULL,'','ezkeyword',7432,'eng-US',3,0,'',11),
+(0,391,756,0,NULL,'','ezkeyword',7432,'eng-US',3,0,'',12),
 (0,392,756,0,NULL,'','ezdatetime',7433,'eng-US',3,0,'',11),
+(0,392,756,0,NULL,'','ezdatetime',7433,'eng-US',3,0,'',12),
 (0,386,757,0,NULL,'top users','ezstring',7434,'eng-US',3,0,'top users',6),
 (0,387,757,0,NULL,'','ezstring',7435,'eng-US',3,0,'',6),
 (0,388,757,0,1045487555,'<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<section xmlns:image=\"http://ez.no/namespaces/ezpublish3/image/\" xmlns:xhtml=\"http://ez.no/namespaces/ezpublish3/xhtml/\" xmlns:custom=\"http://ez.no/namespaces/ezpublish3/custom/\"><paragraph xmlns:tmp=\"http://ez.no/namespaces/ezpublish3/temporary/\">This page is in development. We are taking care to ensure an interesting page of (paginated) user activity on the site (diggs, stories, comments).</paragraph></section>\n','ezxmltext',7436,'eng-US',3,0,'',6),
@@ -5551,6 +5558,7 @@ INSERT INTO `ezcontentobject_attribute` VALUES
 (0,395,737,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8432,'eng-US',3,0,'',2),
 (0,395,738,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8433,'eng-US',3,0,'',2),
 (0,395,756,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8434,'eng-US',3,0,'',11),
+(0,395,756,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8434,'eng-US',3,0,'',12),
 (0,395,757,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8435,'eng-US',3,0,'',6),
 (0,395,758,0,0,'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n','xrowmetadata',8436,'eng-US',3,0,'',6),
 (0,396,864,0,NULL,'bug report','ezstring',8485,'eng-US',2,0,'bug report',4),
@@ -7950,7 +7958,7 @@ CREATE TABLE `ezcontentobject_link` (
   PRIMARY KEY (`id`),
   KEY `ezco_link_from` (`from_contentobject_id`,`from_contentobject_version`,`contentclassattribute_id`),
   KEY `ezco_link_to_co_id` (`to_contentobject_id`)
-) ENGINE=InnoDB AUTO_INCREMENT=333 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=334 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -7971,7 +7979,8 @@ INSERT INTO `ezcontentobject_link` VALUES
 (0,1363,4,329,2,1507),
 (0,1363,4,330,2,1508),
 (0,1363,4,331,2,1509),
-(0,1363,4,332,2,1510);
+(0,1363,4,332,2,1510),
+(0,756,12,333,4,721);
 /*!40000 ALTER TABLE `ezcontentobject_link` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -8092,6 +8101,7 @@ INSERT INTO `ezcontentobject_name` VALUES
 ('eng-US',2,737,3,'software','eng-US'),
 ('eng-US',2,738,3,'technology','eng-US'),
 ('eng-US',11,756,3,'stories','eng-US'),
+('eng-US',12,756,3,'stories','eng-US'),
 ('eng-US',6,757,3,'top users','eng-US'),
 ('eng-US',6,758,3,'top stories','eng-US'),
 ('eng-US',1,759,3,'Websites','eng-US'),
@@ -8505,8 +8515,8 @@ CREATE TABLE `ezcontentobject_tree` (
 LOCK TABLES `ezcontentobject_tree` WRITE;
 /*!40000 ALTER TABLE `ezcontentobject_tree` DISABLE KEYS */;
 INSERT INTO `ezcontentobject_tree` VALUES
-(0,1,1,0,0,0,1,1797013267,1,1,'','/1/',0,'629709ba256fe317c3ddcee35453a96a',1,1),
-(759,1,1,1,0,0,2,1797013267,2,1,'','/1/2/',0,'f3e90596361e31d496d4026eb624c983',8,0),
+(0,1,1,0,0,0,1,1797017097,1,1,'','/1/',0,'629709ba256fe317c3ddcee35453a96a',1,1),
+(759,1,1,1,0,0,2,1797017097,2,1,'','/1/2/',0,'f3e90596361e31d496d4026eb624c983',8,0),
 (4,1,2,1,0,0,5,1797013083,5,1,'users','/1/5/',0,'3f6d92f8044aed134f32153517850f5a',1,1),
 (11,1,3,2,0,0,12,1797013083,12,5,'users/members','/1/5/12/',0,'602dcf84765e56b7f999eaafd3821dd3',1,1),
 (12,1,1,2,0,0,13,1796966822,13,5,'users/administrator-users','/1/5/13/',0,'769380b7aa94541679167eab817ca893',1,1),
@@ -8564,10 +8574,10 @@ INSERT INTO `ezcontentobject_tree` VALUES
 (736,1,2,4,0,0,702,1797013087,702,687,'slash/c/security','/1/2/710/687/702/',2300,'864b8dc3dd72190cdeed8fbccd6dc784',1,1),
 (737,1,2,4,0,0,703,1797013095,703,687,'slash/c/software','/1/2/710/687/703/',2100,'c9bba88b63a5776b6b5dfb4e79c939dd',1,1),
 (738,1,2,4,0,0,704,1797013094,704,687,'slash/c/technology','/1/2/710/687/704/',1700,'54df0b71ec028314418a058beadc92f0',1,1),
-(756,1,11,3,0,0,707,1796968106,707,710,'slash/stories','/1/2/710/707/',20000,'38686710c93d6c0ddc6b6a345c85bef9',1,1),
+(756,1,12,3,0,0,707,1797017097,707,710,'slash/stories','/1/2/710/707/',20000,'38686710c93d6c0ddc6b6a345c85bef9',1,1),
 (757,1,6,4,0,0,708,1796972323,708,807,'slash/tools/top-users','/1/2/710/807/708/',1990,'f106e5f0cc3eea3e75b42c58477f2830',1,1),
 (758,1,6,4,0,0,709,1796972323,709,807,'slash/tools/top-stories','/1/2/710/807/709/',1980,'29dd26ffd1db10e2ba0756a6465d5cd7',1,1),
-(242,1,15,2,0,0,710,1797013267,710,2,'slash','/1/2/710/',0,'1df6de7fbc5693808df13d5ab350bcc9',8,0),
+(242,1,15,2,0,0,710,1797017097,710,2,'slash','/1/2/710/',0,'1df6de7fbc5693808df13d5ab350bcc9',8,0),
 (864,1,4,4,0,0,805,1796967301,805,94,'slash/contact/bug-report','/1/2/710/94/805/',0,'78cc7740de6118581bb606f57f835425',1,1),
 (871,1,6,3,0,0,807,1796972323,807,710,'slash/tools','/1/2/710/807/',9989,'cdf4080e04a31f98f9bb2ec038735779',1,1),
 (1270,1,1,4,0,0,893,1796972206,893,687,'slash/c/diggclone','/1/2/710/687/893/',7700,'e0cc3a1f8cdf4a8e47842fe5e8d7f52f',1,1),
@@ -8912,7 +8922,7 @@ CREATE TABLE `ezcontentobject_version` (
   KEY `ezcobj_version_status` (`status`),
   KEY `idx_object_version_objver` (`contentobject_id`,`version`),
   KEY `ezcontobj_version_obj_status` (`contentobject_id`,`status`)
-) ENGINE=InnoDB AUTO_INCREMENT=2323 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=2324 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -9202,7 +9212,7 @@ INSERT INTO `ezcontentobject_version` VALUES
 (1356,1796968102,14,2182,2,3,1796968102,1,0,2,0),
 (1365,1796968105,14,2192,2,3,1796968105,1,0,2,0),
 (1366,1796968105,14,2193,2,3,1796968105,1,0,2,0),
-(756,1796968106,14,2195,2,3,1796968106,1,0,11,0),
+(756,1796968106,14,2195,2,3,1796968106,3,0,11,0),
 (280,1796968106,14,2196,2,3,1796968106,1,0,10,0),
 (242,1796968106,14,2197,2,3,1796968106,3,0,14,0),
 (1507,1796970246,14,2209,2,3,1796970246,1,0,1,0),
@@ -9301,7 +9311,8 @@ INSERT INTO `ezcontentobject_version` VALUES
 (1584,1797013096,14,2319,2,3,1797013096,1,0,1,0),
 (1585,1797013096,14,2320,2,3,1797013096,1,0,1,0),
 (1586,1797013096,14,2321,2,3,1797013096,1,0,1,0),
-(1587,1797013096,14,2322,2,3,1797013096,1,0,1,0);
+(1587,1797013096,14,2322,2,3,1797013096,1,0,1,0),
+(756,1797017096,14,2323,2,3,1797017097,1,0,12,0);
 /*!40000 ALTER TABLE `ezcontentobject_version` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -11667,7 +11678,7 @@ CREATE TABLE `eznode_assignment` (
   KEY `eznode_assignment_coid_cov` (`contentobject_id`,`contentobject_version`),
   KEY `eznode_assignment_is_main` (`is_main`),
   KEY `eznode_assignment_parent_node` (`parent_node`)
-) ENGINE=InnoDB AUTO_INCREMENT=1885 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=1886 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -12056,7 +12067,8 @@ INSERT INTO `eznode_assignment` VALUES
 (1584,1,0,1881,1,2,1138,'3a831561de380c105081fb71668d93b8','0',1,1,0,0),
 (1585,1,0,1882,1,2,1138,'5457a02aabd7ccb88cbc91972f24f2b8','0',1,1,0,0),
 (1586,1,0,1883,1,2,1138,'f925d0b78e5affc4db1a5a1aa3cb6658','0',1,1,0,0),
-(1587,1,0,1884,1,2,1138,'dddaafe06e97349c10a3ffa194da96b4','0',1,1,0,0);
+(1587,1,0,1884,1,2,1138,'dddaafe06e97349c10a3ffa194da96b4','0',1,1,0,0),
+(756,12,-1,1885,1,2,710,'38686710c93d6c0ddc6b6a345c85bef9','0',1,1,0,0);
 /*!40000 ALTER TABLE `eznode_assignment` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -12133,7 +12145,7 @@ CREATE TABLE `eznotificationevent` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `status` int(11) NOT NULL DEFAULT 0,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=1195 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=1196 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -14121,7 +14133,7 @@ CREATE TABLE `ezsearch_object_word_link` (
   KEY `ezsearch_object_word_link_integer_value` (`integer_value`),
   KEY `ezsearch_object_word_link_object` (`contentobject_id`),
   KEY `ezsearch_object_word_link_word` (`word_id`)
-) ENGINE=InnoDB AUTO_INCREMENT=129744 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=129795 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -14551,56 +14563,6 @@ INSERT INTO `ezsearch_object_word_link` VALUES
 (386,48,736,0,119738,'name',0,0,0,0,1727011720,1,12776),
 (386,48,737,0,119739,'name',0,0,0,0,1727011774,1,12645),
 (386,48,738,0,119740,'name',0,0,0,0,1727011797,1,12777),
-(386,48,756,0,119741,'name',0,12655,0,0,1727169747,1,12586),
-(388,48,756,0,119742,'short_description',0,12667,1,12586,1727169747,1,12655),
-(388,48,756,0,119743,'short_description',0,12718,2,12655,1727169747,1,12667),
-(388,48,756,0,119744,'short_description',0,12580,3,12667,1727169747,1,12718),
-(388,48,756,0,119745,'short_description',0,12581,4,12718,1727169747,1,12580),
-(388,48,756,0,119746,'short_description',0,12582,5,12580,1727169747,1,12581),
-(388,48,756,0,119747,'short_description',0,12583,6,12581,1727169747,1,12582),
-(388,48,756,0,119748,'short_description',0,12584,7,12582,1727169747,1,12583),
-(388,48,756,0,119749,'short_description',0,12562,8,12583,1727169747,1,12584),
-(388,48,756,0,119750,'short_description',0,12585,9,12584,1727169747,1,12562),
-(388,48,756,0,119751,'short_description',0,12586,10,12562,1727169747,1,12585),
-(388,48,756,0,119752,'short_description',0,12587,11,12585,1727169747,1,12586),
-(388,48,756,0,119753,'short_description',0,12568,12,12586,1727169747,1,12587),
-(388,48,756,0,119754,'short_description',0,12589,13,12587,1727169747,1,12568),
-(388,48,756,0,119755,'short_description',0,12596,14,12568,1727169747,1,12589),
-(388,48,756,0,119756,'short_description',0,12778,15,12589,1727169747,1,12596),
-(388,48,756,0,119757,'short_description',0,12592,16,12596,1727169747,1,12778),
-(388,48,756,0,119758,'short_description',0,12593,17,12778,1727169747,1,12592),
-(388,48,756,0,119759,'short_description',0,12578,18,12592,1727169747,1,12593),
-(388,48,756,0,119760,'short_description',0,12594,19,12593,1727169747,1,12578),
-(388,48,756,0,119761,'short_description',0,12606,20,12578,1727169747,1,12594),
-(388,48,756,0,119762,'short_description',0,12568,21,12594,1727169747,1,12606),
-(388,48,756,0,119763,'short_description',0,12607,22,12606,1727169747,1,12568),
-(388,48,756,0,119764,'short_description',0,12568,23,12568,1727169747,1,12607),
-(388,48,756,0,119765,'short_description',0,12562,24,12607,1727169747,1,12568),
-(388,48,756,0,119766,'short_description',0,12600,25,12568,1727169747,1,12562),
-(388,48,756,0,119767,'short_description',0,12601,26,12562,1727169747,1,12600),
-(388,48,756,0,119768,'short_description',0,12602,27,12600,1727169747,1,12601),
-(388,48,756,0,119769,'short_description',0,12597,28,12601,1727169747,1,12602),
-(388,48,756,0,119770,'short_description',0,12598,29,12602,1727169747,1,12597),
-(388,48,756,0,119771,'short_description',0,12599,30,12597,1727169747,1,12598),
-(388,48,756,0,119772,'short_description',0,12590,31,12598,1727169747,1,12599),
-(388,48,756,0,119773,'short_description',0,12568,32,12599,1727169747,1,12590),
-(388,48,756,0,119774,'short_description',0,12591,33,12590,1727169747,1,12568),
-(388,48,756,0,119775,'short_description',0,12603,34,12568,1727169747,1,12591),
-(388,48,756,0,119776,'short_description',0,12650,35,12591,1727169747,1,12603),
-(388,48,756,0,119777,'short_description',0,12580,36,12603,1727169747,1,12650),
-(388,48,756,0,119778,'short_description',0,12651,37,12650,1727169747,1,12580),
-(388,48,756,0,119779,'short_description',0,12592,38,12580,1727169747,1,12651),
-(388,48,756,0,119780,'short_description',0,12779,39,12651,1727169747,1,12592),
-(388,48,756,0,119781,'short_description',0,12630,40,12592,1727169747,1,12779),
-(388,48,756,0,119782,'short_description',0,12749,41,12779,1727169747,1,12630),
-(388,48,756,0,119783,'short_description',0,12652,42,12630,1727169747,1,12749),
-(388,48,756,0,119784,'short_description',0,12780,43,12749,1727169747,1,12652),
-(388,48,756,0,119785,'short_description',0,12660,44,12652,1727169747,1,12780),
-(388,48,756,0,119786,'short_description',0,12649,45,12780,1727169747,1,12660),
-(388,48,756,0,119787,'short_description',0,12667,46,12660,1727169747,1,12649),
-(388,48,756,0,119788,'short_description',0,12583,47,12649,1727169747,1,12667),
-(388,48,756,0,119789,'short_description',0,12662,48,12667,1727169747,1,12583),
-(388,48,756,0,119790,'short_description',0,0,49,12583,1727169747,1,12662),
 (386,48,757,0,119791,'name',0,12555,0,0,1727170627,1,12591),
 (386,48,757,0,119792,'name',0,12667,1,12591,1727170627,1,12555),
 (388,48,757,0,119793,'short_description',0,12658,2,12555,1727170627,1,12667),
@@ -24400,7 +24362,58 @@ INSERT INTO `ezsearch_object_word_link` VALUES
 (437,52,1587,0,129740,'name',0,12900,9,12714,1797013096,1,14428),
 (437,52,1587,0,129741,'name',0,12624,10,14428,1797013096,1,12900),
 (437,52,1587,0,129742,'name',0,14378,11,12900,1797013096,1,12624),
-(437,52,1587,0,129743,'name',0,0,12,12624,1797013096,1,14378);
+(437,52,1587,0,129743,'name',0,0,12,12624,1797013096,1,14378),
+(386,48,756,0,129744,'name',0,12655,0,0,1727169747,1,12586),
+(388,48,756,0,129745,'short_description',0,12667,1,12586,1727169747,1,12655),
+(388,48,756,0,129746,'short_description',0,12718,2,12655,1727169747,1,12667),
+(388,48,756,0,129747,'short_description',0,12580,3,12667,1727169747,1,12718),
+(388,48,756,0,129748,'short_description',0,12581,4,12718,1727169747,1,12580),
+(388,48,756,0,129749,'short_description',0,12582,5,12580,1727169747,1,12581),
+(388,48,756,0,129750,'short_description',0,12583,6,12581,1727169747,1,12582),
+(388,48,756,0,129751,'short_description',0,12584,7,12582,1727169747,1,12583),
+(388,48,756,0,129752,'short_description',0,12562,8,12583,1727169747,1,12584),
+(388,48,756,0,129753,'short_description',0,12585,9,12584,1727169747,1,12562),
+(388,48,756,0,129754,'short_description',0,12586,10,12562,1727169747,1,12585),
+(388,48,756,0,129755,'short_description',0,12605,11,12585,1727169747,1,12586),
+(388,48,756,0,129756,'short_description',0,12613,12,12586,1727169747,1,12605),
+(388,48,756,0,129757,'short_description',0,12568,13,12605,1727169747,1,12613),
+(388,48,756,0,129758,'short_description',0,12589,14,12613,1727169747,1,12568),
+(388,48,756,0,129759,'short_description',0,12596,15,12568,1727169747,1,12589),
+(388,48,756,0,129760,'short_description',0,12778,16,12589,1727169747,1,12596),
+(388,48,756,0,129761,'short_description',0,12592,17,12596,1727169747,1,12778),
+(388,48,756,0,129762,'short_description',0,12593,18,12778,1727169747,1,12592),
+(388,48,756,0,129763,'short_description',0,12578,19,12592,1727169747,1,12593),
+(388,48,756,0,129764,'short_description',0,12594,20,12593,1727169747,1,12578),
+(388,48,756,0,129765,'short_description',0,12606,21,12578,1727169747,1,12594),
+(388,48,756,0,129766,'short_description',0,12568,22,12594,1727169747,1,12606),
+(388,48,756,0,129767,'short_description',0,12607,23,12606,1727169747,1,12568),
+(388,48,756,0,129768,'short_description',0,12568,24,12568,1727169747,1,12607),
+(388,48,756,0,129769,'short_description',0,12562,25,12607,1727169747,1,12568),
+(388,48,756,0,129770,'short_description',0,12600,26,12568,1727169747,1,12562),
+(388,48,756,0,129771,'short_description',0,12601,27,12562,1727169747,1,12600),
+(388,48,756,0,129772,'short_description',0,12602,28,12600,1727169747,1,12601),
+(388,48,756,0,129773,'short_description',0,12597,29,12601,1727169747,1,12602),
+(388,48,756,0,129774,'short_description',0,12598,30,12602,1727169747,1,12597),
+(388,48,756,0,129775,'short_description',0,12599,31,12597,1727169747,1,12598),
+(388,48,756,0,129776,'short_description',0,12590,32,12598,1727169747,1,12599),
+(388,48,756,0,129777,'short_description',0,12568,33,12599,1727169747,1,12590),
+(388,48,756,0,129778,'short_description',0,12591,34,12590,1727169747,1,12568),
+(388,48,756,0,129779,'short_description',0,12603,35,12568,1727169747,1,12591),
+(388,48,756,0,129780,'short_description',0,12650,36,12591,1727169747,1,12603),
+(388,48,756,0,129781,'short_description',0,12580,37,12603,1727169747,1,12650),
+(388,48,756,0,129782,'short_description',0,12651,38,12650,1727169747,1,12580),
+(388,48,756,0,129783,'short_description',0,12592,39,12580,1727169747,1,12651),
+(388,48,756,0,129784,'short_description',0,12779,40,12651,1727169747,1,12592),
+(388,48,756,0,129785,'short_description',0,12630,41,12592,1727169747,1,12779),
+(388,48,756,0,129786,'short_description',0,12749,42,12779,1727169747,1,12630),
+(388,48,756,0,129787,'short_description',0,12652,43,12630,1727169747,1,12749),
+(388,48,756,0,129788,'short_description',0,12780,44,12749,1727169747,1,12652),
+(388,48,756,0,129789,'short_description',0,12660,45,12652,1727169747,1,12780),
+(388,48,756,0,129790,'short_description',0,12649,46,12780,1727169747,1,12660),
+(388,48,756,0,129791,'short_description',0,12667,47,12660,1727169747,1,12649),
+(388,48,756,0,129792,'short_description',0,12583,48,12649,1727169747,1,12667),
+(388,48,756,0,129793,'short_description',0,12662,49,12667,1727169747,1,12583),
+(388,48,756,0,129794,'short_description',0,0,50,12583,1727169747,1,12662);
 /*!40000 ALTER TABLE `ezsearch_object_word_link` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -24487,7 +24500,7 @@ INSERT INTO `ezsearch_word` VALUES
 (12584,11,'where'),
 (12585,10,'submit'),
 (12586,18,'stories'),
-(12587,13,'digg'),
+(12587,12,'digg'),
 (12588,7,'best'),
 (12589,4,'ones'),
 (12590,54,'to'),
@@ -24505,7 +24518,7 @@ INSERT INTO `ezsearch_word` VALUES
 (12602,4,'editor'),
 (12603,3,'join'),
 (12604,7,'links'),
-(12605,6,'vote'),
+(12605,7,'vote'),
 (12606,33,'in'),
 (12607,15,'comments'),
 (12608,7,'when'),
@@ -24513,7 +24526,7 @@ INSERT INTO `ezsearch_word` VALUES
 (12610,5,'away'),
 (12611,16,'new'),
 (12612,8,'show'),
-(12613,22,'up'),
+(12613,23,'up'),
 (12614,12,'at'),
 (12615,7,'once'),
 (12616,7,'upcoming'),
@@ -26900,7 +26913,10 @@ INSERT INTO `ezurl_object_link` VALUES
 (13628,1,280),
 (13645,1,281),
 (13659,1,282),
-(13676,1,283);
+(13676,1,283),
+(7429,12,117),
+(7429,12,158),
+(7429,12,161);
 /*!40000 ALTER TABLE `ezurl_object_link` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -29265,7 +29281,7 @@ CREATE TABLE `ezworkflow_process` (
   `workflow_id` int(11) NOT NULL DEFAULT 0,
   PRIMARY KEY (`id`),
   KEY `ezworkflow_process_process_key` (`process_key`)
-) ENGINE=InnoDB AUTO_INCREMENT=291 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=292 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
