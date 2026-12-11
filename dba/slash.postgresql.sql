@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict tpVnUTFDKryrqINwT0r6Z5yPymUAQIQfyxhLXrh2d6YcSjS4bQ6oLFVocoNpTvH
+\restrict G4TqMRZOqq98wiQw2Yk2LWbToDxodvYzgRS6lsPy85AYtSHKcehkn1uTFKJDSyD
 
 
 SET statement_timeout = 0;
@@ -5513,6 +5513,83 @@ COPY public.digginfocollection (contentobject_id, created, creator_id, id, modif
 1498	1793689551	1372	612	1793689551	82822168514a53b91f1c17c9bc780eae
 1505	1793597751	1371	613	1793597751	e0230bcf2ad3882bbe1a1ab3c4ca52ea
 1505	1793598351	1373	614	1793598351	d336cde3b3a680512e4c58eca3a235e8
+1541	1797010076	1536	615	1797010076	adcae01c6831b5bbea71fcfd66004dc1
+1541	1797010676	1537	616	1797010676	7f3e436749acd848aa8c1a9e4c19f504
+1541	1797011276	1538	617	1797011276	6cc88e5a14c1573359f858659e6b881e
+1541	1797011876	1369	618	1797011876	24b4a4043ce6eacf70e1d75f5708dce7
+1541	1797012476	1370	619	1797012476	aee04e77d4b2943553614f2755c2ceaa
+1544	1797006476	1535	620	1797006476	7f62729f753548180f564f63a6bb0eac
+1544	1797007076	1536	621	1797007076	1cfa481a30508a460e5b4a89114c52be
+1544	1797007676	1371	622	1797007676	ea9fdbcf31b89ecaca56ddf0778cc773
+1548	1796999276	1535	623	1796999276	dcc68c21d31b157c3de3f2dab6495a5f
+1548	1796999876	1540	624	1796999876	08c701002daf9f716cedb0d1e87f0cc8
+1548	1797000476	1373	625	1797000476	56bab542d3b974034f173f9659b2910b
+1548	1797001076	1374	626	1797001076	a18546cebc0f5cbdc83f3b3ef737c388
+1550	1796992076	1537	627	1796992076	1dac2cc3fdd5dbf5ffa676cb18774a79
+1550	1796992676	1539	628	1796992676	975cdf370397aca6629ece34551d155c
+1550	1796993276	1369	629	1796993276	20ce8bed79cc82fc3fbac0bc8df0f59f
+1550	1796993876	1375	630	1796993876	aec5375ba1dca7c2e56d296396f51714
+1550	1796994476	1376	631	1796994476	adf7cffba0d5f54b1571431d46e795b7
+1550	1796995076	1372	632	1796995076	566ca82ce8f7f43ffb0d1f7b4adf48d2
+1553	1796984876	1535	633	1796984876	2dc9bde667325b52278e34deba53b9f8
+1553	1796985476	1536	634	1796985476	eb75ec6a05031165d5f6d1a52317aa00
+1553	1796986076	1537	635	1796986076	dd4e50ca711060f5269d89f03181e137
+1555	1796977676	1538	636	1796977676	9037fd4d37f37fb3ffc5ac79fd01b6ad
+1555	1796978276	1540	637	1796978276	e2dc78b88ca0e9e3959bb2df89990e60
+1555	1796978876	1370	638	1796978876	ceb7c1f2ea476bbf32711ceb9bd3c22b
+1555	1796979476	1371	639	1796979476	0ea9a87531db6a2bd0001c4fa113e18f
+1557	1796970476	1373	640	1796970476	7125d80281c53de51358cce711e48efb
+1557	1796971076	1539	641	1796971076	3fc35248ad0ff1f9874cc733326cd588
+1557	1796971676	1374	642	1796971676	fe2ce25cfd6909ddb25ae3ee65c11810
+1558	1796963276	1535	643	1796963276	85382d18c5e1b2fb2616616461a5f77b
+1558	1796963876	1537	644	1796963876	caecf6e14470617321a56db66ac76058
+1558	1796964476	1539	645	1796964476	70d87aafd02d934a3c9f29077aa28128
+1558	1796965076	1540	646	1796965076	fb9fafcca054731116909cc475bb6d4b
+1558	1796965676	1375	647	1796965676	a96bcfc9a7e70e4bb8d7197a98661c6f
+1560	1796956076	1536	648	1796956076	a692fcd2a6a2849028d9df0b74087d6c
+1560	1796956676	1539	649	1796956676	e5fc2bfe77304798abb3dc93c58004e7
+1560	1796957276	1369	650	1796957276	5b139e0ed879f6bc904ccfd8674e8b91
+1560	1796957876	1372	651	1796957876	a7da149b8bf8f34e091bcdea51169ac6
+1563	1796948876	1538	652	1796948876	fcc4baa20f943f18e415c487424d63d8
+1563	1796949476	1535	653	1796949476	ee672a7fa60d2e6dc24749d799c696ae
+1564	1796941676	1537	654	1796941676	7bce1dd791ea2a90e53a34624177285b
+1564	1796942276	1536	655	1796942276	00313a2e70fa89fbfae910b3a95b5b16
+1564	1796942876	1374	656	1796942876	d58103ac22e3671545ae38301c289ae6
+1564	1796943476	1376	657	1796943476	029c08dfca49ac805db4d23a7cf7ca71
+1566	1796927276	1535	658	1796927276	89214167f96cc3e023de8dffaa2d2026
+1566	1796927876	1538	659	1796927876	8d5b3e8ca6316d44ba1f0572ce3d40f8
+1566	1796928476	1539	660	1796928476	9378eeb0dda9c3611aebba5ca6e4062a
+1566	1796929076	1370	661	1796929076	5095bfa5d6a6fd04b4088a0f6bb5eeb4
+1566	1796929676	1369	662	1796929676	4463d4821711e66f8de4f7b1402e74bf
+1568	1796912876	1540	663	1796912876	211b1e50890265482c609fce5cf135ed
+1568	1796913476	1536	664	1796913476	8c3bfeda78fe898c1679f698c58134e1
+1568	1796914076	1373	665	1796914076	d56f27f446d4863309b86048fd8c8b64
+1569	1796898476	1537	666	1796898476	20429891d4e25c8de1b283c98d279568
+1569	1796899076	1539	667	1796899076	6772ae11956748d4883e8fae95a5e0b3
+1569	1796899676	1375	668	1796899676	66781199c8e857a766dcf565956b18fd
+1569	1796900276	1371	669	1796900276	7d6189254ccce0cc2a52eea7490cd174
+1571	1796884076	1535	670	1796884076	284035b96c231581e9d9436187111799
+1571	1796884676	1540	671	1796884676	786ad6959d92c1eb51044cfb918b58e8
+1571	1796885276	1376	672	1796885276	4ec34f7fc634f6b7d06675d639cef9b9
+1572	1796869676	1538	673	1796869676	e950f2c05708a61e9fa60d208182e02e
+1572	1796870276	1537	674	1796870276	52f609eb85c743f6b3b7168438185c1e
+1572	1796870876	1374	675	1796870876	f6bc3a0e9f4354454efdf8dbb3a53419
+1574	1796855276	1535	676	1796855276	2ff830bbf6c7000e6f375ae7052ee26a
+1574	1796855876	1536	677	1796855876	5c0abe55dd39facd020ddab4a5ec207a
+1574	1796856476	1537	678	1796856476	98fa4fbee85a3a11d2a45227482213bb
+1574	1796857076	1538	679	1796857076	c2d35948a6b298223218ed2fc56c4bb1
+1576	1796840876	1539	680	1796840876	f80d8ae693c26160b8ac34a690761573
+1576	1796841476	1540	681	1796841476	634c0f38a3d370eb8512e243e69799f7
+1577	1796826476	1536	682	1796826476	9837ceae72a9296948560e63bc65c35c
+1577	1796827076	1535	683	1796827076	b2f52a822eced942b543ef9050bc3871
+1577	1796827676	1373	684	1796827676	abd193bacfb08868e6cb271bfca9c48b
+1577	1796828276	1369	685	1796828276	74d2919714d78051ca208771a26dd8d5
+1579	1796812076	1537	686	1796812076	196f0b7de7e63ca06813ea86ac70d9fb
+1579	1796812676	1538	687	1796812676	fefafac3fcbe997cdf5299b29c8b82da
+1579	1796813276	1539	688	1796813276	9c3b45b015ee1c7f08d16e923444c697
+1579	1796813876	1536	689	1796813876	c248aaf61d987f2ef7e314f292886877
+1579	1796814476	1370	690	1796814476	59ea07397ae75e7e84062b9cb7fe9169
+1579	1796815076	1372	691	1796815076	c1e9c17391abe1ae9f6f55f7ed1b58d7
 \.
 
 
@@ -5732,6 +5809,83 @@ COPY public.digginfocollection_attribute (contentclass_attribute_id, contentobje
 406	13037	1498	0	0		469	612
 406	13069	1505	0	0		470	613
 406	13069	1505	0	0		471	614
+406	13363	1541	0	0		472	615
+406	13363	1541	0	0		473	616
+406	13363	1541	0	0		474	617
+406	13363	1541	0	0		475	618
+406	13363	1541	0	0		476	619
+406	13383	1544	0	0		477	620
+406	13383	1544	0	0		478	621
+406	13383	1544	0	0		479	622
+406	13406	1548	0	0		480	623
+406	13406	1548	0	0		481	624
+406	13406	1548	0	0		482	625
+406	13406	1548	0	0		483	626
+406	13423	1550	0	0		484	627
+406	13423	1550	0	0		485	628
+406	13423	1550	0	0		486	629
+406	13423	1550	0	0		487	630
+406	13423	1550	0	0		488	631
+406	13423	1550	0	0		489	632
+406	13443	1553	0	0		490	633
+406	13443	1553	0	0		491	634
+406	13443	1553	0	0		492	635
+406	13460	1555	0	0		493	636
+406	13460	1555	0	0		494	637
+406	13460	1555	0	0		495	638
+406	13460	1555	0	0		496	639
+406	13477	1557	0	0		497	640
+406	13477	1557	0	0		498	641
+406	13477	1557	0	0		499	642
+406	13491	1558	0	0		500	643
+406	13491	1558	0	0		501	644
+406	13491	1558	0	0		502	645
+406	13491	1558	0	0		503	646
+406	13491	1558	0	0		504	647
+406	13508	1560	0	0		505	648
+406	13508	1560	0	0		506	649
+406	13508	1560	0	0		507	650
+406	13508	1560	0	0		508	651
+406	13528	1563	0	0		509	652
+406	13528	1563	0	0		510	653
+406	13542	1564	0	0		511	654
+406	13542	1564	0	0		512	655
+406	13542	1564	0	0		513	656
+406	13542	1564	0	0		514	657
+406	13559	1566	0	0		515	658
+406	13559	1566	0	0		516	659
+406	13559	1566	0	0		517	660
+406	13559	1566	0	0		518	661
+406	13559	1566	0	0		519	662
+406	13576	1568	0	0		520	663
+406	13576	1568	0	0		521	664
+406	13576	1568	0	0		522	665
+406	13590	1569	0	0		523	666
+406	13590	1569	0	0		524	667
+406	13590	1569	0	0		525	668
+406	13590	1569	0	0		526	669
+406	13607	1571	0	0		527	670
+406	13607	1571	0	0		528	671
+406	13607	1571	0	0		529	672
+406	13621	1572	0	0		530	673
+406	13621	1572	0	0		531	674
+406	13621	1572	0	0		532	675
+406	13638	1574	0	0		533	676
+406	13638	1574	0	0		534	677
+406	13638	1574	0	0		535	678
+406	13638	1574	0	0		536	679
+406	13655	1576	0	0		537	680
+406	13655	1576	0	0		538	681
+406	13669	1577	0	0		539	682
+406	13669	1577	0	0		540	683
+406	13669	1577	0	0		541	684
+406	13669	1577	0	0		542	685
+406	13686	1579	0	0		543	686
+406	13686	1579	0	0		544	687
+406	13686	1579	0	0		545	688
+406	13686	1579	0	0		546	689
+406	13686	1579	0	0		547	690
+406	13686	1579	0	0		548	691
 \.
 
 
@@ -6905,6 +7059,126 @@ COPY public.ezcobj_state_link (contentobject_id, contentobject_state_id) FROM st
 1526	3
 1527	1
 1527	3
+1528	1
+1528	3
+1529	1
+1529	3
+1530	1
+1530	3
+1531	1
+1531	3
+1532	1
+1532	3
+1533	1
+1533	3
+1534	1
+1534	3
+1535	1
+1535	3
+1536	1
+1536	3
+1537	1
+1537	3
+1538	1
+1538	3
+1539	1
+1539	3
+1540	1
+1540	3
+1541	1
+1541	3
+1542	1
+1542	3
+1543	1
+1543	3
+1544	1
+1544	3
+1545	1
+1545	3
+1546	1
+1546	3
+1547	1
+1547	3
+1548	1
+1548	3
+1549	1
+1549	3
+1550	1
+1550	3
+1551	1
+1551	3
+1552	1
+1552	3
+1553	1
+1553	3
+1554	1
+1554	3
+1555	1
+1555	3
+1556	1
+1556	3
+1557	1
+1557	3
+1558	1
+1558	3
+1559	1
+1559	3
+1560	1
+1560	3
+1561	1
+1561	3
+1562	1
+1562	3
+1563	1
+1563	3
+1564	1
+1564	3
+1565	1
+1565	3
+1566	1
+1566	3
+1567	1
+1567	3
+1568	1
+1568	3
+1569	1
+1569	3
+1570	1
+1570	3
+1571	1
+1571	3
+1572	1
+1572	3
+1573	1
+1573	3
+1574	1
+1574	3
+1575	1
+1575	3
+1576	1
+1576	3
+1577	1
+1577	3
+1578	1
+1578	3
+1579	1
+1579	3
+1580	1
+1580	3
+1581	1
+1581	3
+1582	1
+1582	3
+1583	1
+1583	3
+1584	1
+1584	3
+1585	1
+1585	3
+1586	1
+1586	3
+1587	1
+1587	3
 \.
 
 
@@ -7503,7 +7777,7 @@ COPY public.ezcontentobject (contentclass_id, current_version, id, initial_langu
 16	8	92	2	3	1727243407	contact	14	1709208231	3d4af5d92eb5b23bfaa70942b5f2dae9	1	1
 23	5	93	2	2	1796967300	contact form	14	1709208250	59df97cc0bbe755f42e02e5fde9a9c3b	1	1
 23	3	94	2	2	1796967301	newsletter	14	1709208258	86ca3f5f57cd4de7a928500de8d0f082	1	1
-24	14	242	2	3	1796968106	digg	14	1709295157	8a9c9c761004866fb458d89910f52bee	1	1
+24	15	242	2	3	1797013077	slash	14	1709295157	8a9c9c761004866fb458d89910f52bee	1	1
 1	1	243	2	3	1709216753	Articles	14	1709216753	82947e41c83fce361077a49fd5de262b	3	1
 1	1	247	2	3	0	Artwork	14	0	730c3ed0651b4b0dfe197359450fb3af	3	1
 1	1	248	2	3	0	Brand	14	0	69c16f04095743acd554d1b665d14caf	3	1
@@ -7795,6 +8069,66 @@ COPY public.ezcontentobject (contentclass_id, current_version, id, initial_langu
 52	1	1525	2	3	1796993407	The journey of a thousand miles begins with a single step.\n\t-- Lao Tzu, Tao Te Ching	14	1796993407	diggclone-footer-quote-10	1	1
 52	1	1526	2	3	1796993408	Real knowledge is to know the extent of one's ignorance.\n\t-- Confucius	14	1796993408	diggclone-footer-quote-11	1	1
 52	1	1527	2	3	1796993408	The man who moves a mountain begins by carrying away small stones.\n\t-- Confucius	14	1796993408	diggclone-footer-quote-12	1	1
+1	1	1528	2	3	1797013078	ask	14	1797013078	slash-folder-ask	1	1
+1	1	1529	2	3	1797013078	show	14	1797013078	slash-folder-show	1	1
+1	1	1530	2	3	1797013078	past	14	1797013078	slash-folder-past	1	1
+1	1	1531	2	3	1797013079	comments	14	1797013079	slash-folder-comments	1	1
+1	1	1532	2	3	1797013079	lists	14	1797013079	slash-folder-lists	1	1
+1	1	1533	2	3	1797013079	legal	14	1797013079	slash-folder-legal	1	1
+1	1	1534	2	3	1797013080	credits	14	1797013080	slash-folder-credit	1	1
+4	1	1535	2	3	1797013081	Kai Terminal	1535	1797013081	slash-demo-member-kai_terminal	2	1
+4	1	1536	2	3	1797013081	Mira Kernel	1536	1797013081	slash-demo-member-mira_kernel	2	1
+4	1	1537	2	3	1797013081	Otto Patch	1537	1797013081	slash-demo-member-otto_patch	2	1
+4	1	1538	2	3	1797013082	Pia Uplink	1538	1797013082	slash-demo-member-pia_uplink	2	1
+4	1	1539	2	3	1797013082	Rex Compiler	1539	1797013082	slash-demo-member-rex_compiler	2	1
+4	1	1540	2	3	1797013083	Suki Bitflip	1540	1797013083	slash-demo-member-suki_bitflip	2	1
+47	1	1541	2	3	1797009476	Small distribution ships a 30 MB rescue image that boots on ten-year-old laptops	1535	1797009476	slash-demo-story-1	1	1
+17	1	1542	2	2	1797010376	Tried it	1537	1797010376	slash-demo-story-1-comment-1	1	1
+17	1	1543	2	2	1797011876	Size	1540	1797011876	slash-demo-story-1-comment-2	1	1
+47	1	1544	2	3	1797005876	Ask SlashNews: How do you keep a ten-year-old codebase readable?	1539	1797005876	slash-demo-story-2	1	1
+17	1	1545	2	2	1797006476	Small commits	1536	1797006476	slash-demo-story-2-comment-1	1	1
+17	1	1546	2	2	1797008876	Tests first	1370	1797008876	slash-demo-story-2-comment-2	1	1
+17	1	1547	2	2	1797010876	Delete code	1538	1797010876	slash-demo-story-2-comment-3	1	1
+47	1	1548	2	3	1796998676	Students build a weather station network from recycled phone parts	1538	1796998676	slash-demo-story-3	1	1
+17	1	1549	2	2	1797000476	Open data	1373	1797000476	slash-demo-story-3-comment-1	1	1
+47	1	1550	2	3	1796991476	Password managers: a plain-language guide for families	1536	1796991476	slash-demo-story-4	1	1
+17	1	1551	2	2	1796992676	Sent to my parents	1539	1796992676	slash-demo-story-4-comment-1	1	1
+17	1	1552	2	2	1796995476	Recovery codes	1376	1796995476	slash-demo-story-4-comment-2	1	1
+47	1	1553	2	3	1796984276	Show SlashNews: A tiny static status page generator	1540	1796984276	slash-demo-story-5	1	1
+17	1	1554	2	2	1796984976	Nice	1535	1796984976	slash-demo-story-5-comment-1	1	1
+47	1	1555	2	3	1796977076	Repair cafe reports more laptops fixed than phones for the first time	1537	1796977076	slash-demo-story-6	1	1
+17	1	1556	2	2	1796979076	Hinges	1371	1796979076	slash-demo-story-6-comment-1	1	1
+47	1	1557	2	3	1796969876	Amateur astronomers time a satellite pass to the millisecond with radio receivers	1535	1796969876	slash-demo-story-7	1	1
+47	1	1558	2	3	1796962676	Text editor turns 25 and still starts in under a tenth of a second	1536	1796962676	slash-demo-story-8	1	1
+17	1	1559	2	2	1796964176	The rule	1537	1796964176	slash-demo-story-8-comment-1	1	1
+47	1	1560	2	3	1796955476	Ask SlashNews: What was your first program?	1538	1796955476	slash-demo-story-9	1	1
+17	1	1561	2	2	1796955776	Same	1539	1796955776	slash-demo-story-9-comment-1	1	1
+17	1	1562	2	2	1796958076	A calculator	1540	1796958076	slash-demo-story-9-comment-2	1	1
+47	1	1563	2	3	1796948276	Library opens a public mirror for free software downloads	1539	1796948276	slash-demo-story-10	1	1
+47	1	1564	2	3	1796941076	Evening course teaches retirees to run their own home server	1540	1796941076	slash-demo-story-11	1	1
+17	1	1565	2	2	1796941976	Great idea	1536	1796941976	slash-demo-story-11-comment-1	1	1
+47	1	1566	2	3	1796926676	Show SlashNews: A command line tool that explains cron lines in plain words	1537	1796926676	slash-demo-story-12	1	1
+17	1	1567	2	2	1796927776	The trap	1538	1796927776	slash-demo-story-12-comment-1	1	1
+47	1	1568	2	3	1796912276	Data center heats a swimming pool with its waste heat	1535	1796912276	slash-demo-story-13	1	1
+47	1	1569	2	3	1796897876	Fans restore a 1990s strategy game to run on current systems	1538	1796897876	slash-demo-story-14	1	1
+17	1	1570	2	2	1796899476	Preservation	1539	1796899476	slash-demo-story-14-comment-1	1	1
+47	1	1571	2	3	1796883476	Town council publishes its first plain-language data protection notice	1536	1796883476	slash-demo-story-15	1	1
+47	1	1572	2	3	1796869076	Ask SlashNews: Which science book changed how you think about computers?	1539	1796869076	slash-demo-story-16	1	1
+17	1	1573	2	2	1796871276	Biology	1537	1796871276	slash-demo-story-16-comment-1	1	1
+47	1	1574	2	3	1796854676	Train operator replaces paper timetables with solar e-ink signs	1540	1796854676	slash-demo-story-17	1	1
+17	1	1575	2	2	1796855476	Readable	1535	1796855476	slash-demo-story-17-comment-1	1	1
+47	1	1576	2	3	1796840276	Show SlashNews: My shell prompt that shows the build status of the current branch	1537	1796840276	slash-demo-story-18	1	1
+47	1	1577	2	3	1796825876	Volunteers map every public drinking fountain in a large city	1538	1796825876	slash-demo-story-19	1	1
+17	1	1578	2	2	1796828876	Summer	1540	1796828876	slash-demo-story-19-comment-1	1	1
+47	1	1579	2	3	1796811476	Ask SlashNews: How do you test a backup?	1535	1796811476	slash-demo-story-20	1	1
+17	1	1580	2	2	1796811976	Monthly	1536	1796811976	slash-demo-story-20-comment-1	1	1
+17	1	1581	2	2	1796815676	Automate	1539	1796815676	slash-demo-story-20-comment-2	1	1
+52	1	1582	2	3	1797013095	A good commit message is a letter to the person who fixes your bug next year.	14	1797013095	slash-starter-quote-1	1	1
+52	1	1583	2	3	1797013096	The best time to write the test was before the bug. The second best time is now.	14	1797013096	slash-starter-quote-2	1	1
+52	1	1584	2	3	1797013096	Every legacy system was somebody's brilliant new idea once.	14	1797013096	slash-starter-quote-3	1	1
+52	1	1585	2	3	1797013096	Read the logs before you read the forums.	14	1797013096	slash-starter-quote-4	1	1
+52	1	1586	2	3	1797013096	A backup you have never restored is only a hope with a file name.	14	1797013096	slash-starter-quote-5	1	1
+52	1	1587	2	3	1797013096	The quickest server to secure is the one you switched off on purpose.	14	1797013096	slash-starter-quote-6	1	1
 \.
 
 
@@ -7916,7 +8250,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	345	61	0	\N		ezkeyword	226	eng-US	2	0		1
 0	341	62	0	\N	Pencils (Support)	ezstring	227	eng-US	2	0	pencils (support)	1
 0	342	62	0	\N		ezstring	228	eng-US	2	0		1
-0	445	1518	0	0		ezurl	13174	eng-US	3	0		1
+0	405	1454	0	0		ezurl	12709	eng-US	3	0		1
 0	343	62	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="Pencils-Support.jpg" suffix="jpg" basename="Pencils-Support" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support.jpg" original_filename="50dbb211.jpg" mime_type="image/jpeg" width="764" height="197" alternative_text="Pencils (Support)" alias_key="1293033771" timestamp="1712112519"><original attribute_id="229" attribute_version="1" attribute_language="eng-US"/><information Height="197" Width="764" IsColor="1"/><alias name="small" filename="Pencils-Support_small.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_small.jpg" mime_type="image/jpeg" width="100" height="25" alias_key="18164146" timestamp="1796979711" is_valid="1"/><alias name="medium" filename="Pencils-Support_medium.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_medium.jpg" mime_type="image/jpeg" width="200" height="51" alias_key="3736024005" timestamp="1796979711" is_valid="1"/><alias name="listitem" filename="Pencils-Support_listitem.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_listitem.jpg" mime_type="image/jpeg" width="130" height="33" alias_key="379714049" timestamp="1796979711" is_valid="1"/><alias name="articleimage" filename="Pencils-Support_articleimage.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_articleimage.jpg" mime_type="image/jpeg" width="170" height="43" alias_key="2840217775" timestamp="1796979711" is_valid="1"/><alias name="articlethumbnail" filename="Pencils-Support_articlethumbnail.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_articlethumbnail.jpg" mime_type="image/jpeg" width="70" height="18" alias_key="4060333652" timestamp="1796979711" is_valid="1"/><alias name="gallerythumbnail" filename="Pencils-Support_gallerythumbnail.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_gallerythumbnail.jpg" mime_type="image/jpeg" width="105" height="27" alias_key="4103440102" timestamp="1796979711" is_valid="1"/><alias name="galleryline" filename="Pencils-Support_galleryline.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_galleryline.jpg" mime_type="image/jpeg" width="70" height="18" alias_key="913981729" timestamp="1796979711" is_valid="1"/><alias name="imagelarge" filename="Pencils-Support_imagelarge.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_imagelarge.jpg" mime_type="image/jpeg" width="550" height="141" alias_key="816496768" timestamp="1796979711" is_valid="1"/><alias name="large" filename="Pencils-Support_large.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_large.jpg" mime_type="image/jpeg" width="360" height="92" alias_key="3448122496" timestamp="1796979712" is_valid="1"/><alias name="rss" filename="Pencils-Support_rss.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_rss.jpg" mime_type="image/jpeg" width="88" height="22" alias_key="3240742506" timestamp="1796979712" is_valid="1"/><alias name="logo" filename="Pencils-Support_logo.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_logo.jpg" mime_type="image/jpeg" width="139" height="36" alias_key="2290415655" timestamp="1796979712" is_valid="1"/><alias name="infoboximage" filename="Pencils-Support_infoboximage.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_infoboximage.jpg" mime_type="image/jpeg" width="75" height="19" alias_key="2355174995" timestamp="1796979712" is_valid="1"/><alias name="billboard" filename="Pencils-Support_billboard.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_billboard.jpg" mime_type="image/jpeg" width="764" height="197" alias_key="3500035376" timestamp="1796979712" is_valid="1"/><alias name="multiuploadthumbnail" filename="Pencils-Support_multiuploadthumbnail.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_multiuploadthumbnail.jpg" mime_type="image/jpeg" width="100" height="25" alias_key="63312607" timestamp="1796979712" is_valid="1"/><alias name="ezsmoothgallery" filename="Pencils-Support_ezsmoothgallery.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_ezsmoothgallery.jpg" mime_type="image/jpeg" width="480" height="123" alias_key="164425863" timestamp="1796979712" is_valid="1"/><alias name="image_galerie" filename="Pencils-Support_image_galerie.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_image_galerie.jpg" mime_type="image/jpeg" width="480" height="123" alias_key="3750772590" timestamp="1796979712" is_valid="1"/><alias name="vignette_galerie" filename="Pencils-Support_vignette_galerie.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_vignette_galerie.jpg" mime_type="image/jpeg" width="150" height="38" alias_key="2248664487" timestamp="1796979712" is_valid="1"/><alias name="opengraph" filename="Pencils-Support_opengraph.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_opengraph.jpg" mime_type="image/jpeg" width="764" height="197" alias_key="3322002529" timestamp="1796979712" is_valid="1"/><alias name="reference" filename="Pencils-Support_reference.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_reference.jpg" mime_type="image/jpeg" width="600" height="154" alias_key="2605465115" timestamp="1796979712" is_valid="1"/><alias name="tiny" filename="Pencils-Support_tiny.jpg" suffix="jpg" dirpath="var/site/storage/images/media/banners/pencils-support/229-1-eng-US" url="var/site/storage/images/media/banners/pencils-support/229-1-eng-US/Pencils-Support_tiny.jpg" mime_type="image/jpeg" width="30" height="7" alias_key="2535682897" timestamp="1796979712" is_valid="1"/></ezimage>\n	ezimage	229	eng-US	2	0		1
 0	344	62	0	\N		eztext	230	eng-US	2	0		1
 0	345	62	0	\N		ezkeyword	231	eng-US	2	0		1
@@ -7933,14 +8267,15 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	4	69	0	\N	about	ezstring	282	eng-US	3	0	about	13
 0	155	69	0	\N		ezstring	283	eng-US	3	0		13
 0	119	69	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>About diggClone</strong></paragraph><paragraph>A community news site where members submit stories, digg the best ones to the top and talk about them.</paragraph></section>\n	ezxmltext	284	eng-US	3	0		13
+0	247	242	0	\N	slash	ezstring	1615	eng-US	3	0	slash	15
 0	248	242	0	\N		ezobjectrelation	1616	eng-US	3	0		14
+0	248	242	0	\N		ezobjectrelation	1616	eng-US	3	0		15
 0	249	242	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Welcome to diggClone the social networking news website where the news is user submitted and moderated. You might remember the implementation of <link url_id="118">digg</link> (v1/v2) that empowered the user to decide what makes it to the homepage via user submitted voting and moderation.</paragraph></section>\n	ezxmltext	1617	eng-US	3	0		14
-0	250	242	0	1045487555		ezxmltext	1618	eng-US	3	0		14
-0	251	242	0	1045487555		ezxmltext	1619	eng-US	3	0		14
-0	252	242	0	1045487555		ezxmltext	1620	eng-US	3	0		14
-0	253	242	0	\N		ezkeyword	1621	eng-US	3	0		14
-0	285	257	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	1721	eng-US	2	0		4
-0	286	257	0	119	login	ezurl	1722	eng-US	2	0		4
+0	182	251	0	\N		ezdatetime	1681	eng-US	3	0		1
+0	357	54	0	115	Site map	ezurl	1706	eng-US	2	0		3
+0	358	54	0	116	Tag cloud	ezurl	1707	eng-US	2	0		3
+0	359	54	0	\N	Login	ezstring	1708	eng-US	2	0	login	3
+0	360	54	0	\N	Logout	ezstring	1709	eng-US	2	0	logout	3
 0	156	69	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><section><header>Who</header><paragraph>The members. They decide what rises to the top, not an editor. <link url_id="117">Join</link>.</paragraph></section><section><header>What</header><paragraph>A community news site: submit links and stories, digg (vote for) the best ones, talk about them in the comments.</paragraph></section><section><header>When</header><paragraph>Right away. New stories show up at once in the <link url_id="156">upcoming list</link>, where voting starts. Watch diggs happen live on <link url_id="157">digg spy</link>.</paragraph></section><section><header>Where</header><paragraph>Here on diggClone, in <link url_id="158">categories</link> from news to programming, and in your feed reader through <link url_id="127">Atom</link>.</paragraph></section><section><header>Why</header><paragraph>So the community decides what matters. diggClone stands on the shoulders of the original digg, as free software under the GNU GPL.</paragraph></section><section><header>How</header><paragraph>Pick a <link url_id="158">category</link>, submit a story, digg, comment. Bots welcome: see <link url_id="159">the API page</link>.</paragraph></section><section><header>The full story</header><paragraph>Read the <link url_id="160">introductions to diggClone</link>. See <link url_id="161">how diggClone works</link>, with pictures.</paragraph></section><paragraph><strong>Open source:</strong> This site runs on diggClone, the free and open source software behind this site. Read about the project, try the demo and get the code on its <link url_id="162">project portal at clone.digg.one</link>.</paragraph></section>\n	ezxmltext	285	eng-US	3	0		13
 286	158	69	0	1		ezboolean	286	eng-US	3	1		13
 0	181	69	0	\N		ezkeyword	287	eng-US	3	0		13
@@ -7972,7 +8307,17 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	242	94	0	\N	Newsletter subscription	ezstring	453	eng-US	2	0	newsletter subscription	3
 0	243	94	0	\N	Please subscribe me to the newsletter!\r\n\r\nThank you	eztext	454	eng-US	2	0		3
 0	244	94	0	\N		ezemail	455	eng-US	2	0		3
+0	249	242	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Welcome to diggClone the social networking news website where the news is user submitted and moderated. You might remember the implementation of <link url_id="118">digg</link> (v1/v2) that empowered the user to decide what makes it to the homepage via user submitted voting and moderation.</paragraph></section>\n	ezxmltext	1617	eng-US	3	0		15
+0	250	242	0	1045487555		ezxmltext	1618	eng-US	3	0		14
+0	250	242	0	1045487555		ezxmltext	1618	eng-US	3	0		15
+0	251	242	0	1045487555		ezxmltext	1619	eng-US	3	0		14
+0	251	242	0	1045487555		ezxmltext	1619	eng-US	3	0		15
+0	252	242	0	1045487555		ezxmltext	1620	eng-US	3	0		14
+0	252	242	0	1045487555		ezxmltext	1620	eng-US	3	0		15
+0	253	242	0	\N		ezkeyword	1621	eng-US	3	0		14
+0	253	242	0	\N		ezkeyword	1621	eng-US	3	0		15
 0	254	242	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	1622	eng-US	3	0		14
+0	254	242	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	1622	eng-US	3	0		15
 0	4	243	0	\N	Articles	ezstring	1623	eng-US	3	0	articles	1
 0	155	243	0	\N		ezstring	1624	eng-US	3	0		1
 0	119	243	0	1045487555	<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>	ezxmltext	1625	eng-US	3	0		1
@@ -8007,11 +8352,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	156	251	0	1045487555	<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>	ezxmltext	1678	eng-US	3	0		1
 1679	158	251	0	1		ezboolean	1679	eng-US	3	1		1
 0	181	251	0	\N		ezkeyword	1680	eng-US	3	0		1
-0	182	251	0	\N		ezdatetime	1681	eng-US	3	0		1
-0	357	54	0	115	Site map	ezurl	1706	eng-US	2	0		3
-0	358	54	0	116	Tag cloud	ezurl	1707	eng-US	2	0		3
-0	359	54	0	\N	Login	ezstring	1708	eng-US	2	0	login	3
-0	360	54	0	\N	Logout	ezstring	1709	eng-US	2	0	logout	3
 0	361	54	0	\N	My profile	ezstring	1710	eng-US	2	0	my profile	3
 0	362	54	0	\N	Register	ezstring	1711	eng-US	2	0	register	3
 0	363	54	0	\N	/rss/feed/all	ezstring	1712	eng-US	2	0	/rss/feed/all	3
@@ -8023,6 +8363,8 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	6	256	0	\N	Partners	ezstring	1718	eng-US	3	0	partners	1
 0	7	256	0	\N		ezstring	1719	eng-US	3	0		1
 0	284	257	0	\N	login	ezstring	1720	eng-US	2	0	login	4
+0	285	257	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	1721	eng-US	2	0		4
+0	286	257	0	119	login	ezurl	1722	eng-US	2	0		4
 0	287	257	0	0		ezboolean	1723	eng-US	2	0		4
 0	288	257	0	\N	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use></MetaData>\n	xrowmetadata	1724	eng-US	2	0		4
 0	284	259	0	\N	signup	ezstring	1730	eng-US	2	0	signup	5
@@ -8344,6 +8686,8 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11457	390	1281	0	1		ezboolean	11457	eng-US	3	1		1
 0	391	1281	0	\N		ezkeyword	11458	eng-US	3	0		1
 0	392	1281	0	\N		ezdatetime	11459	eng-US	3	0		1
+0	391	1292	0	\N		ezkeyword	11546	eng-US	3	0		1
+0	392	1292	0	\N		ezdatetime	11547	eng-US	3	0		1
 0	395	1281	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11460	eng-US	3	0		1
 0	386	1282	0	\N	television	ezstring	11461	eng-US	3	0	television	1
 0	387	1282	0	\N		ezstring	11462	eng-US	3	0		1
@@ -8352,9 +8696,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11465	390	1282	0	1		ezboolean	11465	eng-US	3	1		1
 0	391	1282	0	\N		ezkeyword	11466	eng-US	3	0		1
 0	392	1282	0	\N		ezdatetime	11467	eng-US	3	0		1
-0	391	1293	0	\N		ezkeyword	11554	eng-US	3	0		1
-0	392	1293	0	\N		ezdatetime	11555	eng-US	3	0		1
-0	387	1299	0	\N		ezstring	11598	eng-US	3	0		1
 0	395	1282	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11468	eng-US	3	0		1
 0	386	1283	0	\N	supercomputing	ezstring	11469	eng-US	3	0	supercomputing	1
 0	387	1283	0	\N		ezstring	11470	eng-US	3	0		1
@@ -8433,14 +8774,14 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	388	1292	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Digital Piracy &amp; Copyright</paragraph></section>\n	ezxmltext	11543	eng-US	3	0		1
 0	389	1292	0	1045487555		ezxmltext	11544	eng-US	3	0		1
 11545	390	1292	0	1		ezboolean	11545	eng-US	3	1		1
-0	391	1292	0	\N		ezkeyword	11546	eng-US	3	0		1
-0	392	1292	0	\N		ezdatetime	11547	eng-US	3	0		1
 0	395	1292	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11548	eng-US	3	0		1
 0	386	1293	0	\N	oracle	ezstring	11549	eng-US	3	0	oracle	1
 0	387	1293	0	\N		ezstring	11550	eng-US	3	0		1
 0	388	1293	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Oracle Corporation &amp; Products</paragraph></section>\n	ezxmltext	11551	eng-US	3	0		1
 0	389	1293	0	1045487555		ezxmltext	11552	eng-US	3	0		1
 11553	390	1293	0	1		ezboolean	11553	eng-US	3	1		1
+0	391	1293	0	\N		ezkeyword	11554	eng-US	3	0		1
+0	392	1293	0	\N		ezdatetime	11555	eng-US	3	0		1
 0	395	1293	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11556	eng-US	3	0		1
 0	386	1294	0	\N	operating systems	ezstring	11557	eng-US	3	0	operating systems	1
 0	387	1294	0	\N		ezstring	11558	eng-US	3	0		1
@@ -8483,6 +8824,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	392	1298	0	\N		ezdatetime	11595	eng-US	3	0		1
 0	395	1298	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11596	eng-US	3	0		1
 0	386	1299	0	\N	microsoft	ezstring	11597	eng-US	3	0	microsoft	1
+0	387	1299	0	\N		ezstring	11598	eng-US	3	0		1
 0	388	1299	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Microsoft Corporation &amp; Products</paragraph></section>\n	ezxmltext	11599	eng-US	3	0		1
 0	389	1299	0	1045487555		ezxmltext	11600	eng-US	3	0		1
 11601	390	1299	0	1		ezboolean	11601	eng-US	3	1		1
@@ -8560,6 +8902,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11673	390	1308	0	1		ezboolean	11673	eng-US	3	1		1
 0	391	1308	0	\N		ezkeyword	11674	eng-US	3	0		1
 0	392	1308	0	\N		ezdatetime	11675	eng-US	3	0		1
+0	388	1314	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Google Products &amp; Services</paragraph></section>\n	ezxmltext	11719	eng-US	3	0		1
 0	395	1308	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11676	eng-US	3	0		1
 0	386	1309	0	\N	internet	ezstring	11677	eng-US	3	0	internet	1
 0	387	1309	0	\N		ezstring	11678	eng-US	3	0		1
@@ -8603,7 +8946,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	395	1313	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11716	eng-US	3	0		1
 0	386	1314	0	\N	google	ezstring	11717	eng-US	3	0	google	1
 0	387	1314	0	\N		ezstring	11718	eng-US	3	0		1
-0	388	1314	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Google Products &amp; Services</paragraph></section>\n	ezxmltext	11719	eng-US	3	0		1
 0	389	1314	0	1045487555		ezxmltext	11720	eng-US	3	0		1
 11721	390	1314	0	1		ezboolean	11721	eng-US	3	1		1
 0	391	1314	0	\N		ezkeyword	11722	eng-US	3	0		1
@@ -8776,6 +9118,9 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11889	390	1335	0	1		ezboolean	11889	eng-US	3	1		1
 0	391	1335	0	\N		ezkeyword	11890	eng-US	3	0		1
 0	392	1335	0	\N		ezdatetime	11891	eng-US	3	0		1
+0	387	1341	0	\N		ezstring	11934	eng-US	3	0		1
+0	388	1341	0	1045487555		ezxmltext	11935	eng-US	3	0		1
+0	389	1341	0	1045487555		ezxmltext	11936	eng-US	3	0		1
 0	395	1335	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11892	eng-US	3	0		1
 0	386	1336	0	\N	bugs & debugging	ezstring	11893	eng-US	3	0	bugs & debugging	1
 0	387	1336	0	\N		ezstring	11894	eng-US	3	0		1
@@ -8784,9 +9129,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11897	390	1336	0	1		ezboolean	11897	eng-US	3	1		1
 0	391	1336	0	\N		ezkeyword	11898	eng-US	3	0		1
 0	392	1336	0	\N		ezdatetime	11899	eng-US	3	0		1
-11945	390	1342	0	1		ezboolean	11945	eng-US	3	1		1
-0	391	1342	0	\N		ezkeyword	11946	eng-US	3	0		1
-0	392	1342	0	\N		ezdatetime	11947	eng-US	3	0		1
 0	395	1336	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11900	eng-US	3	0		1
 0	386	1337	0	\N	books	ezstring	11901	eng-US	3	0	books	1
 0	387	1337	0	\N		ezstring	11902	eng-US	3	0		1
@@ -8821,9 +9163,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	392	1340	0	\N		ezdatetime	11931	eng-US	3	0		1
 0	395	1340	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11932	eng-US	3	0		1
 0	386	1341	0	\N	events	ezstring	11933	eng-US	3	0	events	1
-0	387	1341	0	\N		ezstring	11934	eng-US	3	0		1
-0	388	1341	0	1045487555		ezxmltext	11935	eng-US	3	0		1
-0	389	1341	0	1045487555		ezxmltext	11936	eng-US	3	0		1
 11937	390	1341	0	1		ezboolean	11937	eng-US	3	1		1
 0	391	1341	0	\N		ezkeyword	11938	eng-US	3	0		1
 0	392	1341	0	\N		ezdatetime	11939	eng-US	3	0		1
@@ -8832,6 +9171,9 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	387	1342	0	\N		ezstring	11942	eng-US	3	0		1
 0	388	1342	0	1045487555		ezxmltext	11943	eng-US	3	0		1
 0	389	1342	0	1045487555		ezxmltext	11944	eng-US	3	0		1
+11945	390	1342	0	1		ezboolean	11945	eng-US	3	1		1
+0	391	1342	0	\N		ezkeyword	11946	eng-US	3	0		1
+0	392	1342	0	\N		ezdatetime	11947	eng-US	3	0		1
 0	395	1342	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11948	eng-US	3	0		1
 0	386	1343	0	\N	Exponential	ezstring	11949	eng-US	3	0	exponential	1
 0	387	1343	0	\N	exponential	ezstring	11950	eng-US	3	0	exponential	1
@@ -8864,6 +9206,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 11977	390	1346	0	1		ezboolean	11977	eng-US	3	1		1
 0	391	1346	0	\N		ezkeyword	11978	eng-US	3	0		1
 0	392	1346	0	\N		ezdatetime	11979	eng-US	3	0		1
+0	386	1353	0	\N	classified advertisements	ezstring	12029	eng-US	3	0	classified advertisements	1
 0	395	1346	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	11980	eng-US	3	0		1
 0	386	1347	0	\N	visualizations	ezstring	11981	eng-US	3	0	visualizations	1
 0	387	1347	0	\N	visuals	ezstring	11982	eng-US	3	0	visuals	1
@@ -8913,7 +9256,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	391	1352	0	\N		ezkeyword	12026	eng-US	3	0		1
 0	392	1352	0	\N		ezdatetime	12027	eng-US	3	0		1
 0	395	1352	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12028	eng-US	3	0		1
-0	386	1353	0	\N	classified advertisements	ezstring	12029	eng-US	3	0	classified advertisements	1
 0	387	1353	0	\N	classifieds	ezstring	12030	eng-US	3	0	classifieds	1
 0	388	1353	0	1045487555		ezxmltext	12031	eng-US	3	0		1
 0	389	1353	0	1045487555		ezxmltext	12032	eng-US	3	0		1
@@ -8923,7 +9265,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	395	1353	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12036	eng-US	3	0		1
 0	386	1354	0	\N	ads	ezstring	12037	eng-US	3	0	ads	1
 0	387	1354	0	\N		ezstring	12038	eng-US	3	0		1
-0	182	1364	0	\N		ezdatetime	12114	eng-US	3	0		4
 0	388	1354	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>digital advertisements and marketing</paragraph></section>\n	ezxmltext	12039	eng-US	3	0		1
 0	389	1354	0	1045487555		ezxmltext	12040	eng-US	3	0		1
 12041	390	1354	0	1		ezboolean	12041	eng-US	3	1		1
@@ -8939,6 +9280,13 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	436	1356	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12058	eng-US	2	0		2
 0	278	1357	0	\N	A story's journey: submit, upcoming, diggs add up, popular while it is liked and new, then it makes room for newer stories.	ezstring	12059	eng-US	2	0	a story's journey: submit, upcoming, diggs add up, popular while it is liked and new, then it makes room for newer stories.	4
 0	279	1357	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12060	eng-US	2	0		4
+0	119	1362	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>How diggClone works</strong></paragraph><paragraph>How a story travels from submit to the front page, and why the lists are in their order, explained with pictures and simple examples.</paragraph></section>\n	ezxmltext	12096	eng-US	3	0		4
+0	156	1362	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>On this page:</strong> <link url_id="255">The objects on diggClone</link> · <link url_id="191">A story's journey</link> · <link url_id="192">How diggs add up</link> · <link url_id="193">Why lists are in this order</link> · <link url_id="194">Categories and feeds</link> · <link url_id="195">Watching it live: spy</link> · <link url_id="196">Being a good member</link> · <link url_id="197">Learn more</link></paragraph><paragraph>diggClone is a news site that its members run together. Members share stories, digg (vote for) the ones they like, and talk about them. This page explains, step by step and with pictures, how a story travels through the site and why the lists show stories in the order they do. You do not need to know any programming. If you can count, add and put things in order, you can follow every part of it.</paragraph><paragraph>All the members and stories on this page are made up for the examples: Ada, Ben, Cleo, Pip, Zara and Milo are not real accounts.</paragraph><section><header>The objects on diggClone</header><paragraph>Programmers like to describe a system as a set of <strong>objects</strong>. An object is a thing. Every object has <strong>properties</strong> (what it has) and <strong>actions</strong> (what it can do, or what can be done with it). diggClone is made of a handful of objects that work together.</paragraph><paragraph><embed view="embed" size="large" object_id="1356" custom:lightbox="1"/></paragraph><section><header>Member</header><paragraph>A Member is a person with an account.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a name, a profile page, the stories they submitted and the stories they dugg.</paragraph></li><li><paragraph><strong>Actions:</strong> submit a story, digg, undigg, comment, follow a category, follow another member, and report a story that breaks the rules.</paragraph></li></ul></paragraph></section><section><header>Story</header><paragraph>A Story is the thing members share.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a title, a link, a short description, a category, who shared it, when it was shared, its digg count and its comments.</paragraph></li><li><paragraph><strong>Kinds:</strong> a story can be a link to an article, an image, a YouTube video or an Instagram post. They all work the same way.</paragraph></li></ul></paragraph></section><section><header>Category</header><paragraph>A Category is a shelf for stories about one topic, such as news, science, programming or videos.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a name, a description, its stories and its own feed.</paragraph></li><li><paragraph><strong>Actions:</strong> members can follow it.</paragraph></li></ul></paragraph></section><section><header>Digg</header><paragraph>A Digg is one member saying &quot;I like this story&quot;.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> which member made it and which story it belongs to.</paragraph></li><li><paragraph><strong>Rule:</strong> one member can have one digg on a story, not more.</paragraph></li></ul></paragraph></section><section><header>Comment</header><paragraph>A Comment is a member's words below a story. It belongs to that story and to the member who wrote it.</paragraph></section><section><header>Feeds and Spy</header><paragraph>Feeds and Spy do not make anything new. They are windows: feeds carry stories to your feed reader, and Spy shows diggs as they happen.</paragraph></section></section><section><header>A story's journey</header><paragraph>Every story takes the same trip. Here it is in five steps.</paragraph><paragraph><embed view="embed" size="large" object_id="1357" custom:lightbox="1"/></paragraph><paragraph><ol><li><paragraph><strong>Submit.</strong> A member opens a category and uses the &quot;submit story&quot; menu to share a link, an image, a YouTube video or an Instagram post.</paragraph></li><li><paragraph><strong>Upcoming.</strong> The story shows up right away in its category and in the <link url_id="156">upcoming list</link>. This is where voting starts.</paragraph></li><li><paragraph><strong>Diggs add up.</strong> Members who read it and like it digg it. Every digg adds one to the story's count.</paragraph></li><li><paragraph><strong>Popular.</strong> When a story has been dugg by enough members while it is still new, it joins the popular list: the <link url_id="198">front page</link> and the <link url_id="179">stories page</link>. There, the most dugg stories come first.</paragraph></li><li><paragraph><strong>Making room.</strong> As time goes on, newer stories arrive and the older ones make room for them on the popular list. The story is not lost: it stays in its category, in <link url_id="155">All</link> and on its submitter's profile.</paragraph></li></ol></paragraph><section><header>A worked example</header><paragraph>Pip shares &quot;Robot Dog Learns to Fetch&quot; in the science category.</paragraph><paragraph><ul><li><paragraph>At once, the story is at the top of the upcoming list, because it is the newest.</paragraph></li><li><paragraph>Ada, Ben and Cleo read it, like it and digg it. Its count goes from 0 to 3.</paragraph></li><li><paragraph>More members digg it over the next days, so it climbs onto the popular list on the front page.</paragraph></li><li><paragraph>Later on, lots of newer stories have arrived. Pip's story makes room for them on the popular list, and it is still in science and in All for anyone to find.</paragraph></li></ul></paragraph></section></section><section><header>How diggs add up</header><paragraph>A digg count is the simplest kind of math: <strong>counting</strong>. But there is a rule that makes it fair: one person, one digg per story.</paragraph><paragraph><embed view="embed" size="large" object_id="1358" custom:lightbox="1"/></paragraph><section><header>When X happens, Y changes</header><paragraph><ul><li><paragraph><strong>When</strong> a member clicks &quot;digg it&quot;, <strong>then</strong> the story's count goes up by 1 and the button changes to &quot;UnDigg it&quot;.</paragraph></li><li><paragraph><strong>When</strong> a member clicks &quot;UnDigg it&quot;, <strong>then</strong> their digg is taken back and the count goes down by 1.</paragraph></li><li><paragraph><strong>When</strong> a member who has already dugg a story tries again, <strong>then</strong> nothing changes: their digg is already counted.</paragraph></li><li><paragraph><strong>When</strong> the count changes, <strong>then</strong> the new number shows up on the story, in the lists and on Spy.</paragraph></li></ul></paragraph></section><section><header>The math idea: a set of people</header><paragraph>Think of each story as having a basket. When someone diggs, their name card goes into the basket. A basket can hold only one card per person. The digg count is simply <strong>how many name cards are in the basket right now</strong>.</paragraph><paragraph><ul><li><paragraph>Ada diggs. Basket: Ada. Count: <strong>1</strong>.</paragraph></li><li><paragraph>Ben diggs. Basket: Ada, Ben. Count: <strong>2</strong>.</paragraph></li><li><paragraph>Cleo diggs. Basket: Ada, Ben, Cleo. Count: <strong>3</strong>.</paragraph></li><li><paragraph>Ben undiggs. Basket: Ada, Cleo. Count: <strong>2</strong>.</paragraph></li><li><paragraph>Ben diggs again. Basket: Ada, Cleo, Ben. Count: <strong>3</strong>.</paragraph></li><li><paragraph>Ada clicks again. Basket: Ada, Cleo, Ben (her card is already in). Count: still <strong>3</strong>.</paragraph></li></ul></paragraph><paragraph>That is why one person clicking many times does nothing, and why a story that many different people like gets the most diggs. <strong>More diggs from more people is what helps a story.</strong></paragraph></section></section><section><header>Why lists are in this order</header><paragraph>Putting a list in order is called <strong>sorting</strong>. Ranking is just sorting by a number. Each list on diggClone chooses two things: <strong>which stories</strong> go in, and <strong>what to sort them by</strong>.</paragraph><paragraph><embed view="embed" size="large" object_id="1359" custom:lightbox="1"/></paragraph><section><header>The lists</header><paragraph><ul><li><paragraph><link url_id="156">Upcoming</link>: every story, sorted by time, newest first.</paragraph></li><li><paragraph><link url_id="155">All</link>: every story, sorted by diggs, most first.</paragraph></li><li><paragraph><link url_id="198">Front page</link>, <link url_id="179">stories</link> and <link url_id="180">top stories</link>: the stories that are liked and still new, sorted by diggs, most first.</paragraph></li><li><paragraph>A <link url_id="158">category</link>: that category's stories, sorted by diggs, most first.</paragraph></li><li><paragraph><link url_id="182">Top users</link>: members, sorted by how many stories or comments they shared.</paragraph></li><li><paragraph><link url_id="157">Spy</link>: diggs, sorted by time, newest first.</paragraph></li></ul></paragraph></section><section><header>A worked example of sorting</header><paragraph>Four made-up stories have these digg counts: Moon Garden 7, Robot Dog 12, Tiny Volcano 3, Kite Club 9. To sort them with the most diggs first, find the biggest number, put it on top, and repeat with what is left:</paragraph><paragraph><ol><li><paragraph>Robot Dog (12)</paragraph></li><li><paragraph>Kite Club (9)</paragraph></li><li><paragraph>Moon Garden (7)</paragraph></li><li><paragraph>Tiny Volcano (3)</paragraph></li></ol></paragraph></section><section><header>The popular shelf</header><paragraph>The popular list is like the &quot;new and loved&quot; shelf in a library. A story has to pass two questions to be on it, and then the shelf is sorted by diggs.</paragraph><paragraph><embed view="embed" size="large" object_id="1360" custom:lightbox="1"/></paragraph></section><section><header>The time idea: making room</header><paragraph>Stories do not lose their diggs as they get older. A digg stays a digg. What changes is that the popular shelf is for stories that are still new. Like a &quot;new books&quot; shelf, older books move to the main shelves so the new ones have a place. This keeps the front page fresh, and it gives every new story its own chance.</paragraph></section><section><header>Top users: adding up</header><paragraph>The <link url_id="182">top users</link> page is an adding-up list. For each member it adds up the stories they submitted (Top submitters) and the comments they wrote (Top commenters), then sorts the members from most to fewest. For example, if Zara shared 5 stories, Pip 3 and Milo 2, the order is Zara, Pip, Milo.</paragraph></section></section><section><header>Categories and feeds</header><paragraph><ul><li><paragraph><strong>Categories:</strong> every story lives in one <link url_id="158">category</link>. Pick the one that fits your story best, so the people who follow that topic find it.</paragraph></li><li><paragraph><strong>Follow a category:</strong> press &quot;Follow&quot; on a category card. Your followed categories and their newest stories are on your &quot;My categories&quot; page.</paragraph></li><li><paragraph><strong>Follow a member:</strong> follow a member from their card in <link url_id="181">members</link>. The members you follow are on your &quot;People I follow&quot; page.</paragraph></li><li><paragraph><strong>Feeds:</strong> the Atom button gives you a feed of the <link url_id="127">front page stories</link>. Categories and member profiles have their own feed buttons. For a feed reader, there is also a <link url_id="199">list of every category's feed</link> in OPML.</paragraph></li></ul></paragraph></section><section><header>Watching it live: spy</header><paragraph><link url_id="157">Digg spy</link> is a window onto the site's voting. It shows the newest diggs at the top, with the story and its category, and it updates by itself every few seconds while you watch. It is the same picture for everybody, so it is a fun way to see what the community is reading right now.</paragraph></section><section><header>Being a good member</header><paragraph><ul><li><paragraph><strong>Digg what you really like.</strong> A digg means &quot;this is worth reading&quot;. The lists are only as good as the diggs that build them.</paragraph></li><li><paragraph><strong>Digg the original.</strong> If a story is already on the site, digg it instead of submitting it again.</paragraph></li><li><paragraph><strong>Choose the right category.</strong> It helps the right readers find your story.</paragraph></li><li><paragraph><strong>Be kind in the comments.</strong> Talk about the story, not about people.</paragraph></li><li><paragraph><strong>Report a story that breaks the rules.</strong> Use the &quot;Moderate this story&quot; link on the story page and pick a reason: spam, off topic, poor quality or inappropriate. The moderators take it from there, following the <link url_id="184">moderation policy</link>.</paragraph></li><li><paragraph><strong>Bots play by the same rules.</strong> Members can make their own API keys and write small programs that read stories, submit, digg and undigg. A program always acts as its member, with that member's permissions. See <link url_id="159">the API page</link>.</paragraph></li></ul></paragraph></section><section><header>Learn more</header><paragraph><ul><li><paragraph><link url_id="189">About diggClone</link>: who, what, when, where and why in a few lines.</paragraph></li><li><paragraph><link url_id="160">Introductions to diggClone</link>: accounts, stories, votes and everything else in one page.</paragraph></li><li><paragraph><link url_id="184">Moderation policy</link>, <link url_id="185">terms of service</link> and <link url_id="186">privacy policy</link>.</paragraph></li><li><paragraph><link url_id="183">Open source</link>: diggClone is free software under the GNU GPL, version 2 or later.</paragraph></li></ul></paragraph></section></section>\n	ezxmltext	12097	eng-US	3	0		4
+12098	158	1362	0	0		ezboolean	12098	eng-US	3	0		4
+0	181	1362	0	\N		ezkeyword	12099	eng-US	3	0		4
+0	182	1362	0	\N		ezdatetime	12100	eng-US	3	0		4
+0	4	1363	0	\N	rest	ezstring	12101	eng-US	3	0	rest	4
+0	155	1363	0	\N		ezstring	12102	eng-US	3	0		4
 0	280	1357	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories.png" suffix="png" basename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories.png" original_filename="106804.png" mime_type="image/png" width="1440" height="1760" alternative_text="Diagram of a story's journey in five steps: 1 Submit, a member shares a story. 2 Upcoming, it shows up right away. 3 Diggs add up, members digg what they like. 4 Popular, a story that is liked and still new reaches the front page. 5 Making room, newer stories take its place. It always stays in its category and in All." alias_key="1293033771" timestamp="1796972316"><original attribute_id="12061" attribute_version="4" attribute_language="eng-US"/><alias name="small" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_small.png" mime_type="image/png" width="100" height="122" alias_key="18164146" timestamp="1796979721" is_valid="1"/><alias name="medium" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_medium.png" mime_type="image/png" width="200" height="244" alias_key="3736024005" timestamp="1796979721" is_valid="1"/><alias name="listitem" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_listitem.png" mime_type="image/png" width="130" height="158" alias_key="379714049" timestamp="1796979722" is_valid="1"/><alias name="articleimage" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_articleimage.png" mime_type="image/png" width="170" height="207" alias_key="2840217775" timestamp="1796979722" is_valid="1"/><alias name="articlethumbnail" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_articlethumbnail.png" mime_type="image/png" width="70" height="85" alias_key="4060333652" timestamp="1796979722" is_valid="1"/><alias name="gallerythumbnail" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_gallerythumbnail.png" mime_type="image/png" width="81" height="99" alias_key="4103440102" timestamp="1796979723" is_valid="1"/><alias name="galleryline" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_galleryline.png" mime_type="image/png" width="70" height="85" alias_key="913981729" timestamp="1796979723" is_valid="1"/><alias name="imagelarge" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_imagelarge.png" mime_type="image/png" width="550" height="672" alias_key="816496768" timestamp="1796979724" is_valid="1"/><alias name="large" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_large.png" mime_type="image/png" width="360" height="440" alias_key="3448122496" timestamp="1796993062" is_valid="1"/><alias name="rss" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_rss.png" mime_type="image/png" width="25" height="31" alias_key="3240742506" timestamp="1796979725" is_valid="1"/><alias name="logo" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_logo.png" mime_type="image/png" width="29" height="36" alias_key="2290415655" timestamp="1796979725" is_valid="1"/><alias name="infoboximage" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_infoboximage.png" mime_type="image/png" width="75" height="91" alias_key="2355174995" timestamp="1796979725" is_valid="1"/><alias name="billboard" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_billboard.png" mime_type="image/png" width="764" height="933" alias_key="3500035376" timestamp="1796979725" is_valid="1"/><alias name="multiuploadthumbnail" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_multiuploadthumbnail.png" mime_type="image/png" width="65" height="80" alias_key="63312607" timestamp="1796979725" is_valid="1"/><alias name="ezsmoothgallery" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_ezsmoothgallery.png" mime_type="image/png" width="327" height="399" alias_key="164425863" timestamp="1796979726" is_valid="1"/><alias name="image_galerie" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_image_galerie.png" mime_type="image/png" width="327" height="399" alias_key="3750772590" timestamp="1796979726" is_valid="1"/><alias name="vignette_galerie" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_vignette_galerie.png" mime_type="image/png" width="122" height="150" alias_key="2248664487" timestamp="1796979726" is_valid="1"/><alias name="opengraph" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_opengraph.png" mime_type="image/png" width="981" height="1200" alias_key="3322002529" timestamp="1796979727" is_valid="1"/><alias name="reference" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_reference.png" mime_type="image/png" width="490" height="600" alias_key="2605465115" timestamp="1796979727" is_valid="1"/><alias name="tiny" filename="a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories/12061-4-eng-US/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories_tiny.png" mime_type="image/png" width="24" height="30" alias_key="2535682897" timestamp="1796979727" is_valid="1"/></ezimage>\n	ezimage	12061	eng-US	2	0		4
 0	281	1357	0	\N		ezkeyword	12062	eng-US	2	0		4
 0	282	1357	0	\N		ezsrrating	12063	eng-US	2	0		4
@@ -8953,14 +9301,16 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	436	1358	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12072	eng-US	2	0		4
 0	278	1359	0	\N	Ranking is sorting: four made-up stories put in order with the most diggs first; the Upcoming list sorts by time instead.	ezstring	12073	eng-US	2	0	ranking is sorting: four made-up stories put in order with the most diggs first; the upcoming list sorts by time instead.	4
 0	279	1359	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12074	eng-US	2	0		4
+0	119	1363	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Build your own bot for diggClone</strong></paragraph><paragraph>Read stories, post stories, digg and undigg with your own small program. Simple steps and examples you can copy.</paragraph></section>\n	ezxmltext	12103	eng-US	3	0		4
+0	156	1363	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>You can write a small program (a &quot;bot&quot; or &quot;agent&quot;) that uses diggClone for you. It works with your account and your rights. It can never do more than you can do yourself.</paragraph><section><header>What your bot can do</header><paragraph><ul><li><paragraph>Read the list of categories.</paragraph></li><li><paragraph>Read the newest stories.</paragraph></li><li><paragraph>Post a new story.</paragraph></li><li><paragraph>Digg a story.</paragraph></li><li><paragraph>Undigg a story (take your digg back).</paragraph></li></ul></paragraph></section><section><header>Step 1: Get your key</header><paragraph>A key is a secret code. Your bot sends it with every call, so diggClone knows the bot works for you.</paragraph><paragraph><strong>1.</strong> Sign in on diggClone.</paragraph><paragraph><strong>2.</strong> Open <strong>account</strong>, then <strong>My account</strong> (<link url_id="200">/user/edit</link>).</paragraph><paragraph><strong>3.</strong> In the <strong>API keys</strong> box, click <strong>Manage my API keys</strong> (<link url_id="201">/apikey/list</link>).</paragraph><paragraph><embed view="embed" size="large" object_id="1507" custom:lightbox="1"/></paragraph><paragraph><strong>4.</strong> Type a name for your key, like &quot;my news bot&quot;. The name helps you remember which bot uses which key.</paragraph><paragraph><strong>5.</strong> Pick what the key may do. Tick only what your bot needs:</paragraph><paragraph><ul><li><paragraph><strong>read</strong> reads categories and stories.</paragraph></li><li><paragraph><strong>publish</strong> posts stories.</paragraph></li><li><paragraph><strong>vote</strong> diggs and undiggs.</paragraph></li></ul></paragraph><paragraph><strong>6.</strong> Pick how long the key lives (for example 90 days). After that it stops working, and you make a new one.</paragraph><paragraph><strong>7.</strong> Click <strong>Make the key</strong>.</paragraph><paragraph><embed view="embed" size="large" object_id="1508" custom:lightbox="1"/></paragraph><paragraph><strong>8.</strong> Copy the key right away. It starts with <strong>expk_</strong>. You see it only once. Click <strong>Copy key</strong>, or select it.</paragraph><paragraph><embed view="embed" size="large" object_id="1509" custom:lightbox="1"/></paragraph><paragraph>You can have up to 10 keys. The list shows each key, what it may do, when it was last used, and when it ends.</paragraph><paragraph>Keep your key secret, like a password. Never put it in your code or on a web page. Put it in an environment variable called <strong>DIGG_API_KEY</strong>:</paragraph><paragraph><literal>export DIGG_API_KEY=expk_YOUR_KEY</literal></paragraph><paragraph>To stop a key, open <link url_id="201">/apikey/list</link>, click <strong>Revoke</strong> next to it, then <strong>Revoke the key</strong>. From then on, every call with that key gets the answer 401. Do this at once if a key leaks.</paragraph><paragraph><embed view="embed" size="large" object_id="1510" custom:lightbox="1"/></paragraph></section><section><header>Step 2: Your first call</header><paragraph>Type this in a terminal:</paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; &quot;https://example.com/api/digg/v1/stories?limit=1&quot;</literal></paragraph><paragraph>You get back the newest story:</paragraph><paragraph><literal>{\n  &quot;stories&quot;: [\n    {\n      &quot;objectId&quot;: 12345,\n      &quot;nodeId&quot;: 23456,\n      &quot;class&quot;: &quot;story&quot;,\n      &quot;title&quot;: &quot;A story title&quot;,\n      &quot;link&quot;: &quot;https://example.org/the-story&quot;,\n      &quot;url&quot;: &quot;https://example.com/c/worldnews/a-story-title&quot;,\n      &quot;category&quot;: &quot;worldnews&quot;,\n      &quot;published&quot;: &quot;2026-11-29T06:16:25-08:00&quot;\n    }\n  ],\n  &quot;limit&quot;: 1,\n  &quot;offset&quot;: 0\n}</literal></paragraph><paragraph>That is it. Your key works.</paragraph><paragraph>If you get 401 instead, the key is wrong, revoked or expired, or DIGG_API_KEY is empty. Try <strong>echo $DIGG_API_KEY</strong> to see it.</paragraph><paragraph>Answers may also have a part called <strong>debug</strong>. Your bot can skip it.</paragraph></section><section><header>Every call, one by one</header><paragraph>All calls start with <strong>/api/digg/v1</strong>. Every call needs the header <strong>Authorization: Bearer</strong> and your key. Answers are JSON.</paragraph><section><header>List the categories</header><paragraph><ul><li><paragraph><strong>Call:</strong> GET /api/digg/v1/categories</paragraph></li><li><paragraph><strong>Key needs:</strong> read</paragraph></li><li><paragraph><strong>You send:</strong> nothing</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/categories</literal></paragraph><paragraph><literal>{\n  &quot;categories&quot;: [\n    { &quot;identifier&quot;: &quot;ads&quot;, &quot;name&quot;: &quot;ads&quot;, &quot;nodeId&quot;: 9094, &quot;url&quot;: &quot;https://example.com/c/ads&quot;, &quot;canSubmit&quot;: true },\n    { &quot;identifier&quot;: &quot;apple&quot;, &quot;name&quot;: &quot;apple&quot;, &quot;nodeId&quot;: 689, &quot;url&quot;: &quot;https://example.com/c/apple&quot;, &quot;canSubmit&quot;: true }\n  ]\n}</literal></paragraph><paragraph><strong>canSubmit</strong> tells you if you may post a story in that category.</paragraph></section><section><header>List the newest stories</header><paragraph><ul><li><paragraph><strong>Call:</strong> GET /api/digg/v1/stories</paragraph></li><li><paragraph><strong>Key needs:</strong> read</paragraph></li><li><paragraph><strong>You can send:</strong> category (like worldnews), limit (1 to 50, normally 20), offset (how many to skip, for the next page)</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; &quot;https://example.com/api/digg/v1/stories?category=worldnews&amp;limit=2&quot;</literal></paragraph><paragraph><literal>{\n  &quot;stories&quot;: [\n    {\n      &quot;objectId&quot;: 12345,\n      &quot;nodeId&quot;: 23456,\n      &quot;class&quot;: &quot;story&quot;,\n      &quot;title&quot;: &quot;A story title&quot;,\n      &quot;link&quot;: &quot;https://example.org/the-story&quot;,\n      &quot;url&quot;: &quot;https://example.com/c/worldnews/a-story-title&quot;,\n      &quot;category&quot;: &quot;worldnews&quot;,\n      &quot;published&quot;: &quot;2026-11-29T06:16:25-08:00&quot;\n    }\n  ],\n  &quot;limit&quot;: 2,\n  &quot;offset&quot;: 0\n}</literal></paragraph><paragraph><strong>link</strong> is the page the story points to. <strong>url</strong> is the story on diggClone. You need <strong>objectId</strong> to digg.</paragraph></section><section><header>Post a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/submit</paragraph></li><li><paragraph><strong>Key needs:</strong> publish</paragraph></li><li><paragraph><strong>You send:</strong> title (3 to 255 letters), url (starts with http:// or https://), category (from the category list), description (1 to 5000 letters)</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; -H &quot;Content-Type: application/json&quot; \\\n  -d '{&quot;title&quot;:&quot;A story worth reading&quot;,&quot;url&quot;:&quot;https://example.org/a-story&quot;,&quot;category&quot;:&quot;apps&quot;,&quot;description&quot;:&quot;Why it matters.&quot;}' \\\n  https://example.com/api/digg/v1/story/submit</literal></paragraph><paragraph><literal>{ &quot;message&quot;: &quot;Created&quot;, &quot;objectId&quot;: 12345, &quot;status&quot;: &quot;pending&quot; }</literal></paragraph><paragraph>The answer code is 201. <strong>pending</strong> means a person checks your story before everyone can see it.</paragraph><paragraph>If something is missing or wrong, you get 400 and a list of what to fix:</paragraph><paragraph><literal>{\n  &quot;error&quot;: &quot;invalid&quot;,\n  &quot;fields&quot;: {\n    &quot;title&quot;: &quot;A title of 3 to 255 characters is required.&quot;,\n    &quot;url&quot;: &quot;A valid http or https address is required.&quot;,\n    &quot;description&quot;: &quot;A description of 1 to 5000 characters is required.&quot;,\n    &quot;category&quot;: &quot;Unknown category: GET /api/digg/v1/categories lists them.&quot;\n  }\n}</literal></paragraph><paragraph>If you may not post in that category, you get 403:</paragraph><paragraph><literal>{ &quot;error&quot;: &quot;access_denied&quot;, &quot;error_message&quot;: &quot;You may not post a story in this category.&quot; }</literal></paragraph></section><section><header>Digg a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/OBJECT_ID/digg</paragraph></li><li><paragraph><strong>Key needs:</strong> vote</paragraph></li><li><paragraph><strong>You send:</strong> nothing (the objectId goes in the address)</paragraph></li></ul></paragraph><paragraph><literal>curl -X POST -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/story/12345/digg</literal></paragraph><paragraph><literal>{ &quot;objectId&quot;: 12345, &quot;vote&quot;: &quot;digg&quot;, &quot;diggs&quot;: { &quot;digg&quot;: 4, &quot;undigg&quot;: 1 } }</literal></paragraph><paragraph>You have one vote per story. Digging the same story again changes nothing. <strong>diggs.digg</strong> is the number of diggs the story shows.</paragraph></section><section><header>Undigg a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/OBJECT_ID/undigg</paragraph></li><li><paragraph><strong>Key needs:</strong> vote</paragraph></li><li><paragraph><strong>You send:</strong> nothing</paragraph></li></ul></paragraph><paragraph><literal>curl -X POST -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/story/12345/undigg</literal></paragraph><paragraph><literal>{ &quot;objectId&quot;: 12345, &quot;vote&quot;: &quot;undigg&quot;, &quot;diggs&quot;: { &quot;digg&quot;: 3, &quot;undigg&quot;: 2 } }</literal></paragraph></section></section><section><header>When something goes wrong</header><paragraph><table border="0"><tr><th><paragraph>Code</paragraph></th><th><paragraph>What it means</paragraph></th><th><paragraph>What to do</paragraph></th></tr><tr><td><paragraph>400</paragraph></td><td><paragraph>Something you sent is missing or wrong. The answer lists it under &quot;fields&quot;.</paragraph></td><td><paragraph>Fix it and try again.</paragraph></td></tr><tr><td><paragraph>401</paragraph></td><td><paragraph>No key, a wrong key, or a revoked or expired key. The answer is empty or says &quot;invalid_token&quot;.</paragraph></td><td><paragraph>Check DIGG_API_KEY, or make a new key.</paragraph></td></tr><tr><td><paragraph>403</paragraph></td><td><paragraph>&quot;insufficient_scope&quot;: your key may not do this. Or &quot;access_denied&quot;: you may not do this.</paragraph></td><td><paragraph>Make a key with the right boxes ticked.</paragraph></td></tr><tr><td><paragraph>404</paragraph></td><td><paragraph>&quot;not_found&quot;: there is no such story, or you may not see it.</paragraph></td><td><paragraph>Check the objectId.</paragraph></td></tr><tr><td><paragraph>405</paragraph></td><td><paragraph>Wrong method, like GET on a POST call.</paragraph></td><td><paragraph>Use POST for submit, digg and undigg.</paragraph></td></tr><tr><td><paragraph>429</paragraph></td><td><paragraph>Too fast. The answer says &quot;challenge&quot;.</paragraph></td><td><paragraph>Wait one minute, then go on more slowly.</paragraph></td></tr></table></paragraph></section><section><header>Complete bots to copy</header><paragraph>Each one reads your key from DIGG_API_KEY. Never write the key into the code.</paragraph><section><header>Bash: show the newest stories in a category</header><paragraph>Needs curl and jq.</paragraph><paragraph><literal>#!/usr/bin/env bash\n# Show the newest stories in one category.\n# Use: DIGG_API_KEY=expk_... ./newest.sh worldnews 5\ncategory=&quot;${1:-news}&quot;\ncount=&quot;${2:-10}&quot;\ncurl -s --fail-with-body \\\n  -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; \\\n  -A &quot;my-digg-bot/1.0&quot; \\\n  &quot;https://example.com/api/digg/v1/stories?category=$category&amp;limit=$count&quot; \\\n| jq -r '.stories[] | &quot;\\(.published)  \\(.title)  \\(.url)&quot;'</literal></paragraph></section><section><header>Python 3: digg stories that have a word in the title</header><paragraph>Needs the requests package (pip install requests). It waits when it goes too fast.</paragraph><paragraph><literal>#!/usr/bin/env python3\n# Digg every new story whose title has a word in it.\n# Use: DIGG_API_KEY=expk_... python3 digg_bot.py linux\nimport os\nimport sys\nimport time\n\nimport requests\n\nAPI = &quot;https://example.com/api/digg/v1&quot;\nWORD = sys.argv[1].lower() if len(sys.argv) &gt; 1 else &quot;linux&quot;\ns = requests.Session()\ns.headers[&quot;Authorization&quot;] = &quot;Bearer &quot; + os.environ[&quot;DIGG_API_KEY&quot;]\ns.headers[&quot;User-Agent&quot;] = &quot;my-digg-bot/1.0&quot;\n\ndef call(method, path, **kw):\n    &quot;&quot;&quot;Calls the API. On 429 (too fast) it waits a minute and tries again.&quot;&quot;&quot;\n    for _ in range(5):\n        r = s.request(method, API + path, timeout=30, **kw)\n        if r.status_code != 429:\n            r.raise_for_status()\n            return r.json()\n        print(&quot;Too fast. Waiting 60 seconds...&quot;)\n        time.sleep(60)\n    raise SystemExit(&quot;Still too fast. Try again later.&quot;)\n\nstories = call(&quot;GET&quot;, &quot;/stories&quot;, params={&quot;limit&quot;: 20})[&quot;stories&quot;]\nfor story in stories:\n    if WORD in story[&quot;title&quot;].lower():\n        answer = call(&quot;POST&quot;, f&quot;/story/{story['objectId']}/digg&quot;)\n        print(&quot;Dugg:&quot;, story[&quot;title&quot;], &quot;- diggs now:&quot;, answer[&quot;diggs&quot;][&quot;digg&quot;])\n    time.sleep(1)  # be kind: about one call a second</literal></paragraph></section><section><header>Node.js: post a story</header><paragraph>Needs Node.js 18 or newer.</paragraph><paragraph><literal>// Post a story. Needs Node.js 18 or newer (fetch is built in).\n// Use: DIGG_API_KEY=expk_... node submit.mjs\nconst answer = await fetch(&quot;https://example.com/api/digg/v1/story/submit&quot;, {\n  method: &quot;POST&quot;,\n  headers: {\n    &quot;Authorization&quot;: &quot;Bearer &quot; + process.env.DIGG_API_KEY,\n    &quot;Content-Type&quot;: &quot;application/json&quot;,\n    &quot;User-Agent&quot;: &quot;my-digg-bot/1.0&quot;,\n  },\n  body: JSON.stringify({\n    title: &quot;A story worth reading&quot;,\n    url: &quot;https://example.org/a-story&quot;,\n    category: &quot;apps&quot;,\n    description: &quot;Why this story matters, in a sentence or two.&quot;,\n  }),\n});\nconst data = await answer.json();\nif (answer.status === 201) {\n  console.log(&quot;Posted! Story&quot;, data.objectId, &quot;is&quot;, data.status);\n} else {\n  console.log(&quot;Not posted:&quot;, answer.status, data);\n}</literal></paragraph></section><section><header>PHP: where may I post, and what is new?</header><paragraph>Needs PHP with curl.</paragraph><paragraph><literal>&lt;?php\n// List the categories you may post in, and the newest story.\n// Use: DIGG_API_KEY=expk_... php categories.php\nfunction digg( $path )\n{\n    $c = curl_init( 'https://example.com/api/digg/v1' . $path );\n    curl_setopt_array( $c, array(\n        CURLOPT_RETURNTRANSFER =&gt; true,\n        CURLOPT_USERAGENT =&gt; 'my-digg-bot/1.0',\n        CURLOPT_HTTPHEADER =&gt; array( 'Authorization: Bearer ' . getenv( 'DIGG_API_KEY' ) ),\n    ) );\n    $body = curl_exec( $c );\n    $code = curl_getinfo( $c, CURLINFO_HTTP_CODE );\n    if ( $code !== 200 )\n        exit( &quot;Error $code: $body\\n&quot; );\n    return json_decode( $body, true );\n}\n\nforeach ( digg( '/categories' )['categories'] as $cat )\n    if ( $cat['canSubmit'] )\n        echo &quot;You may post in: {$cat['identifier']}\\n&quot;;\n\n$newest = digg( '/stories?limit=1' )['stories'][0];\necho &quot;Newest story: {$newest['title']} ({$newest['url']})\\n&quot;;</literal></paragraph></section></section><section><header>Be a good bot</header><paragraph><ul><li><paragraph><strong>Go slow.</strong> About one call a second is great. diggClone counts all calls from your address. After about 120 calls in one minute you get 429 for a while. One key may also make at most 120 calls a minute.</paragraph></li><li><paragraph><strong>Say who you are.</strong> Send a User-Agent like &quot;my-digg-bot/1.0&quot;.</paragraph></li><li><paragraph><strong>No spam.</strong> Post only real, useful stories. Do not digg the same kind of thing over and over.</paragraph></li><li><paragraph><strong>People check new stories.</strong> A posted story starts as &quot;pending&quot; until it is approved.</paragraph></li><li><paragraph><strong>Your key is you.</strong> Everything your bot does is done by your account. If a key leaks, revoke it right away on <link url_id="201">/apikey/list</link>.</paragraph></li></ul></paragraph></section><section><header>Links</header><paragraph><ul><li><paragraph>Your account: <link url_id="200">/user/edit</link></paragraph></li><li><paragraph>Your API keys: <link url_id="201">/apikey/list</link></paragraph></li><li><paragraph>This guide in the code: <link url_id="202">doc/build-your-own-agent.md</link></paragraph></li></ul></paragraph></section></section>\n	ezxmltext	12104	eng-US	3	0		4
+12105	158	1363	0	1		ezboolean	12105	eng-US	3	1		4
+0	181	1363	0	\N		ezkeyword	12106	eng-US	3	0		4
 0	280	1359	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead.png" suffix="png" basename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead.png" original_filename="106806.png" mime_type="image/png" width="1440" height="1760" alternative_text="Four made-up stories before and after sorting by diggs. Before: Moon Garden 7, Robot Dog 12, Tiny Volcano 3, Kite Club 9. After, most diggs first: Robot Dog 12, Kite Club 9, Moon Garden 7, Tiny Volcano 3. Below: the Upcoming list uses the same idea but sorts by time, newest first." alias_key="1293033771" timestamp="1796972318"><original attribute_id="12075" attribute_version="4" attribute_language="eng-US"/><alias name="small" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_small.png" mime_type="image/png" width="100" height="122" alias_key="18164146" timestamp="1796979731" is_valid="1"/><alias name="medium" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_medium.png" mime_type="image/png" width="200" height="244" alias_key="3736024005" timestamp="1796979731" is_valid="1"/><alias name="listitem" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_listitem.png" mime_type="image/png" width="130" height="158" alias_key="379714049" timestamp="1796979731" is_valid="1"/><alias name="articleimage" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_articleimage.png" mime_type="image/png" width="170" height="207" alias_key="2840217775" timestamp="1796979731" is_valid="1"/><alias name="articlethumbnail" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_articlethumbnail.png" mime_type="image/png" width="70" height="85" alias_key="4060333652" timestamp="1796979731" is_valid="1"/><alias name="gallerythumbnail" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_gallerythumbnail.png" mime_type="image/png" width="81" height="99" alias_key="4103440102" timestamp="1796979731" is_valid="1"/><alias name="galleryline" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_galleryline.png" mime_type="image/png" width="70" height="85" alias_key="913981729" timestamp="1796979731" is_valid="1"/><alias name="imagelarge" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_imagelarge.png" mime_type="image/png" width="550" height="672" alias_key="816496768" timestamp="1796979732" is_valid="1"/><alias name="large" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_large.png" mime_type="image/png" width="360" height="440" alias_key="3448122496" timestamp="1796993064" is_valid="1"/><alias name="rss" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_rss.png" mime_type="image/png" width="25" height="31" alias_key="3240742506" timestamp="1796979732" is_valid="1"/><alias name="logo" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_logo.png" mime_type="image/png" width="29" height="36" alias_key="2290415655" timestamp="1796979732" is_valid="1"/><alias name="infoboximage" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_infoboximage.png" mime_type="image/png" width="75" height="91" alias_key="2355174995" timestamp="1796979732" is_valid="1"/><alias name="billboard" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_billboard.png" mime_type="image/png" width="764" height="933" alias_key="3500035376" timestamp="1796979732" is_valid="1"/><alias name="multiuploadthumbnail" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_multiuploadthumbnail.png" mime_type="image/png" width="65" height="80" alias_key="63312607" timestamp="1796979733" is_valid="1"/><alias name="ezsmoothgallery" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_ezsmoothgallery.png" mime_type="image/png" width="327" height="399" alias_key="164425863" timestamp="1796979733" is_valid="1"/><alias name="image_galerie" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_image_galerie.png" mime_type="image/png" width="327" height="399" alias_key="3750772590" timestamp="1796979733" is_valid="1"/><alias name="vignette_galerie" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_vignette_galerie.png" mime_type="image/png" width="122" height="150" alias_key="2248664487" timestamp="1796979733" is_valid="1"/><alias name="opengraph" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_opengraph.png" mime_type="image/png" width="981" height="1200" alias_key="3322002529" timestamp="1796979734" is_valid="1"/><alias name="reference" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_reference.png" mime_type="image/png" width="490" height="600" alias_key="2605465115" timestamp="1796979734" is_valid="1"/><alias name="tiny" filename="ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead/12075-4-eng-US/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead_tiny.png" mime_type="image/png" width="24" height="30" alias_key="2535682897" timestamp="1796979734" is_valid="1"/></ezimage>\n	ezimage	12075	eng-US	2	0		4
 0	281	1359	0	\N		ezkeyword	12076	eng-US	2	0		4
 0	282	1359	0	\N		ezsrrating	12077	eng-US	2	0		4
 0	283	1359	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12078	eng-US	2	0		4
 0	436	1359	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12079	eng-US	2	0		4
 0	278	1360	0	\N	The popular shelf: liked by enough members and still fairly new means the front page, most dugg first; if not, Upcoming, All and its category.	ezstring	12080	eng-US	2	0	the popular shelf: liked by enough members and still fairly new means the front page, most dugg first; if not, upcoming, all and its category.	4
-0	4	1365	0	\N	terms of service	ezstring	12115	eng-US	3	0	terms of service	2
-0	155	1365	0	\N	terms	ezstring	12116	eng-US	3	0	terms	2
 0	279	1360	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12081	eng-US	2	0		4
 0	280	1360	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category.png" suffix="png" basename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category.png" original_filename="106807.png" mime_type="image/png" width="1440" height="1760" alternative_text="Flow chart of the popular shelf: a story goes through two questions. Is it liked by enough members? Is it still fairly new? When both answers are yes, it is on the popular shelf, the front page, most dugg first. When not yet, or not any more, it is still in Upcoming, All and its category." alias_key="1293033771" timestamp="1796972318"><original attribute_id="12082" attribute_version="4" attribute_language="eng-US"/><alias name="small" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_small.png" mime_type="image/png" width="100" height="122" alias_key="18164146" timestamp="1796979734" is_valid="1"/><alias name="medium" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_medium.png" mime_type="image/png" width="200" height="244" alias_key="3736024005" timestamp="1796979734" is_valid="1"/><alias name="listitem" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_listitem.png" mime_type="image/png" width="130" height="158" alias_key="379714049" timestamp="1796979735" is_valid="1"/><alias name="articleimage" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_articleimage.png" mime_type="image/png" width="170" height="207" alias_key="2840217775" timestamp="1796979735" is_valid="1"/><alias name="articlethumbnail" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_articlethumbnail.png" mime_type="image/png" width="70" height="85" alias_key="4060333652" timestamp="1796979735" is_valid="1"/><alias name="gallerythumbnail" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_gallerythumbnail.png" mime_type="image/png" width="81" height="99" alias_key="4103440102" timestamp="1796979735" is_valid="1"/><alias name="galleryline" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_galleryline.png" mime_type="image/png" width="70" height="85" alias_key="913981729" timestamp="1796979736" is_valid="1"/><alias name="imagelarge" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_imagelarge.png" mime_type="image/png" width="550" height="672" alias_key="816496768" timestamp="1796979736" is_valid="1"/><alias name="large" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_large.png" mime_type="image/png" width="360" height="440" alias_key="3448122496" timestamp="1796993064" is_valid="1"/><alias name="rss" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_rss.png" mime_type="image/png" width="25" height="31" alias_key="3240742506" timestamp="1796979736" is_valid="1"/><alias name="logo" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_logo.png" mime_type="image/png" width="29" height="36" alias_key="2290415655" timestamp="1796979736" is_valid="1"/><alias name="infoboximage" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_infoboximage.png" mime_type="image/png" width="75" height="91" alias_key="2355174995" timestamp="1796979736" is_valid="1"/><alias name="billboard" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_billboard.png" mime_type="image/png" width="764" height="933" alias_key="3500035376" timestamp="1796979736" is_valid="1"/><alias name="multiuploadthumbnail" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_multiuploadthumbnail.png" mime_type="image/png" width="65" height="80" alias_key="63312607" timestamp="1796979736" is_valid="1"/><alias name="ezsmoothgallery" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_ezsmoothgallery.png" mime_type="image/png" width="327" height="399" alias_key="164425863" timestamp="1796979737" is_valid="1"/><alias name="image_galerie" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_image_galerie.png" mime_type="image/png" width="327" height="399" alias_key="3750772590" timestamp="1796979737" is_valid="1"/><alias name="vignette_galerie" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_vignette_galerie.png" mime_type="image/png" width="122" height="150" alias_key="2248664487" timestamp="1796979737" is_valid="1"/><alias name="opengraph" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_opengraph.png" mime_type="image/png" width="981" height="1200" alias_key="3322002529" timestamp="1796979737" is_valid="1"/><alias name="reference" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_reference.png" mime_type="image/png" width="490" height="600" alias_key="2605465115" timestamp="1796979737" is_valid="1"/><alias name="tiny" filename="the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US" url="var/site/storage/images/media/images/about-diagrams/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category/12082-4-eng-US/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category_tiny.png" mime_type="image/png" width="24" height="30" alias_key="2535682897" timestamp="1796979737" is_valid="1"/></ezimage>\n	ezimage	12082	eng-US	2	0		4
 0	281	1360	0	\N		ezkeyword	12083	eng-US	2	0		4
@@ -8976,17 +9326,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	182	1361	0	\N		ezdatetime	12093	eng-US	3	0		4
 0	4	1362	0	\N	algorithm	ezstring	12094	eng-US	3	0	algorithm	4
 0	155	1362	0	\N		ezstring	12095	eng-US	3	0		4
-0	119	1362	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>How diggClone works</strong></paragraph><paragraph>How a story travels from submit to the front page, and why the lists are in their order, explained with pictures and simple examples.</paragraph></section>\n	ezxmltext	12096	eng-US	3	0		4
-0	156	1362	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>On this page:</strong> <link url_id="255">The objects on diggClone</link> · <link url_id="191">A story's journey</link> · <link url_id="192">How diggs add up</link> · <link url_id="193">Why lists are in this order</link> · <link url_id="194">Categories and feeds</link> · <link url_id="195">Watching it live: spy</link> · <link url_id="196">Being a good member</link> · <link url_id="197">Learn more</link></paragraph><paragraph>diggClone is a news site that its members run together. Members share stories, digg (vote for) the ones they like, and talk about them. This page explains, step by step and with pictures, how a story travels through the site and why the lists show stories in the order they do. You do not need to know any programming. If you can count, add and put things in order, you can follow every part of it.</paragraph><paragraph>All the members and stories on this page are made up for the examples: Ada, Ben, Cleo, Pip, Zara and Milo are not real accounts.</paragraph><section><header>The objects on diggClone</header><paragraph>Programmers like to describe a system as a set of <strong>objects</strong>. An object is a thing. Every object has <strong>properties</strong> (what it has) and <strong>actions</strong> (what it can do, or what can be done with it). diggClone is made of a handful of objects that work together.</paragraph><paragraph><embed view="embed" size="large" object_id="1356" custom:lightbox="1"/></paragraph><section><header>Member</header><paragraph>A Member is a person with an account.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a name, a profile page, the stories they submitted and the stories they dugg.</paragraph></li><li><paragraph><strong>Actions:</strong> submit a story, digg, undigg, comment, follow a category, follow another member, and report a story that breaks the rules.</paragraph></li></ul></paragraph></section><section><header>Story</header><paragraph>A Story is the thing members share.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a title, a link, a short description, a category, who shared it, when it was shared, its digg count and its comments.</paragraph></li><li><paragraph><strong>Kinds:</strong> a story can be a link to an article, an image, a YouTube video or an Instagram post. They all work the same way.</paragraph></li></ul></paragraph></section><section><header>Category</header><paragraph>A Category is a shelf for stories about one topic, such as news, science, programming or videos.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> a name, a description, its stories and its own feed.</paragraph></li><li><paragraph><strong>Actions:</strong> members can follow it.</paragraph></li></ul></paragraph></section><section><header>Digg</header><paragraph>A Digg is one member saying &quot;I like this story&quot;.</paragraph><paragraph><ul><li><paragraph><strong>Properties:</strong> which member made it and which story it belongs to.</paragraph></li><li><paragraph><strong>Rule:</strong> one member can have one digg on a story, not more.</paragraph></li></ul></paragraph></section><section><header>Comment</header><paragraph>A Comment is a member's words below a story. It belongs to that story and to the member who wrote it.</paragraph></section><section><header>Feeds and Spy</header><paragraph>Feeds and Spy do not make anything new. They are windows: feeds carry stories to your feed reader, and Spy shows diggs as they happen.</paragraph></section></section><section><header>A story's journey</header><paragraph>Every story takes the same trip. Here it is in five steps.</paragraph><paragraph><embed view="embed" size="large" object_id="1357" custom:lightbox="1"/></paragraph><paragraph><ol><li><paragraph><strong>Submit.</strong> A member opens a category and uses the &quot;submit story&quot; menu to share a link, an image, a YouTube video or an Instagram post.</paragraph></li><li><paragraph><strong>Upcoming.</strong> The story shows up right away in its category and in the <link url_id="156">upcoming list</link>. This is where voting starts.</paragraph></li><li><paragraph><strong>Diggs add up.</strong> Members who read it and like it digg it. Every digg adds one to the story's count.</paragraph></li><li><paragraph><strong>Popular.</strong> When a story has been dugg by enough members while it is still new, it joins the popular list: the <link url_id="198">front page</link> and the <link url_id="179">stories page</link>. There, the most dugg stories come first.</paragraph></li><li><paragraph><strong>Making room.</strong> As time goes on, newer stories arrive and the older ones make room for them on the popular list. The story is not lost: it stays in its category, in <link url_id="155">All</link> and on its submitter's profile.</paragraph></li></ol></paragraph><section><header>A worked example</header><paragraph>Pip shares &quot;Robot Dog Learns to Fetch&quot; in the science category.</paragraph><paragraph><ul><li><paragraph>At once, the story is at the top of the upcoming list, because it is the newest.</paragraph></li><li><paragraph>Ada, Ben and Cleo read it, like it and digg it. Its count goes from 0 to 3.</paragraph></li><li><paragraph>More members digg it over the next days, so it climbs onto the popular list on the front page.</paragraph></li><li><paragraph>Later on, lots of newer stories have arrived. Pip's story makes room for them on the popular list, and it is still in science and in All for anyone to find.</paragraph></li></ul></paragraph></section></section><section><header>How diggs add up</header><paragraph>A digg count is the simplest kind of math: <strong>counting</strong>. But there is a rule that makes it fair: one person, one digg per story.</paragraph><paragraph><embed view="embed" size="large" object_id="1358" custom:lightbox="1"/></paragraph><section><header>When X happens, Y changes</header><paragraph><ul><li><paragraph><strong>When</strong> a member clicks &quot;digg it&quot;, <strong>then</strong> the story's count goes up by 1 and the button changes to &quot;UnDigg it&quot;.</paragraph></li><li><paragraph><strong>When</strong> a member clicks &quot;UnDigg it&quot;, <strong>then</strong> their digg is taken back and the count goes down by 1.</paragraph></li><li><paragraph><strong>When</strong> a member who has already dugg a story tries again, <strong>then</strong> nothing changes: their digg is already counted.</paragraph></li><li><paragraph><strong>When</strong> the count changes, <strong>then</strong> the new number shows up on the story, in the lists and on Spy.</paragraph></li></ul></paragraph></section><section><header>The math idea: a set of people</header><paragraph>Think of each story as having a basket. When someone diggs, their name card goes into the basket. A basket can hold only one card per person. The digg count is simply <strong>how many name cards are in the basket right now</strong>.</paragraph><paragraph><ul><li><paragraph>Ada diggs. Basket: Ada. Count: <strong>1</strong>.</paragraph></li><li><paragraph>Ben diggs. Basket: Ada, Ben. Count: <strong>2</strong>.</paragraph></li><li><paragraph>Cleo diggs. Basket: Ada, Ben, Cleo. Count: <strong>3</strong>.</paragraph></li><li><paragraph>Ben undiggs. Basket: Ada, Cleo. Count: <strong>2</strong>.</paragraph></li><li><paragraph>Ben diggs again. Basket: Ada, Cleo, Ben. Count: <strong>3</strong>.</paragraph></li><li><paragraph>Ada clicks again. Basket: Ada, Cleo, Ben (her card is already in). Count: still <strong>3</strong>.</paragraph></li></ul></paragraph><paragraph>That is why one person clicking many times does nothing, and why a story that many different people like gets the most diggs. <strong>More diggs from more people is what helps a story.</strong></paragraph></section></section><section><header>Why lists are in this order</header><paragraph>Putting a list in order is called <strong>sorting</strong>. Ranking is just sorting by a number. Each list on diggClone chooses two things: <strong>which stories</strong> go in, and <strong>what to sort them by</strong>.</paragraph><paragraph><embed view="embed" size="large" object_id="1359" custom:lightbox="1"/></paragraph><section><header>The lists</header><paragraph><ul><li><paragraph><link url_id="156">Upcoming</link>: every story, sorted by time, newest first.</paragraph></li><li><paragraph><link url_id="155">All</link>: every story, sorted by diggs, most first.</paragraph></li><li><paragraph><link url_id="198">Front page</link>, <link url_id="179">stories</link> and <link url_id="180">top stories</link>: the stories that are liked and still new, sorted by diggs, most first.</paragraph></li><li><paragraph>A <link url_id="158">category</link>: that category's stories, sorted by diggs, most first.</paragraph></li><li><paragraph><link url_id="182">Top users</link>: members, sorted by how many stories or comments they shared.</paragraph></li><li><paragraph><link url_id="157">Spy</link>: diggs, sorted by time, newest first.</paragraph></li></ul></paragraph></section><section><header>A worked example of sorting</header><paragraph>Four made-up stories have these digg counts: Moon Garden 7, Robot Dog 12, Tiny Volcano 3, Kite Club 9. To sort them with the most diggs first, find the biggest number, put it on top, and repeat with what is left:</paragraph><paragraph><ol><li><paragraph>Robot Dog (12)</paragraph></li><li><paragraph>Kite Club (9)</paragraph></li><li><paragraph>Moon Garden (7)</paragraph></li><li><paragraph>Tiny Volcano (3)</paragraph></li></ol></paragraph></section><section><header>The popular shelf</header><paragraph>The popular list is like the &quot;new and loved&quot; shelf in a library. A story has to pass two questions to be on it, and then the shelf is sorted by diggs.</paragraph><paragraph><embed view="embed" size="large" object_id="1360" custom:lightbox="1"/></paragraph></section><section><header>The time idea: making room</header><paragraph>Stories do not lose their diggs as they get older. A digg stays a digg. What changes is that the popular shelf is for stories that are still new. Like a &quot;new books&quot; shelf, older books move to the main shelves so the new ones have a place. This keeps the front page fresh, and it gives every new story its own chance.</paragraph></section><section><header>Top users: adding up</header><paragraph>The <link url_id="182">top users</link> page is an adding-up list. For each member it adds up the stories they submitted (Top submitters) and the comments they wrote (Top commenters), then sorts the members from most to fewest. For example, if Zara shared 5 stories, Pip 3 and Milo 2, the order is Zara, Pip, Milo.</paragraph></section></section><section><header>Categories and feeds</header><paragraph><ul><li><paragraph><strong>Categories:</strong> every story lives in one <link url_id="158">category</link>. Pick the one that fits your story best, so the people who follow that topic find it.</paragraph></li><li><paragraph><strong>Follow a category:</strong> press &quot;Follow&quot; on a category card. Your followed categories and their newest stories are on your &quot;My categories&quot; page.</paragraph></li><li><paragraph><strong>Follow a member:</strong> follow a member from their card in <link url_id="181">members</link>. The members you follow are on your &quot;People I follow&quot; page.</paragraph></li><li><paragraph><strong>Feeds:</strong> the Atom button gives you a feed of the <link url_id="127">front page stories</link>. Categories and member profiles have their own feed buttons. For a feed reader, there is also a <link url_id="199">list of every category's feed</link> in OPML.</paragraph></li></ul></paragraph></section><section><header>Watching it live: spy</header><paragraph><link url_id="157">Digg spy</link> is a window onto the site's voting. It shows the newest diggs at the top, with the story and its category, and it updates by itself every few seconds while you watch. It is the same picture for everybody, so it is a fun way to see what the community is reading right now.</paragraph></section><section><header>Being a good member</header><paragraph><ul><li><paragraph><strong>Digg what you really like.</strong> A digg means &quot;this is worth reading&quot;. The lists are only as good as the diggs that build them.</paragraph></li><li><paragraph><strong>Digg the original.</strong> If a story is already on the site, digg it instead of submitting it again.</paragraph></li><li><paragraph><strong>Choose the right category.</strong> It helps the right readers find your story.</paragraph></li><li><paragraph><strong>Be kind in the comments.</strong> Talk about the story, not about people.</paragraph></li><li><paragraph><strong>Report a story that breaks the rules.</strong> Use the &quot;Moderate this story&quot; link on the story page and pick a reason: spam, off topic, poor quality or inappropriate. The moderators take it from there, following the <link url_id="184">moderation policy</link>.</paragraph></li><li><paragraph><strong>Bots play by the same rules.</strong> Members can make their own API keys and write small programs that read stories, submit, digg and undigg. A program always acts as its member, with that member's permissions. See <link url_id="159">the API page</link>.</paragraph></li></ul></paragraph></section><section><header>Learn more</header><paragraph><ul><li><paragraph><link url_id="189">About diggClone</link>: who, what, when, where and why in a few lines.</paragraph></li><li><paragraph><link url_id="160">Introductions to diggClone</link>: accounts, stories, votes and everything else in one page.</paragraph></li><li><paragraph><link url_id="184">Moderation policy</link>, <link url_id="185">terms of service</link> and <link url_id="186">privacy policy</link>.</paragraph></li><li><paragraph><link url_id="183">Open source</link>: diggClone is free software under the GNU GPL, version 2 or later.</paragraph></li></ul></paragraph></section></section>\n	ezxmltext	12097	eng-US	3	0		4
-12098	158	1362	0	0		ezboolean	12098	eng-US	3	0		4
-0	181	1362	0	\N		ezkeyword	12099	eng-US	3	0		4
-0	182	1362	0	\N		ezdatetime	12100	eng-US	3	0		4
-0	4	1363	0	\N	rest	ezstring	12101	eng-US	3	0	rest	4
-0	155	1363	0	\N		ezstring	12102	eng-US	3	0		4
-0	119	1363	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Build your own bot for diggClone</strong></paragraph><paragraph>Read stories, post stories, digg and undigg with your own small program. Simple steps and examples you can copy.</paragraph></section>\n	ezxmltext	12103	eng-US	3	0		4
-0	156	1363	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>You can write a small program (a &quot;bot&quot; or &quot;agent&quot;) that uses diggClone for you. It works with your account and your rights. It can never do more than you can do yourself.</paragraph><section><header>What your bot can do</header><paragraph><ul><li><paragraph>Read the list of categories.</paragraph></li><li><paragraph>Read the newest stories.</paragraph></li><li><paragraph>Post a new story.</paragraph></li><li><paragraph>Digg a story.</paragraph></li><li><paragraph>Undigg a story (take your digg back).</paragraph></li></ul></paragraph></section><section><header>Step 1: Get your key</header><paragraph>A key is a secret code. Your bot sends it with every call, so diggClone knows the bot works for you.</paragraph><paragraph><strong>1.</strong> Sign in on diggClone.</paragraph><paragraph><strong>2.</strong> Open <strong>account</strong>, then <strong>My account</strong> (<link url_id="200">/user/edit</link>).</paragraph><paragraph><strong>3.</strong> In the <strong>API keys</strong> box, click <strong>Manage my API keys</strong> (<link url_id="201">/apikey/list</link>).</paragraph><paragraph><embed view="embed" size="large" object_id="1507" custom:lightbox="1"/></paragraph><paragraph><strong>4.</strong> Type a name for your key, like &quot;my news bot&quot;. The name helps you remember which bot uses which key.</paragraph><paragraph><strong>5.</strong> Pick what the key may do. Tick only what your bot needs:</paragraph><paragraph><ul><li><paragraph><strong>read</strong> reads categories and stories.</paragraph></li><li><paragraph><strong>publish</strong> posts stories.</paragraph></li><li><paragraph><strong>vote</strong> diggs and undiggs.</paragraph></li></ul></paragraph><paragraph><strong>6.</strong> Pick how long the key lives (for example 90 days). After that it stops working, and you make a new one.</paragraph><paragraph><strong>7.</strong> Click <strong>Make the key</strong>.</paragraph><paragraph><embed view="embed" size="large" object_id="1508" custom:lightbox="1"/></paragraph><paragraph><strong>8.</strong> Copy the key right away. It starts with <strong>expk_</strong>. You see it only once. Click <strong>Copy key</strong>, or select it.</paragraph><paragraph><embed view="embed" size="large" object_id="1509" custom:lightbox="1"/></paragraph><paragraph>You can have up to 10 keys. The list shows each key, what it may do, when it was last used, and when it ends.</paragraph><paragraph>Keep your key secret, like a password. Never put it in your code or on a web page. Put it in an environment variable called <strong>DIGG_API_KEY</strong>:</paragraph><paragraph><literal>export DIGG_API_KEY=expk_YOUR_KEY</literal></paragraph><paragraph>To stop a key, open <link url_id="201">/apikey/list</link>, click <strong>Revoke</strong> next to it, then <strong>Revoke the key</strong>. From then on, every call with that key gets the answer 401. Do this at once if a key leaks.</paragraph><paragraph><embed view="embed" size="large" object_id="1510" custom:lightbox="1"/></paragraph></section><section><header>Step 2: Your first call</header><paragraph>Type this in a terminal:</paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; &quot;https://example.com/api/digg/v1/stories?limit=1&quot;</literal></paragraph><paragraph>You get back the newest story:</paragraph><paragraph><literal>{\n  &quot;stories&quot;: [\n    {\n      &quot;objectId&quot;: 12345,\n      &quot;nodeId&quot;: 23456,\n      &quot;class&quot;: &quot;story&quot;,\n      &quot;title&quot;: &quot;A story title&quot;,\n      &quot;link&quot;: &quot;https://example.org/the-story&quot;,\n      &quot;url&quot;: &quot;https://example.com/c/worldnews/a-story-title&quot;,\n      &quot;category&quot;: &quot;worldnews&quot;,\n      &quot;published&quot;: &quot;2026-11-29T06:16:25-08:00&quot;\n    }\n  ],\n  &quot;limit&quot;: 1,\n  &quot;offset&quot;: 0\n}</literal></paragraph><paragraph>That is it. Your key works.</paragraph><paragraph>If you get 401 instead, the key is wrong, revoked or expired, or DIGG_API_KEY is empty. Try <strong>echo $DIGG_API_KEY</strong> to see it.</paragraph><paragraph>Answers may also have a part called <strong>debug</strong>. Your bot can skip it.</paragraph></section><section><header>Every call, one by one</header><paragraph>All calls start with <strong>/api/digg/v1</strong>. Every call needs the header <strong>Authorization: Bearer</strong> and your key. Answers are JSON.</paragraph><section><header>List the categories</header><paragraph><ul><li><paragraph><strong>Call:</strong> GET /api/digg/v1/categories</paragraph></li><li><paragraph><strong>Key needs:</strong> read</paragraph></li><li><paragraph><strong>You send:</strong> nothing</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/categories</literal></paragraph><paragraph><literal>{\n  &quot;categories&quot;: [\n    { &quot;identifier&quot;: &quot;ads&quot;, &quot;name&quot;: &quot;ads&quot;, &quot;nodeId&quot;: 9094, &quot;url&quot;: &quot;https://example.com/c/ads&quot;, &quot;canSubmit&quot;: true },\n    { &quot;identifier&quot;: &quot;apple&quot;, &quot;name&quot;: &quot;apple&quot;, &quot;nodeId&quot;: 689, &quot;url&quot;: &quot;https://example.com/c/apple&quot;, &quot;canSubmit&quot;: true }\n  ]\n}</literal></paragraph><paragraph><strong>canSubmit</strong> tells you if you may post a story in that category.</paragraph></section><section><header>List the newest stories</header><paragraph><ul><li><paragraph><strong>Call:</strong> GET /api/digg/v1/stories</paragraph></li><li><paragraph><strong>Key needs:</strong> read</paragraph></li><li><paragraph><strong>You can send:</strong> category (like worldnews), limit (1 to 50, normally 20), offset (how many to skip, for the next page)</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; &quot;https://example.com/api/digg/v1/stories?category=worldnews&amp;limit=2&quot;</literal></paragraph><paragraph><literal>{\n  &quot;stories&quot;: [\n    {\n      &quot;objectId&quot;: 12345,\n      &quot;nodeId&quot;: 23456,\n      &quot;class&quot;: &quot;story&quot;,\n      &quot;title&quot;: &quot;A story title&quot;,\n      &quot;link&quot;: &quot;https://example.org/the-story&quot;,\n      &quot;url&quot;: &quot;https://example.com/c/worldnews/a-story-title&quot;,\n      &quot;category&quot;: &quot;worldnews&quot;,\n      &quot;published&quot;: &quot;2026-11-29T06:16:25-08:00&quot;\n    }\n  ],\n  &quot;limit&quot;: 2,\n  &quot;offset&quot;: 0\n}</literal></paragraph><paragraph><strong>link</strong> is the page the story points to. <strong>url</strong> is the story on diggClone. You need <strong>objectId</strong> to digg.</paragraph></section><section><header>Post a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/submit</paragraph></li><li><paragraph><strong>Key needs:</strong> publish</paragraph></li><li><paragraph><strong>You send:</strong> title (3 to 255 letters), url (starts with http:// or https://), category (from the category list), description (1 to 5000 letters)</paragraph></li></ul></paragraph><paragraph><literal>curl -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; -H &quot;Content-Type: application/json&quot; \\\n  -d '{&quot;title&quot;:&quot;A story worth reading&quot;,&quot;url&quot;:&quot;https://example.org/a-story&quot;,&quot;category&quot;:&quot;apps&quot;,&quot;description&quot;:&quot;Why it matters.&quot;}' \\\n  https://example.com/api/digg/v1/story/submit</literal></paragraph><paragraph><literal>{ &quot;message&quot;: &quot;Created&quot;, &quot;objectId&quot;: 12345, &quot;status&quot;: &quot;pending&quot; }</literal></paragraph><paragraph>The answer code is 201. <strong>pending</strong> means a person checks your story before everyone can see it.</paragraph><paragraph>If something is missing or wrong, you get 400 and a list of what to fix:</paragraph><paragraph><literal>{\n  &quot;error&quot;: &quot;invalid&quot;,\n  &quot;fields&quot;: {\n    &quot;title&quot;: &quot;A title of 3 to 255 characters is required.&quot;,\n    &quot;url&quot;: &quot;A valid http or https address is required.&quot;,\n    &quot;description&quot;: &quot;A description of 1 to 5000 characters is required.&quot;,\n    &quot;category&quot;: &quot;Unknown category: GET /api/digg/v1/categories lists them.&quot;\n  }\n}</literal></paragraph><paragraph>If you may not post in that category, you get 403:</paragraph><paragraph><literal>{ &quot;error&quot;: &quot;access_denied&quot;, &quot;error_message&quot;: &quot;You may not post a story in this category.&quot; }</literal></paragraph></section><section><header>Digg a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/OBJECT_ID/digg</paragraph></li><li><paragraph><strong>Key needs:</strong> vote</paragraph></li><li><paragraph><strong>You send:</strong> nothing (the objectId goes in the address)</paragraph></li></ul></paragraph><paragraph><literal>curl -X POST -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/story/12345/digg</literal></paragraph><paragraph><literal>{ &quot;objectId&quot;: 12345, &quot;vote&quot;: &quot;digg&quot;, &quot;diggs&quot;: { &quot;digg&quot;: 4, &quot;undigg&quot;: 1 } }</literal></paragraph><paragraph>You have one vote per story. Digging the same story again changes nothing. <strong>diggs.digg</strong> is the number of diggs the story shows.</paragraph></section><section><header>Undigg a story</header><paragraph><ul><li><paragraph><strong>Call:</strong> POST /api/digg/v1/story/OBJECT_ID/undigg</paragraph></li><li><paragraph><strong>Key needs:</strong> vote</paragraph></li><li><paragraph><strong>You send:</strong> nothing</paragraph></li></ul></paragraph><paragraph><literal>curl -X POST -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; https://example.com/api/digg/v1/story/12345/undigg</literal></paragraph><paragraph><literal>{ &quot;objectId&quot;: 12345, &quot;vote&quot;: &quot;undigg&quot;, &quot;diggs&quot;: { &quot;digg&quot;: 3, &quot;undigg&quot;: 2 } }</literal></paragraph></section></section><section><header>When something goes wrong</header><paragraph><table border="0"><tr><th><paragraph>Code</paragraph></th><th><paragraph>What it means</paragraph></th><th><paragraph>What to do</paragraph></th></tr><tr><td><paragraph>400</paragraph></td><td><paragraph>Something you sent is missing or wrong. The answer lists it under &quot;fields&quot;.</paragraph></td><td><paragraph>Fix it and try again.</paragraph></td></tr><tr><td><paragraph>401</paragraph></td><td><paragraph>No key, a wrong key, or a revoked or expired key. The answer is empty or says &quot;invalid_token&quot;.</paragraph></td><td><paragraph>Check DIGG_API_KEY, or make a new key.</paragraph></td></tr><tr><td><paragraph>403</paragraph></td><td><paragraph>&quot;insufficient_scope&quot;: your key may not do this. Or &quot;access_denied&quot;: you may not do this.</paragraph></td><td><paragraph>Make a key with the right boxes ticked.</paragraph></td></tr><tr><td><paragraph>404</paragraph></td><td><paragraph>&quot;not_found&quot;: there is no such story, or you may not see it.</paragraph></td><td><paragraph>Check the objectId.</paragraph></td></tr><tr><td><paragraph>405</paragraph></td><td><paragraph>Wrong method, like GET on a POST call.</paragraph></td><td><paragraph>Use POST for submit, digg and undigg.</paragraph></td></tr><tr><td><paragraph>429</paragraph></td><td><paragraph>Too fast. The answer says &quot;challenge&quot;.</paragraph></td><td><paragraph>Wait one minute, then go on more slowly.</paragraph></td></tr></table></paragraph></section><section><header>Complete bots to copy</header><paragraph>Each one reads your key from DIGG_API_KEY. Never write the key into the code.</paragraph><section><header>Bash: show the newest stories in a category</header><paragraph>Needs curl and jq.</paragraph><paragraph><literal>#!/usr/bin/env bash\n# Show the newest stories in one category.\n# Use: DIGG_API_KEY=expk_... ./newest.sh worldnews 5\ncategory=&quot;${1:-news}&quot;\ncount=&quot;${2:-10}&quot;\ncurl -s --fail-with-body \\\n  -H &quot;Authorization: Bearer $DIGG_API_KEY&quot; \\\n  -A &quot;my-digg-bot/1.0&quot; \\\n  &quot;https://example.com/api/digg/v1/stories?category=$category&amp;limit=$count&quot; \\\n| jq -r '.stories[] | &quot;\\(.published)  \\(.title)  \\(.url)&quot;'</literal></paragraph></section><section><header>Python 3: digg stories that have a word in the title</header><paragraph>Needs the requests package (pip install requests). It waits when it goes too fast.</paragraph><paragraph><literal>#!/usr/bin/env python3\n# Digg every new story whose title has a word in it.\n# Use: DIGG_API_KEY=expk_... python3 digg_bot.py linux\nimport os\nimport sys\nimport time\n\nimport requests\n\nAPI = &quot;https://example.com/api/digg/v1&quot;\nWORD = sys.argv[1].lower() if len(sys.argv) &gt; 1 else &quot;linux&quot;\ns = requests.Session()\ns.headers[&quot;Authorization&quot;] = &quot;Bearer &quot; + os.environ[&quot;DIGG_API_KEY&quot;]\ns.headers[&quot;User-Agent&quot;] = &quot;my-digg-bot/1.0&quot;\n\ndef call(method, path, **kw):\n    &quot;&quot;&quot;Calls the API. On 429 (too fast) it waits a minute and tries again.&quot;&quot;&quot;\n    for _ in range(5):\n        r = s.request(method, API + path, timeout=30, **kw)\n        if r.status_code != 429:\n            r.raise_for_status()\n            return r.json()\n        print(&quot;Too fast. Waiting 60 seconds...&quot;)\n        time.sleep(60)\n    raise SystemExit(&quot;Still too fast. Try again later.&quot;)\n\nstories = call(&quot;GET&quot;, &quot;/stories&quot;, params={&quot;limit&quot;: 20})[&quot;stories&quot;]\nfor story in stories:\n    if WORD in story[&quot;title&quot;].lower():\n        answer = call(&quot;POST&quot;, f&quot;/story/{story['objectId']}/digg&quot;)\n        print(&quot;Dugg:&quot;, story[&quot;title&quot;], &quot;- diggs now:&quot;, answer[&quot;diggs&quot;][&quot;digg&quot;])\n    time.sleep(1)  # be kind: about one call a second</literal></paragraph></section><section><header>Node.js: post a story</header><paragraph>Needs Node.js 18 or newer.</paragraph><paragraph><literal>// Post a story. Needs Node.js 18 or newer (fetch is built in).\n// Use: DIGG_API_KEY=expk_... node submit.mjs\nconst answer = await fetch(&quot;https://example.com/api/digg/v1/story/submit&quot;, {\n  method: &quot;POST&quot;,\n  headers: {\n    &quot;Authorization&quot;: &quot;Bearer &quot; + process.env.DIGG_API_KEY,\n    &quot;Content-Type&quot;: &quot;application/json&quot;,\n    &quot;User-Agent&quot;: &quot;my-digg-bot/1.0&quot;,\n  },\n  body: JSON.stringify({\n    title: &quot;A story worth reading&quot;,\n    url: &quot;https://example.org/a-story&quot;,\n    category: &quot;apps&quot;,\n    description: &quot;Why this story matters, in a sentence or two.&quot;,\n  }),\n});\nconst data = await answer.json();\nif (answer.status === 201) {\n  console.log(&quot;Posted! Story&quot;, data.objectId, &quot;is&quot;, data.status);\n} else {\n  console.log(&quot;Not posted:&quot;, answer.status, data);\n}</literal></paragraph></section><section><header>PHP: where may I post, and what is new?</header><paragraph>Needs PHP with curl.</paragraph><paragraph><literal>&lt;?php\n// List the categories you may post in, and the newest story.\n// Use: DIGG_API_KEY=expk_... php categories.php\nfunction digg( $path )\n{\n    $c = curl_init( 'https://example.com/api/digg/v1' . $path );\n    curl_setopt_array( $c, array(\n        CURLOPT_RETURNTRANSFER =&gt; true,\n        CURLOPT_USERAGENT =&gt; 'my-digg-bot/1.0',\n        CURLOPT_HTTPHEADER =&gt; array( 'Authorization: Bearer ' . getenv( 'DIGG_API_KEY' ) ),\n    ) );\n    $body = curl_exec( $c );\n    $code = curl_getinfo( $c, CURLINFO_HTTP_CODE );\n    if ( $code !== 200 )\n        exit( &quot;Error $code: $body\\n&quot; );\n    return json_decode( $body, true );\n}\n\nforeach ( digg( '/categories' )['categories'] as $cat )\n    if ( $cat['canSubmit'] )\n        echo &quot;You may post in: {$cat['identifier']}\\n&quot;;\n\n$newest = digg( '/stories?limit=1' )['stories'][0];\necho &quot;Newest story: {$newest['title']} ({$newest['url']})\\n&quot;;</literal></paragraph></section></section><section><header>Be a good bot</header><paragraph><ul><li><paragraph><strong>Go slow.</strong> About one call a second is great. diggClone counts all calls from your address. After about 120 calls in one minute you get 429 for a while. One key may also make at most 120 calls a minute.</paragraph></li><li><paragraph><strong>Say who you are.</strong> Send a User-Agent like &quot;my-digg-bot/1.0&quot;.</paragraph></li><li><paragraph><strong>No spam.</strong> Post only real, useful stories. Do not digg the same kind of thing over and over.</paragraph></li><li><paragraph><strong>People check new stories.</strong> A posted story starts as &quot;pending&quot; until it is approved.</paragraph></li><li><paragraph><strong>Your key is you.</strong> Everything your bot does is done by your account. If a key leaks, revoke it right away on <link url_id="201">/apikey/list</link>.</paragraph></li></ul></paragraph></section><section><header>Links</header><paragraph><ul><li><paragraph>Your account: <link url_id="200">/user/edit</link></paragraph></li><li><paragraph>Your API keys: <link url_id="201">/apikey/list</link></paragraph></li><li><paragraph>This guide in the code: <link url_id="202">doc/build-your-own-agent.md</link></paragraph></li></ul></paragraph></section></section>\n	ezxmltext	12104	eng-US	3	0		4
-12105	158	1363	0	1		ezboolean	12105	eng-US	3	1		4
-0	181	1363	0	\N		ezkeyword	12106	eng-US	3	0		4
 0	182	1363	0	\N		ezdatetime	12107	eng-US	3	0		4
 0	4	1364	0	\N	open source	ezstring	12108	eng-US	3	0	open source	4
 0	155	1364	0	\N		ezstring	12109	eng-US	3	0		4
@@ -8994,6 +9333,9 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	156	1364	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><section><header>Free software you can run yourself</header><paragraph>diggClone is free software. The code that runs this site is published under the GNU General Public License, version 2 or later. Anyone can download it, run digg-style story voting on their own site or community, change it and share the changes.</paragraph><paragraph>The project page for running your own copy is <link url_id="162">clone.digg.one</link>.</paragraph></section><section><header>What diggClone runs on</header><paragraph><ul><li><paragraph><strong>Exponential 6.0.15</strong>, the open source content management system maintained by 7x, licensed GPLv2 or later. Exponential began as eZ Publish in 1999. Website: <link url_id="256">exponential.earth</link>. Source: <link url_id="203">github.com/se7enxweb/exponential</link>.</paragraph></li><li><paragraph><strong>sevenx_diggclone</strong>, the diggClone theme and extension: story lists, categories, member pages and the design. Source: <link url_id="204">github.com/se7enxweb/sevenx_diggclone</link>.</paragraph></li><li><paragraph><strong>sevenx_digg</strong>, the vote extension behind digg and undigg. Source: <link url_id="205">github.com/se7enxweb/sevenx_digg</link>.</paragraph></li><li><paragraph><strong>exp_request_shield</strong>, a small web application firewall that checks every request before the CMS starts. Source: <link url_id="206">github.com/se7enxweb/exp_request_shield</link>.</paragraph></li><li><paragraph><strong>LiteSpeed</strong> web server with its page cache, <strong>PHP 8.3</strong> and a <strong>MariaDB</strong> database.</paragraph></li></ul></paragraph></section><section><header>New this week</header><paragraph><ul><li><paragraph>The layout now fits every screen size and zoom level, from phones to wide desktop windows.</paragraph></li><li><paragraph>You can sign in with a passkey.</paragraph></li><li><paragraph>The account page now offers every account option that Exponential 6.0.15 has.</paragraph></li><li><paragraph>Members can create their own API keys and use the &quot;Build your own agent&quot; API to read stories, post stories, digg and undigg. See <link url_id="159">the API page</link>.</paragraph></li><li><paragraph>The feed button now offers an Atom feed.</paragraph></li><li><paragraph>Each story shows the site it links to, as in &quot;via example.com&quot;.</paragraph></li><li><paragraph>The Exponential category moved to <link url_id="176">/c/exponential</link>.</paragraph></li></ul></paragraph></section><section><header>How to contribute</header><paragraph><ul><li><paragraph>Report bugs and suggest features as issues on GitHub, in the repository they concern: <link url_id="257">github.com/se7enxweb</link>.</paragraph></li><li><paragraph>Send changes as pull requests to the same repositories.</paragraph></li><li><paragraph>Your contributions are published under the same license, GPLv2 or later.</paragraph></li><li><paragraph>The Exponential documentation is at <link url_id="258">doc.exponential.earth</link>.</paragraph></li></ul></paragraph></section><section><header>Reporting a security problem</header><paragraph>Please do not report a security problem in a public issue. Send it by email, as described in the <link url_id="259">Exponential security policy</link>. For anything else, use the <link url_id="187">contact page</link>.</paragraph></section></section>\n	ezxmltext	12111	eng-US	3	0		4
 12112	158	1364	0	1		ezboolean	12112	eng-US	3	1		4
 0	181	1364	0	\N		ezkeyword	12113	eng-US	3	0		4
+0	182	1364	0	\N		ezdatetime	12114	eng-US	3	0		4
+0	4	1365	0	\N	terms of service	ezstring	12115	eng-US	3	0	terms of service	2
+0	155	1365	0	\N	terms	ezstring	12116	eng-US	3	0	terms	2
 0	119	1365	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Terms of service</strong></paragraph><paragraph>Placeholder: to be replaced by the site owner.</paragraph></section>\n	ezxmltext	12117	eng-US	3	0		2
 0	156	1365	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Placeholder:</strong> the owner of this site must replace this page with their own terms of service before the site goes live. The outline below only lists what such a page usually covers; it is not legal text.</paragraph><section><header>What this page should cover</header><paragraph><ul><li><paragraph>Who may use the site (age, accounts)</paragraph></li><li><paragraph>How members may use it, and what is not allowed</paragraph></li><li><paragraph>The license of what members post</paragraph></li><li><paragraph>Ending an account</paragraph></li><li><paragraph>Warranty and liability</paragraph></li><li><paragraph>Governing law</paragraph></li><li><paragraph>Changes to the terms</paragraph></li><li><paragraph>How to contact the site owner</paragraph></li></ul></paragraph></section><paragraph>Until then, members can reach the site owner through the <link url_id="187">contact page</link>.</paragraph></section>\n	ezxmltext	12118	eng-US	3	0		2
 12119	158	1365	0	0		ezboolean	12119	eng-US	3	0		2
@@ -9009,6 +9351,16 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	4	1367	0	\N	moderation	ezstring	12129	eng-US	3	0	moderation	4
 0	155	1367	0	\N		ezstring	12130	eng-US	3	0		4
 0	119	1367	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Moderation policy</strong></paragraph><paragraph>How stories are flagged, the community rules, and what happens when they are broken.</paragraph></section>\n	ezxmltext	12131	eng-US	3	0		4
+0	8	1374	0	\N	Fay	ezstring	12171	eng-US	3	0	fay	1
+0	9	1374	0	\N	Lantern	ezstring	12172	eng-US	3	0	lantern	1
+12173	12	1374	0	\N		ezuser	12173	eng-US	3	0		1
+0	179	1374	0	\N		eztext	12174	eng-US	3	0		1
+0	180	1374	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1796966756"/>\n	ezimage	12175	eng-US	3	0		1
+12176	383	1374	0	\N		recaptcha	12176	eng-US	3	0		1
+0	8	1375	0	\N	Gus	ezstring	12177	eng-US	3	0	gus	1
+0	9	1375	0	\N	Pixel	ezstring	12178	eng-US	3	0	pixel	1
+12179	12	1375	0	\N		ezuser	12179	eng-US	3	0		1
+0	179	1375	0	\N		eztext	12180	eng-US	3	0		1
 0	156	1367	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><section><header>How moderation works</header><paragraph>Last updated: November 29, 2026. First published: December 17, 2024.</paragraph><paragraph>Stories appear as soon as they are submitted. Nobody reviews them first. The community keeps the site useful in two ways: by digging good stories so they rise, and by flagging stories that break the rules.</paragraph></section><section><header>Flagging a story</header><paragraph>Every story page has a &quot;Moderate this story&quot; link. Pick one of four flags:</paragraph><paragraph><ul><li><paragraph><strong>spam</strong>: advertising, link farms, or the same story posted again and again;</paragraph></li><li><paragraph><strong>off topic</strong>: the story does not fit its category or the site;</paragraph></li><li><paragraph><strong>poor quality</strong>: broken links, misleading titles, or no real content;</paragraph></li><li><paragraph><strong>inappropriate</strong>: content that breaks the rules below.</paragraph></li></ul></paragraph><paragraph>Each flag is recorded with the story. The site's administrators can see the flags and decide what to do. A flag does not hide a story by itself.</paragraph></section><section><header>The rules</header><paragraph><ul><li><paragraph><strong>Be respectful</strong>: no personal attacks, harassment, hate speech or threats.</paragraph></li><li><paragraph><strong>Stay relevant</strong>: post news, links and discussion that fit the category. Digg the original story instead of submitting a duplicate.</paragraph></li><li><paragraph><strong>Respect privacy</strong>: do not share someone else's personal information, such as a home address or phone number, without their permission.</paragraph></li><li><paragraph><strong>Follow the law</strong>: no illegal content, no copyright infringement, no malware or phishing.</paragraph></li><li><paragraph><strong>No adult or graphic content</strong>: no pornographic or sexually explicit material, and no graphic violence or content that encourages self-harm.</paragraph></li><li><paragraph><strong>No misinformation</strong>: do not post content you know is false or misleading.</paragraph></li></ul></paragraph></section><section><header>What can happen</header><paragraph>When content breaks these rules, the administrators may:</paragraph><paragraph><ul><li><paragraph>remove or hide the story or comment;</paragraph></li><li><paragraph>warn the member who posted it;</paragraph></li><li><paragraph>suspend the account for a time, or close it for repeated or serious violations.</paragraph></li></ul></paragraph><paragraph>Moderation is done by people with limited time, so some content that breaks the rules may stay up for a while. Flagging it helps.</paragraph></section><section><header>Questions and appeals</header><paragraph>If you think your content was removed or your account was limited by mistake, use the <link url_id="187">contact page</link>. See also the <link url_id="185">terms of service</link>.</paragraph></section></section>\n	ezxmltext	12132	eng-US	3	0		4
 12133	158	1367	0	1		ezboolean	12133	eng-US	3	1		4
 0	181	1367	0	\N		ezkeyword	12134	eng-US	3	0		4
@@ -9048,16 +9400,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	179	1373	0	\N		eztext	12168	eng-US	3	0		1
 0	180	1373	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1796966755"/>\n	ezimage	12169	eng-US	3	0		1
 12170	383	1373	0	\N		recaptcha	12170	eng-US	3	0		1
-0	8	1374	0	\N	Fay	ezstring	12171	eng-US	3	0	fay	1
-0	9	1374	0	\N	Lantern	ezstring	12172	eng-US	3	0	lantern	1
-12173	12	1374	0	\N		ezuser	12173	eng-US	3	0		1
-0	179	1374	0	\N		eztext	12174	eng-US	3	0		1
-0	180	1374	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1796966756"/>\n	ezimage	12175	eng-US	3	0		1
-12176	383	1374	0	\N		recaptcha	12176	eng-US	3	0		1
-0	8	1375	0	\N	Gus	ezstring	12177	eng-US	3	0	gus	1
-0	9	1375	0	\N	Pixel	ezstring	12178	eng-US	3	0	pixel	1
-12179	12	1375	0	\N		ezuser	12179	eng-US	3	0		1
-0	179	1375	0	\N		eztext	12180	eng-US	3	0		1
 0	180	1375	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1796966756"/>\n	ezimage	12181	eng-US	3	0		1
 12182	383	1375	0	\N		recaptcha	12182	eng-US	3	0		1
 0	8	1376	0	\N	Ivy	ezstring	12183	eng-US	3	0	ivy	1
@@ -9103,7 +9445,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	379	1379	0	\N		ezkeyword	12223	eng-US	3	0		1
 12224	374	1379	0	1		ezboolean	12224	eng-US	3	1		1
 0	375	1379	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12225	eng-US	3	0		1
-0	435	1400	0	\N		sckenhancedselection	12381	eng-US	3	0		1
 0	376	1379	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12226	eng-US	3	0		1
 0	381	1379	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12227	eng-US	3	0		1
 0	380	1379	0	\N		ezsrrating	12228	eng-US	3	0		1
@@ -9144,7 +9485,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	379	1385	0	\N		ezkeyword	12263	eng-US	3	0		1
 12264	374	1385	0	1		ezboolean	12264	eng-US	3	1		1
 0	375	1385	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12265	eng-US	3	0		1
-12470	374	1417	0	1		ezboolean	12470	eng-US	3	1		1
 0	376	1385	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12266	eng-US	3	0		1
 0	381	1385	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12267	eng-US	3	0		1
 0	380	1385	0	\N		ezsrrating	12268	eng-US	3	0		1
@@ -9182,7 +9522,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	376	1389	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12300	eng-US	3	0		1
 0	381	1389	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12301	eng-US	3	0		1
 0	380	1389	0	\N		ezsrrating	12302	eng-US	3	0		1
-0	196	1401	0	\N	Thanks for sharing	ezstring	12382	eng-US	2	0	thanks for sharing	1
 0	406	1389	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12303	eng-US	3	0		1
 0	435	1389	0	\N		sckenhancedselection	12304	eng-US	3	0		1
 0	369	1390	0	\N	The Linux kernel archives: every release since the beginning	ezstring	12305	eng-US	3	0	the linux kernel archives: every release since the beginning	1
@@ -9220,8 +9559,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	370	1393	0	\N		ezstring	12337	eng-US	3	0		1
 0	384	1393	0	207	diggClone: run your own community news site	ezurl	12338	eng-US	3	0		1
 0	405	1393	0	0		ezurl	12339	eng-US	3	0		1
-0	197	1401	0	\N	Ivy Signal	ezstring	12383	eng-US	2	0	ivy signal	1
-0	370	1432	0	\N		ezstring	12553	eng-US	3	0		1
 0	372	1393	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The engine behind this site is free software: download it, install it and start your own community.</paragraph></section>\n	ezxmltext	12340	eng-US	3	0		1
 0	373	1393	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12341	eng-US	3	0		1
 0	379	1393	0	\N		ezkeyword	12342	eng-US	3	0		1
@@ -9259,10 +9596,14 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	379	1400	0	\N		ezkeyword	12374	eng-US	3	0		1
 12375	374	1400	0	1		ezboolean	12375	eng-US	3	1		1
 0	375	1400	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12376	eng-US	3	0		1
+0	370	1410	0	\N		ezstring	12421	eng-US	3	0		1
 0	376	1400	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12377	eng-US	3	0		1
 0	381	1400	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12378	eng-US	3	0		1
 0	380	1400	0	\N		ezsrrating	12379	eng-US	3	0		1
 0	406	1400	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12380	eng-US	3	0		1
+0	435	1400	0	\N		sckenhancedselection	12381	eng-US	3	0		1
+0	196	1401	0	\N	Thanks for sharing	ezstring	12382	eng-US	2	0	thanks for sharing	1
+0	197	1401	0	\N	Ivy Signal	ezstring	12383	eng-US	2	0	ivy signal	1
 0	198	1401	0	\N	Thanks for posting this, it explains it better than anything I read before.	eztext	12384	eng-US	2	0		1
 0	196	1402	0	\N	I tried this	ezstring	12385	eng-US	2	0	i tried this	1
 0	197	1402	0	\N	Ivy Signal	ezstring	12386	eng-US	2	0	ivy signal	1
@@ -9300,7 +9641,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	197	1409	0	\N	Ben Tinker	ezstring	12418	eng-US	2	0	ben tinker	1
 0	198	1409	0	\N	I tried this last weekend and it worked as described.	eztext	12419	eng-US	2	0		1
 0	369	1410	0	\N	A gentle introduction to Python virtual environments	ezstring	12420	eng-US	3	0	a gentle introduction to python virtual environments	1
-0	370	1410	0	\N		ezstring	12421	eng-US	3	0		1
 0	384	1410	0	218	A gentle introduction to Python virtual environments	ezurl	12422	eng-US	3	0		1
 0	405	1410	0	0		ezurl	12423	eng-US	3	0		1
 0	372	1410	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Keep every project with its own packages: the official tutorial explains it in a few minutes.</paragraph></section>\n	ezxmltext	12424	eng-US	3	0		1
@@ -9349,6 +9689,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	372	1417	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Newer robot vacuums map a home room by room; here is how the mapping works and what it stores.</paragraph></section>\n	ezxmltext	12467	eng-US	3	0		1
 0	373	1417	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12468	eng-US	3	0		1
 0	379	1417	0	\N		ezkeyword	12469	eng-US	3	0		1
+12470	374	1417	0	1		ezboolean	12470	eng-US	3	1		1
 0	375	1417	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12471	eng-US	3	0		1
 0	376	1417	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12472	eng-US	3	0		1
 0	381	1417	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12473	eng-US	3	0		1
@@ -9383,6 +9724,8 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 12502	374	1424	0	1		ezboolean	12502	eng-US	3	1		1
 0	375	1424	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12503	eng-US	3	0		1
 0	376	1424	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12504	eng-US	3	0		1
+0	369	1435	0	\N	Musicians share the cheapest gear that sounds great	ezstring	12583	eng-US	3	0	musicians share the cheapest gear that sounds great	1
+0	370	1435	0	\N		ezstring	12584	eng-US	3	0		1
 0	381	1424	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12505	eng-US	3	0		1
 0	380	1424	0	\N		ezsrrating	12506	eng-US	3	0		1
 0	406	1424	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12507	eng-US	3	0		1
@@ -9391,8 +9734,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	370	1425	0	\N		ezstring	12510	eng-US	3	0		1
 0	384	1425	0	222	The Monty Hall problem still fools almost everyone	ezurl	12511	eng-US	3	0		1
 0	405	1425	0	0		ezurl	12512	eng-US	3	0		1
-0	384	1432	0	224	Building a quiet home server from spare parts	ezurl	12554	eng-US	3	0		1
-0	405	1432	0	0		ezurl	12555	eng-US	3	0		1
 0	372	1425	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Three doors, one car, and a switch that doubles your chances. Try it with three cups at home.</paragraph></section>\n	ezxmltext	12513	eng-US	3	0		1
 0	373	1425	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12514	eng-US	3	0		1
 0	379	1425	0	\N		ezkeyword	12515	eng-US	3	0		1
@@ -9433,6 +9774,9 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	197	1431	0	\N	Dev Nightly	ezstring	12550	eng-US	2	0	dev nightly	1
 0	198	1431	0	\N	I disagree with part of it, but it is a fair summary of the idea.	eztext	12551	eng-US	2	0		1
 0	369	1432	0	\N	Building a quiet home server from spare parts	ezstring	12552	eng-US	3	0	building a quiet home server from spare parts	1
+0	370	1432	0	\N		ezstring	12553	eng-US	3	0		1
+0	384	1432	0	224	Building a quiet home server from spare parts	ezurl	12554	eng-US	3	0		1
+0	405	1432	0	0		ezurl	12555	eng-US	3	0		1
 0	372	1432	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>An old desktop, a couple of drives and the right fan curve make a silent file and media server.</paragraph></section>\n	ezxmltext	12556	eng-US	3	0		1
 0	373	1432	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12557	eng-US	3	0		1
 0	379	1432	0	\N		ezkeyword	12558	eng-US	3	0		1
@@ -9460,8 +9804,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	196	1434	0	\N	Great find	ezstring	12580	eng-US	2	0	great find	1
 0	197	1434	0	\N	Ben Tinker	ezstring	12581	eng-US	2	0	ben tinker	1
 0	198	1434	0	\N	Thanks for posting this, it explains it better than anything I read before.	eztext	12582	eng-US	2	0		1
-0	369	1435	0	\N	Musicians share the cheapest gear that sounds great	ezstring	12583	eng-US	3	0	musicians share the cheapest gear that sounds great	1
-0	370	1435	0	\N		ezstring	12584	eng-US	3	0		1
 0	384	1435	0	226	Musicians share the cheapest gear that sounds great	ezurl	12585	eng-US	3	0		1
 0	405	1435	0	0		ezurl	12586	eng-US	3	0		1
 0	372	1435	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A thread of affordable microphones, interfaces and headphones that hold their own in a studio.</paragraph></section>\n	ezxmltext	12587	eng-US	3	0		1
@@ -9469,7 +9811,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	379	1435	0	\N		ezkeyword	12589	eng-US	3	0		1
 12590	374	1435	0	1		ezboolean	12590	eng-US	3	1		1
 0	375	1435	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12591	eng-US	3	0		1
-0	369	1439	0	\N	How spam filters learned to read	ezstring	12628	eng-US	3	0	how spam filters learned to read	1
 0	376	1435	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12592	eng-US	3	0		1
 0	381	1435	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12593	eng-US	3	0		1
 0	380	1435	0	\N		ezsrrating	12594	eng-US	3	0		1
@@ -9506,6 +9847,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	196	1438	0	\N	Interesting	ezstring	12625	eng-US	2	0	interesting	1
 0	197	1438	0	\N	Ivy Signal	ezstring	12626	eng-US	2	0	ivy signal	1
 0	198	1438	0	\N	Short and clear. I shared it with my team.	eztext	12627	eng-US	2	0		1
+0	369	1439	0	\N	How spam filters learned to read	ezstring	12628	eng-US	3	0	how spam filters learned to read	1
 0	370	1439	0	\N		ezstring	12629	eng-US	3	0		1
 0	384	1439	0	229	How spam filters learned to read	ezurl	12630	eng-US	3	0		1
 0	405	1439	0	0		ezurl	12631	eng-US	3	0		1
@@ -9537,6 +9879,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	376	1442	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12657	eng-US	3	0		1
 0	381	1442	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12658	eng-US	3	0		1
 0	380	1442	0	\N		ezsrrating	12659	eng-US	3	0		1
+0	384	1454	0	232	Where the first web page still lives	ezurl	12708	eng-US	3	0		1
 0	406	1442	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12660	eng-US	3	0		1
 0	435	1442	0	\N		sckenhancedselection	12661	eng-US	3	0		1
 0	196	1443	0	\N	Question	ezstring	12662	eng-US	2	0	question	1
@@ -9585,15 +9928,11 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	198	1453	0	\N	Does anyone have a good follow-up link on this topic?	eztext	12705	eng-US	2	0		1
 0	369	1454	0	\N	Where the first web page still lives	ezstring	12706	eng-US	3	0	where the first web page still lives	1
 0	370	1454	0	\N		ezstring	12707	eng-US	3	0		1
-0	384	1454	0	232	Where the first web page still lives	ezurl	12708	eng-US	3	0		1
-0	405	1454	0	0		ezurl	12709	eng-US	3	0		1
 0	372	1454	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The birthplace of the World Wide Web keeps a copy of the first website online.</paragraph></section>\n	ezxmltext	12710	eng-US	3	0		1
 0	373	1454	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12711	eng-US	3	0		1
 0	379	1454	0	\N		ezkeyword	12712	eng-US	3	0		1
 12713	374	1454	0	1		ezboolean	12713	eng-US	3	1		1
 0	375	1454	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12714	eng-US	3	0		1
-0	370	1464	0	\N		ezstring	12792	eng-US	3	0		1
-0	384	1464	0	237	Heat pumps explained without the jargon	ezurl	12793	eng-US	3	0		1
 0	376	1454	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12715	eng-US	3	0		1
 0	381	1454	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12716	eng-US	3	0		1
 0	380	1454	0	\N		ezsrrating	12717	eng-US	3	0		1
@@ -9631,7 +9970,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	376	1458	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12749	eng-US	3	0		1
 0	381	1458	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12750	eng-US	3	0		1
 0	380	1458	0	\N		ezsrrating	12751	eng-US	3	0		1
-0	405	1464	0	0		ezurl	12794	eng-US	3	0		1
 0	406	1458	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12752	eng-US	3	0		1
 0	435	1458	0	\N		sckenhancedselection	12753	eng-US	3	0		1
 0	196	1459	0	\N	Question	ezstring	12754	eng-US	2	0	question	1
@@ -9667,11 +10005,15 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 12784	374	1463	0	1		ezboolean	12784	eng-US	3	1		1
 0	375	1463	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12785	eng-US	3	0		1
 0	376	1463	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12786	eng-US	3	0		1
+0	197	1487	0	\N	Dev Nightly	ezstring	12949	eng-US	2	0	dev nightly	1
 0	381	1463	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12787	eng-US	3	0		1
 0	380	1463	0	\N		ezsrrating	12788	eng-US	3	0		1
 0	406	1463	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12789	eng-US	3	0		1
 0	435	1463	0	\N		sckenhancedselection	12790	eng-US	3	0		1
 0	369	1464	0	\N	Heat pumps explained without the jargon	ezstring	12791	eng-US	3	0	heat pumps explained without the jargon	1
+0	370	1464	0	\N		ezstring	12792	eng-US	3	0		1
+0	384	1464	0	237	Heat pumps explained without the jargon	ezurl	12793	eng-US	3	0		1
+0	405	1464	0	0		ezurl	12794	eng-US	3	0		1
 0	372	1464	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>How moving heat beats making it, and what to ask before installing one.</paragraph></section>\n	ezxmltext	12795	eng-US	3	0		1
 0	373	1464	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12796	eng-US	3	0		1
 0	379	1464	0	\N		ezkeyword	12797	eng-US	3	0		1
@@ -9704,6 +10046,8 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 12824	374	1469	0	1		ezboolean	12824	eng-US	3	1		1
 0	375	1469	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12825	eng-US	3	0		1
 0	376	1469	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12826	eng-US	3	0		1
+0	196	1480	0	\N	Thanks for sharing	ezstring	12905	eng-US	2	0	thanks for sharing	1
+0	197	1480	0	\N	Ada Reader	ezstring	12906	eng-US	2	0	ada reader	1
 0	381	1469	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12827	eng-US	3	0		1
 0	380	1469	0	\N		ezsrrating	12828	eng-US	3	0		1
 0	406	1469	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12829	eng-US	3	0		1
@@ -9744,6 +10088,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 12864	374	1475	0	1		ezboolean	12864	eng-US	3	1		1
 0	375	1475	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	12865	eng-US	3	0		1
 0	376	1475	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	12866	eng-US	3	0		1
+0	198	1480	0	\N	I tried this last weekend and it worked as described.	eztext	12907	eng-US	2	0		1
 0	381	1475	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	12867	eng-US	3	0		1
 0	380	1475	0	\N		ezsrrating	12868	eng-US	3	0		1
 0	406	1475	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12869	eng-US	3	0		1
@@ -9782,9 +10127,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	380	1479	0	\N		ezsrrating	12902	eng-US	3	0		1
 0	406	1479	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	12903	eng-US	3	0		1
 0	435	1479	0	\N		sckenhancedselection	12904	eng-US	3	0		1
-0	196	1480	0	\N	Thanks for sharing	ezstring	12905	eng-US	2	0	thanks for sharing	1
-0	197	1480	0	\N	Ada Reader	ezstring	12906	eng-US	2	0	ada reader	1
-0	198	1480	0	\N	I tried this last weekend and it worked as described.	eztext	12907	eng-US	2	0		1
 0	369	1481	0	\N	The oldest internet memes, explained for newcomers	ezstring	12908	eng-US	3	0	the oldest internet memes, explained for newcomers	1
 0	370	1481	0	\N		ezstring	12909	eng-US	3	0		1
 0	384	1481	0	243	The oldest internet memes, explained for newcomers	ezurl	12910	eng-US	3	0		1
@@ -9826,7 +10168,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	197	1486	0	\N	Ivy Signal	ezstring	12946	eng-US	2	0	ivy signal	1
 0	198	1486	0	\N	This is the kind of story I come here for.	eztext	12947	eng-US	2	0		1
 0	196	1487	0	\N	Great find	ezstring	12948	eng-US	2	0	great find	1
-0	197	1487	0	\N	Dev Nightly	ezstring	12949	eng-US	2	0	dev nightly	1
 0	198	1487	0	\N	Thanks for posting this, it explains it better than anything I read before.	eztext	12950	eng-US	2	0		1
 0	369	1488	0	\N	The home computer that taught a generation to program	ezstring	12951	eng-US	3	0	the home computer that taught a generation to program	1
 0	370	1488	0	\N		ezstring	12952	eng-US	3	0		1
@@ -9912,8 +10253,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 13032	374	1498	0	1		ezboolean	13032	eng-US	3	1		1
 0	375	1498	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13033	eng-US	3	0		1
 0	376	1498	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13034	eng-US	3	0		1
-0	281	1509	0	\N		ezkeyword	13095	eng-US	2	0		1
-0	282	1509	0	\N		ezsrrating	13096	eng-US	2	0		1
 0	381	1498	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13035	eng-US	3	0		1
 0	380	1498	0	\N		ezsrrating	13036	eng-US	3	0		1
 0	406	1498	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13037	eng-US	3	0		1
@@ -9952,8 +10291,6 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	435	1505	0	\N		sckenhancedselection	13070	eng-US	3	0		1
 0	278	1507	0	\N	Your account page (/user/edit) with the API keys box	ezstring	13078	eng-US	2	0	your account page (/user/edit) with the api keys box	1
 0	279	1507	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13079	eng-US	2	0		1
-0	283	1509	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13097	eng-US	2	0		1
-0	436	1509	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13098	eng-US	2	0		1
 0	280	1507	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="your-account-page-user-edit-with-the-api-keys-box.png" suffix="png" basename="your-account-page-user-edit-with-the-api-keys-box" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box.png" original_filename="106039.png" mime_type="image/png" width="1440" height="1694" alternative_text="Your account page (/user/edit) with the API keys box" alias_key="1293033771" timestamp="1796970246"><original attribute_id="13080" attribute_version="1" attribute_language="eng-US"/><alias name="small" filename="your-account-page-user-edit-with-the-api-keys-box_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_small.png" mime_type="image/png" width="100" height="117" alias_key="18164146" timestamp="1796979738" is_valid="1"/><alias name="medium" filename="your-account-page-user-edit-with-the-api-keys-box_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_medium.png" mime_type="image/png" width="200" height="235" alias_key="3736024005" timestamp="1796979738" is_valid="1"/><alias name="listitem" filename="your-account-page-user-edit-with-the-api-keys-box_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_listitem.png" mime_type="image/png" width="130" height="152" alias_key="379714049" timestamp="1796979738" is_valid="1"/><alias name="articleimage" filename="your-account-page-user-edit-with-the-api-keys-box_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_articleimage.png" mime_type="image/png" width="170" height="199" alias_key="2840217775" timestamp="1796979738" is_valid="1"/><alias name="articlethumbnail" filename="your-account-page-user-edit-with-the-api-keys-box_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_articlethumbnail.png" mime_type="image/png" width="70" height="82" alias_key="4060333652" timestamp="1796979738" is_valid="1"/><alias name="gallerythumbnail" filename="your-account-page-user-edit-with-the-api-keys-box_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_gallerythumbnail.png" mime_type="image/png" width="85" height="99" alias_key="4103440102" timestamp="1796979738" is_valid="1"/><alias name="galleryline" filename="your-account-page-user-edit-with-the-api-keys-box_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_galleryline.png" mime_type="image/png" width="70" height="82" alias_key="913981729" timestamp="1796979738" is_valid="1"/><alias name="imagelarge" filename="your-account-page-user-edit-with-the-api-keys-box_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_imagelarge.png" mime_type="image/png" width="550" height="647" alias_key="816496768" timestamp="1796979739" is_valid="1"/><alias name="large" filename="your-account-page-user-edit-with-the-api-keys-box_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_large.png" mime_type="image/png" width="360" height="423" alias_key="3448122496" timestamp="1796993065" is_valid="1"/><alias name="rss" filename="your-account-page-user-edit-with-the-api-keys-box_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_rss.png" mime_type="image/png" width="26" height="31" alias_key="3240742506" timestamp="1796979739" is_valid="1"/><alias name="logo" filename="your-account-page-user-edit-with-the-api-keys-box_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_logo.png" mime_type="image/png" width="30" height="36" alias_key="2290415655" timestamp="1796979739" is_valid="1"/><alias name="infoboximage" filename="your-account-page-user-edit-with-the-api-keys-box_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_infoboximage.png" mime_type="image/png" width="75" height="88" alias_key="2355174995" timestamp="1796979739" is_valid="1"/><alias name="billboard" filename="your-account-page-user-edit-with-the-api-keys-box_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_billboard.png" mime_type="image/png" width="764" height="898" alias_key="3500035376" timestamp="1796979739" is_valid="1"/><alias name="multiuploadthumbnail" filename="your-account-page-user-edit-with-the-api-keys-box_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_multiuploadthumbnail.png" mime_type="image/png" width="68" height="80" alias_key="63312607" timestamp="1796979739" is_valid="1"/><alias name="ezsmoothgallery" filename="your-account-page-user-edit-with-the-api-keys-box_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_ezsmoothgallery.png" mime_type="image/png" width="340" height="399" alias_key="164425863" timestamp="1796979739" is_valid="1"/><alias name="image_galerie" filename="your-account-page-user-edit-with-the-api-keys-box_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_image_galerie.png" mime_type="image/png" width="340" height="399" alias_key="3750772590" timestamp="1796979740" is_valid="1"/><alias name="vignette_galerie" filename="your-account-page-user-edit-with-the-api-keys-box_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_vignette_galerie.png" mime_type="image/png" width="127" height="150" alias_key="2248664487" timestamp="1796979740" is_valid="1"/><alias name="opengraph" filename="your-account-page-user-edit-with-the-api-keys-box_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_opengraph.png" mime_type="image/png" width="1020" height="1200" alias_key="3322002529" timestamp="1796979740" is_valid="1"/><alias name="reference" filename="your-account-page-user-edit-with-the-api-keys-box_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_reference.png" mime_type="image/png" width="510" height="600" alias_key="2605465115" timestamp="1796979740" is_valid="1"/><alias name="tiny" filename="your-account-page-user-edit-with-the-api-keys-box_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US" url="var/site/storage/images/media/images/about-images/your-account-page-user-edit-with-the-api-keys-box/13080-1-eng-US/your-account-page-user-edit-with-the-api-keys-box_tiny.png" mime_type="image/png" width="25" height="30" alias_key="2535682897" timestamp="1796979740" is_valid="1"/></ezimage>\n	ezimage	13080	eng-US	2	0		1
 0	281	1507	0	\N		ezkeyword	13081	eng-US	2	0		1
 0	282	1507	0	\N		ezsrrating	13082	eng-US	2	0		1
@@ -9968,7 +10305,18 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	436	1508	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13091	eng-US	2	0		1
 0	278	1509	0	\N	Your new key is shown only once. Copy it now. (Here the key is hidden with X's.)	ezstring	13092	eng-US	2	0	your new key is shown only once. copy it now. (here the key is hidden with x's.)	1
 0	279	1509	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13093	eng-US	2	0		1
+0	443	1516	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13152	eng-US	3	0		1
+0	444	1516	0	0		ezurl	13153	eng-US	3	0		1
+0	445	1516	0	0		ezurl	13154	eng-US	3	0		1
+0	446	1516	0	\N		ezdatetime	13155	eng-US	3	0		1
+0	437	1517	0	\N	Lost time is never found again.\n\t-- Benjamin Franklin, Poor Richard's Almanack	ezstring	13156	eng-US	3	0	lost time is never found again.\n\t-- benjamin franklin, poor richard's almanack	1
+0	438	1517	0	\N		ezstring	13157	eng-US	3	0		1
+0	375	1544	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13379	eng-US	3	0		1
 0	280	1509	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s.png" suffix="png" basename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s.png" original_filename="106042.png" mime_type="image/png" width="1440" height="359" alternative_text="Your new key is shown only once. Copy it now. (Here the key is hidden with X's.)" alias_key="1293033771" timestamp="1796970247"><original attribute_id="13094" attribute_version="1" attribute_language="eng-US"/><alias name="small" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_small.png" mime_type="image/png" width="100" height="24" alias_key="18164146" timestamp="1796979742" is_valid="1"/><alias name="medium" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_medium.png" mime_type="image/png" width="200" height="49" alias_key="3736024005" timestamp="1796979742" is_valid="1"/><alias name="listitem" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_listitem.png" mime_type="image/png" width="130" height="32" alias_key="379714049" timestamp="1796979742" is_valid="1"/><alias name="articleimage" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_articleimage.png" mime_type="image/png" width="170" height="42" alias_key="2840217775" timestamp="1796979742" is_valid="1"/><alias name="articlethumbnail" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_articlethumbnail.png" mime_type="image/png" width="70" height="17" alias_key="4060333652" timestamp="1796979742" is_valid="1"/><alias name="gallerythumbnail" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_gallerythumbnail.png" mime_type="image/png" width="105" height="26" alias_key="4103440102" timestamp="1796979742" is_valid="1"/><alias name="galleryline" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_galleryline.png" mime_type="image/png" width="70" height="17" alias_key="913981729" timestamp="1796979743" is_valid="1"/><alias name="imagelarge" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_imagelarge.png" mime_type="image/png" width="550" height="137" alias_key="816496768" timestamp="1796979743" is_valid="1"/><alias name="large" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_large.png" mime_type="image/png" width="360" height="89" alias_key="3448122496" timestamp="1796993066" is_valid="1"/><alias name="rss" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_rss.png" mime_type="image/png" width="88" height="21" alias_key="3240742506" timestamp="1796979743" is_valid="1"/><alias name="logo" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_logo.png" mime_type="image/png" width="144" height="36" alias_key="2290415655" timestamp="1796979743" is_valid="1"/><alias name="infoboximage" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_infoboximage.png" mime_type="image/png" width="75" height="18" alias_key="2355174995" timestamp="1796979743" is_valid="1"/><alias name="billboard" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_billboard.png" mime_type="image/png" width="764" height="190" alias_key="3500035376" timestamp="1796979743" is_valid="1"/><alias name="multiuploadthumbnail" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_multiuploadthumbnail.png" mime_type="image/png" width="100" height="24" alias_key="63312607" timestamp="1796979743" is_valid="1"/><alias name="ezsmoothgallery" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_ezsmoothgallery.png" mime_type="image/png" width="480" height="119" alias_key="164425863" timestamp="1796979743" is_valid="1"/><alias name="image_galerie" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_image_galerie.png" mime_type="image/png" width="480" height="119" alias_key="3750772590" timestamp="1796979743" is_valid="1"/><alias name="vignette_galerie" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_vignette_galerie.png" mime_type="image/png" width="150" height="37" alias_key="2248664487" timestamp="1796979743" is_valid="1"/><alias name="opengraph" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_opengraph.png" mime_type="image/png" width="1200" height="299" alias_key="3322002529" timestamp="1796979744" is_valid="1"/><alias name="reference" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_reference.png" mime_type="image/png" width="600" height="149" alias_key="2605465115" timestamp="1796979744" is_valid="1"/><alias name="tiny" filename="your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US" url="var/site/storage/images/media/images/about-images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s/13094-1-eng-US/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s_tiny.png" mime_type="image/png" width="30" height="7" alias_key="2535682897" timestamp="1796979744" is_valid="1"/></ezimage>\n	ezimage	13094	eng-US	2	0		1
+0	281	1509	0	\N		ezkeyword	13095	eng-US	2	0		1
+0	282	1509	0	\N		ezsrrating	13096	eng-US	2	0		1
+0	283	1509	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13097	eng-US	2	0		1
+0	436	1509	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13098	eng-US	2	0		1
 0	278	1510	0	\N	Revoke a key: every program that uses it stops at once	ezstring	13099	eng-US	2	0	revoke a key: every program that uses it stops at once	1
 0	279	1510	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13100	eng-US	2	0		1
 0	280	1510	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="1" is_valid="1" filename="revoke-a-key-every-program-that-uses-it-stops-at-once.png" suffix="png" basename="revoke-a-key-every-program-that-uses-it-stops-at-once" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once.png" original_filename="106043.png" mime_type="image/png" width="1440" height="212" alternative_text="Revoke a key: every program that uses it stops at once" alias_key="1293033771" timestamp="1796970247"><original attribute_id="13101" attribute_version="1" attribute_language="eng-US"/><alias name="small" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_small.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_small.png" mime_type="image/png" width="100" height="14" alias_key="18164146" timestamp="1796979744" is_valid="1"/><alias name="medium" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_medium.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_medium.png" mime_type="image/png" width="200" height="29" alias_key="3736024005" timestamp="1796979744" is_valid="1"/><alias name="listitem" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_listitem.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_listitem.png" mime_type="image/png" width="130" height="19" alias_key="379714049" timestamp="1796979744" is_valid="1"/><alias name="articleimage" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_articleimage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_articleimage.png" mime_type="image/png" width="170" height="25" alias_key="2840217775" timestamp="1796979745" is_valid="1"/><alias name="articlethumbnail" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_articlethumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_articlethumbnail.png" mime_type="image/png" width="70" height="10" alias_key="4060333652" timestamp="1796979745" is_valid="1"/><alias name="gallerythumbnail" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_gallerythumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_gallerythumbnail.png" mime_type="image/png" width="105" height="15" alias_key="4103440102" timestamp="1796979745" is_valid="1"/><alias name="galleryline" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_galleryline.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_galleryline.png" mime_type="image/png" width="70" height="10" alias_key="913981729" timestamp="1796979745" is_valid="1"/><alias name="imagelarge" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_imagelarge.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_imagelarge.png" mime_type="image/png" width="550" height="80" alias_key="816496768" timestamp="1796979745" is_valid="1"/><alias name="large" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_large.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_large.png" mime_type="image/png" width="360" height="53" alias_key="3448122496" timestamp="1796993066" is_valid="1"/><alias name="rss" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_rss.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_rss.png" mime_type="image/png" width="88" height="12" alias_key="3240742506" timestamp="1796979745" is_valid="1"/><alias name="logo" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_logo.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_logo.png" mime_type="image/png" width="244" height="36" alias_key="2290415655" timestamp="1796979745" is_valid="1"/><alias name="infoboximage" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_infoboximage.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_infoboximage.png" mime_type="image/png" width="75" height="11" alias_key="2355174995" timestamp="1796979745" is_valid="1"/><alias name="billboard" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_billboard.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_billboard.png" mime_type="image/png" width="764" height="112" alias_key="3500035376" timestamp="1796979746" is_valid="1"/><alias name="multiuploadthumbnail" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_multiuploadthumbnail.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_multiuploadthumbnail.png" mime_type="image/png" width="100" height="14" alias_key="63312607" timestamp="1796979746" is_valid="1"/><alias name="ezsmoothgallery" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_ezsmoothgallery.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_ezsmoothgallery.png" mime_type="image/png" width="480" height="70" alias_key="164425863" timestamp="1796979746" is_valid="1"/><alias name="image_galerie" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_image_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_image_galerie.png" mime_type="image/png" width="480" height="70" alias_key="3750772590" timestamp="1796979746" is_valid="1"/><alias name="vignette_galerie" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_vignette_galerie.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_vignette_galerie.png" mime_type="image/png" width="150" height="22" alias_key="2248664487" timestamp="1796979746" is_valid="1"/><alias name="opengraph" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_opengraph.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_opengraph.png" mime_type="image/png" width="1200" height="176" alias_key="3322002529" timestamp="1796979746" is_valid="1"/><alias name="reference" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_reference.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_reference.png" mime_type="image/png" width="600" height="88" alias_key="2605465115" timestamp="1796979746" is_valid="1"/><alias name="tiny" filename="revoke-a-key-every-program-that-uses-it-stops-at-once_tiny.png" suffix="png" dirpath="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US" url="var/site/storage/images/media/images/about-images/revoke-a-key-every-program-that-uses-it-stops-at-once/13101-1-eng-US/revoke-a-key-every-program-that-uses-it-stops-at-once_tiny.png" mime_type="image/png" width="30" height="4" alias_key="2535682897" timestamp="1796979746" is_valid="1"/></ezimage>\n	ezimage	13101	eng-US	2	0		1
@@ -9979,6 +10327,13 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	4	1511	0	\N	credits	ezstring	13106	eng-US	3	0	credits	2
 0	155	1511	0	\N		ezstring	13107	eng-US	3	0		2
 0	119	1511	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph><strong>Credits for digg and diggClone</strong></paragraph><paragraph>Who inspired diggClone, who we thank, and how to build your own.</paragraph></section>\n	ezxmltext	13108	eng-US	3	0		2
+0	439	1517	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13158	eng-US	3	0		1
+0	440	1517	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13159	eng-US	3	0		1
+13160	441	1517	0	1		ezboolean	13160	eng-US	3	1		1
+0	442	1517	0	\N		ezkeyword	13161	eng-US	3	0		1
+0	443	1517	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13162	eng-US	3	0		1
+0	444	1517	0	0		ezurl	13163	eng-US	3	0		1
+0	445	1517	0	0		ezurl	13164	eng-US	3	0		1
 0	156	1511	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><section><header>Where the idea came from</header><paragraph>diggClone was inspired by the own words of the founders of the original digg about the early days of digg, in two videos:</paragraph><paragraph><ul><li><paragraph><link url_id="260">The Diggnation Reunion, July 2024</link> (from 3:56)</paragraph></li><li><paragraph><link url_id="261">A founder of digg responds to the Digg v4 controversy, Diggnation</link></paragraph></li></ul></paragraph><paragraph>We do not have the digg.com domain. What we do have is the drive to rebuild the features that made early digg great, where the members decide which stories reach the front page, and to keep improving its reliability, ease of use and design.</paragraph></section><section><header>Thank you</header><paragraph>diggClone stands on the shoulders of giants. Our thanks go to the founders of the original digg, the original digg, Diggnation, and everyone who ever dugg a story for free internet points.</paragraph></section><section><header>Try it, and build your own</header><paragraph><ul><li><paragraph>Digg a few stories, then submit your own. You can follow them on your member page, under submitted.</paragraph></li><li><paragraph>diggClone is free software. See <link url_id="183">open source</link> for what it runs on, and <link url_id="162">clone.digg.one</link> to run your own copy.</paragraph></li></ul></paragraph></section></section>\n	ezxmltext	13109	eng-US	3	0		2
 13110	158	1511	0	1		ezboolean	13110	eng-US	3	1		2
 0	181	1511	0	\N		ezkeyword	13111	eng-US	3	0		2
@@ -10008,20 +10363,8 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	440	1516	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13149	eng-US	3	0		1
 13150	441	1516	0	1		ezboolean	13150	eng-US	3	1		1
 0	442	1516	0	\N		ezkeyword	13151	eng-US	3	0		1
-0	443	1516	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13152	eng-US	3	0		1
-0	444	1516	0	0		ezurl	13153	eng-US	3	0		1
-0	445	1516	0	0		ezurl	13154	eng-US	3	0		1
-0	446	1516	0	\N		ezdatetime	13155	eng-US	3	0		1
-0	437	1517	0	\N	Lost time is never found again.\n\t-- Benjamin Franklin, Poor Richard's Almanack	ezstring	13156	eng-US	3	0	lost time is never found again.\n\t-- benjamin franklin, poor richard's almanack	1
-0	438	1517	0	\N		ezstring	13157	eng-US	3	0		1
-0	439	1517	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13158	eng-US	3	0		1
-0	440	1517	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13159	eng-US	3	0		1
-13160	441	1517	0	1		ezboolean	13160	eng-US	3	1		1
-0	442	1517	0	\N		ezkeyword	13161	eng-US	3	0		1
-0	443	1517	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13162	eng-US	3	0		1
-0	444	1517	0	0		ezurl	13163	eng-US	3	0		1
-0	445	1517	0	0		ezurl	13164	eng-US	3	0		1
 0	446	1517	0	\N		ezdatetime	13165	eng-US	3	0		1
+0	198	1559	0	\N	No feature that slows the start. Simple rule, hard to keep for 25 years.	eztext	13495	eng-US	2	0		1
 0	437	1518	0	\N	Little strokes fell great oaks.\n\t-- Benjamin Franklin, Poor Richard's Almanack	ezstring	13166	eng-US	3	0	little strokes fell great oaks.\n\t-- benjamin franklin, poor richard's almanack	1
 0	438	1518	0	\N		ezstring	13167	eng-US	3	0		1
 0	439	1518	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13168	eng-US	3	0		1
@@ -10030,6 +10373,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	442	1518	0	\N		ezkeyword	13171	eng-US	3	0		1
 0	443	1518	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13172	eng-US	3	0		1
 0	444	1518	0	0		ezurl	13173	eng-US	3	0		1
+0	445	1518	0	0		ezurl	13174	eng-US	3	0		1
 0	446	1518	0	\N		ezdatetime	13175	eng-US	3	0		1
 0	437	1519	0	\N	Energy and persistence conquer all things.\n\t-- Benjamin Franklin	ezstring	13176	eng-US	3	0	energy and persistence conquer all things.\n\t-- benjamin franklin	1
 0	438	1519	0	\N		ezstring	13177	eng-US	3	0		1
@@ -10061,6 +10405,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	444	1521	0	0		ezurl	13203	eng-US	3	0		1
 0	445	1521	0	0		ezurl	13204	eng-US	3	0		1
 0	446	1521	0	\N		ezdatetime	13205	eng-US	3	0		1
+0	155	1531	0	\N		ezstring	13288	eng-US	3	0		1
 0	437	1522	0	\N	A little learning is a dangerous thing.\n\t-- Alexander Pope, An Essay on Criticism	ezstring	13206	eng-US	3	0	a little learning is a dangerous thing.\n\t-- alexander pope, an essay on criticism	1
 0	438	1522	0	\N		ezstring	13207	eng-US	3	0		1
 0	439	1522	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13208	eng-US	3	0		1
@@ -10101,6 +10446,7 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	444	1525	0	0		ezurl	13243	eng-US	3	0		1
 0	445	1525	0	0		ezurl	13244	eng-US	3	0		1
 0	446	1525	0	\N		ezdatetime	13245	eng-US	3	0		1
+0	369	1560	0	\N	Ask SlashNews: What was your first program?	ezstring	13496	eng-US	3	0	ask slashnews: what was your first program?	1
 0	437	1526	0	\N	Real knowledge is to know the extent of one's ignorance.\n\t-- Confucius	ezstring	13246	eng-US	3	0	real knowledge is to know the extent of one's ignorance.\n\t-- confucius	1
 0	438	1526	0	\N		ezstring	13247	eng-US	3	0		1
 0	439	1526	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13248	eng-US	3	0		1
@@ -10121,6 +10467,490 @@ COPY public.ezcontentobject_attribute (attribute_original_id, contentclassattrib
 0	444	1527	0	0		ezurl	13263	eng-US	3	0		1
 0	445	1527	0	0		ezurl	13264	eng-US	3	0		1
 0	446	1527	0	\N		ezdatetime	13265	eng-US	3	0		1
+0	4	1528	0	\N	ask	ezstring	13266	eng-US	3	0	ask	1
+0	155	1528	0	\N		ezstring	13267	eng-US	3	0		1
+0	119	1528	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Questions members ask the community. Start a story title with "Ask SlashNews:" to list it here.</paragraph></section>\n	ezxmltext	13268	eng-US	3	0		1
+0	156	1528	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13269	eng-US	3	0		1
+13270	158	1528	0	1		ezboolean	13270	eng-US	3	1		1
+0	181	1528	0	\N		ezkeyword	13271	eng-US	3	0		1
+0	182	1528	0	\N		ezdatetime	13272	eng-US	3	0		1
+0	4	1529	0	\N	show	ezstring	13273	eng-US	3	0	show	1
+0	155	1529	0	\N		ezstring	13274	eng-US	3	0		1
+0	119	1529	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Things members built and want to show. Start a story title with "Show SlashNews:" to list it here.</paragraph></section>\n	ezxmltext	13275	eng-US	3	0		1
+0	156	1529	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13276	eng-US	3	0		1
+13277	158	1529	0	1		ezboolean	13277	eng-US	3	1		1
+0	181	1529	0	\N		ezkeyword	13278	eng-US	3	0		1
+0	182	1529	0	\N		ezdatetime	13279	eng-US	3	0		1
+0	4	1530	0	\N	past	ezstring	13280	eng-US	3	0	past	1
+0	155	1530	0	\N		ezstring	13281	eng-US	3	0		1
+0	119	1530	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Stories of earlier days, day by day.</paragraph></section>\n	ezxmltext	13282	eng-US	3	0		1
+0	156	1530	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13283	eng-US	3	0		1
+13284	158	1530	0	1		ezboolean	13284	eng-US	3	1		1
+0	181	1530	0	\N		ezkeyword	13285	eng-US	3	0		1
+0	182	1530	0	\N		ezdatetime	13286	eng-US	3	0		1
+0	4	1531	0	\N	comments	ezstring	13287	eng-US	3	0	comments	1
+0	119	1531	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The newest comments on every story.</paragraph></section>\n	ezxmltext	13289	eng-US	3	0		1
+0	156	1531	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13290	eng-US	3	0		1
+13291	158	1531	0	1		ezboolean	13291	eng-US	3	1		1
+0	181	1531	0	\N		ezkeyword	13292	eng-US	3	0		1
+0	182	1531	0	\N		ezdatetime	13293	eng-US	3	0		1
+0	4	1532	0	\N	lists	ezstring	13294	eng-US	3	0	lists	1
+0	155	1532	0	\N		ezstring	13295	eng-US	3	0		1
+0	119	1532	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Every list of this site on one page.</paragraph></section>\n	ezxmltext	13296	eng-US	3	0		1
+0	156	1532	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13297	eng-US	3	0		1
+13298	158	1532	0	1		ezboolean	13298	eng-US	3	1		1
+0	181	1532	0	\N		ezkeyword	13299	eng-US	3	0		1
+0	182	1532	0	\N		ezdatetime	13300	eng-US	3	0		1
+0	4	1533	0	\N	legal	ezstring	13301	eng-US	3	0	legal	1
+0	155	1533	0	\N		ezstring	13302	eng-US	3	0		1
+0	119	1533	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Terms of use and privacy.</paragraph></section>\n	ezxmltext	13303	eng-US	3	0		1
+0	156	1533	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13304	eng-US	3	0		1
+13305	158	1533	0	1		ezboolean	13305	eng-US	3	1		1
+0	181	1533	0	\N		ezkeyword	13306	eng-US	3	0		1
+0	182	1533	0	\N		ezdatetime	13307	eng-US	3	0		1
+0	4	1534	0	\N	credits	ezstring	13308	eng-US	3	0	credits	1
+0	155	1534	0	\N		ezstring	13309	eng-US	3	0		1
+0	119	1534	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The free software this site runs on.</paragraph></section>\n	ezxmltext	13310	eng-US	3	0		1
+0	156	1534	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13311	eng-US	3	0		1
+13312	158	1534	0	1		ezboolean	13312	eng-US	3	1		1
+0	181	1534	0	\N		ezkeyword	13313	eng-US	3	0		1
+0	182	1534	0	\N		ezdatetime	13314	eng-US	3	0		1
+0	8	1535	0	\N	Kai	ezstring	13315	eng-US	3	0	kai	1
+0	9	1535	0	\N	Terminal	ezstring	13316	eng-US	3	0	terminal	1
+13317	12	1535	0	\N		ezuser	13317	eng-US	3	0		1
+0	179	1535	0	\N		eztext	13318	eng-US	3	0		1
+0	180	1535	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013081"/>\n	ezimage	13319	eng-US	3	0		1
+13320	383	1535	0	\N		recaptcha	13320	eng-US	3	0		1
+0	8	1536	0	\N	Mira	ezstring	13321	eng-US	3	0	mira	1
+0	9	1536	0	\N	Kernel	ezstring	13322	eng-US	3	0	kernel	1
+13323	12	1536	0	\N		ezuser	13323	eng-US	3	0		1
+0	179	1536	0	\N		eztext	13324	eng-US	3	0		1
+0	180	1536	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013081"/>\n	ezimage	13325	eng-US	3	0		1
+13326	383	1536	0	\N		recaptcha	13326	eng-US	3	0		1
+0	8	1537	0	\N	Otto	ezstring	13327	eng-US	3	0	otto	1
+0	9	1537	0	\N	Patch	ezstring	13328	eng-US	3	0	patch	1
+13329	12	1537	0	\N		ezuser	13329	eng-US	3	0		1
+0	179	1537	0	\N		eztext	13330	eng-US	3	0		1
+0	180	1537	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013081"/>\n	ezimage	13331	eng-US	3	0		1
+13332	383	1537	0	\N		recaptcha	13332	eng-US	3	0		1
+0	8	1538	0	\N	Pia	ezstring	13333	eng-US	3	0	pia	1
+0	9	1538	0	\N	Uplink	ezstring	13334	eng-US	3	0	uplink	1
+13335	12	1538	0	\N		ezuser	13335	eng-US	3	0		1
+0	179	1538	0	\N		eztext	13336	eng-US	3	0		1
+0	180	1538	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013082"/>\n	ezimage	13337	eng-US	3	0		1
+13338	383	1538	0	\N		recaptcha	13338	eng-US	3	0		1
+0	8	1539	0	\N	Rex	ezstring	13339	eng-US	3	0	rex	1
+0	9	1539	0	\N	Compiler	ezstring	13340	eng-US	3	0	compiler	1
+13341	12	1539	0	\N		ezuser	13341	eng-US	3	0		1
+0	179	1539	0	\N		eztext	13342	eng-US	3	0		1
+0	180	1539	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013082"/>\n	ezimage	13343	eng-US	3	0		1
+13344	383	1539	0	\N		recaptcha	13344	eng-US	3	0		1
+0	8	1540	0	\N	Suki	ezstring	13345	eng-US	3	0	suki	1
+0	9	1540	0	\N	Bitflip	ezstring	13346	eng-US	3	0	bitflip	1
+13347	12	1540	0	\N		ezuser	13347	eng-US	3	0		1
+0	179	1540	0	\N		eztext	13348	eng-US	3	0		1
+0	180	1540	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezimage serial_number="" is_valid="" filename="" suffix="" basename="" dirpath="" url="" original_filename="" mime_type="" width="" height="" alternative_text="" alias_key="1293033771" timestamp="1797013083"/>\n	ezimage	13349	eng-US	3	0		1
+13350	383	1540	0	\N		recaptcha	13350	eng-US	3	0		1
+0	369	1541	0	\N	Small distribution ships a 30 MB rescue image that boots on ten-year-old laptops	ezstring	13351	eng-US	3	0	small distribution ships a 30 mb rescue image that boots on ten-year-old laptops	1
+0	370	1541	0	\N		ezstring	13352	eng-US	3	0		1
+0	384	1541	0	264	Small distribution ships a 30 MB rescue image that boots on ten-year-old laptops	ezurl	13353	eng-US	3	0		1
+0	405	1541	0	0		ezurl	13354	eng-US	3	0		1
+0	372	1541	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A volunteer project released a rescue image that fits on the smallest USB stick and brings old hardware back for file recovery and disk checks.</paragraph></section>\n	ezxmltext	13355	eng-US	3	0		1
+0	373	1541	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13356	eng-US	3	0		1
+0	379	1541	0	\N		ezkeyword	13357	eng-US	3	0		1
+13358	374	1541	0	1		ezboolean	13358	eng-US	3	1		1
+0	375	1541	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13359	eng-US	3	0		1
+0	376	1541	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13360	eng-US	3	0		1
+0	381	1541	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13361	eng-US	3	0		1
+0	380	1541	0	\N		ezsrrating	13362	eng-US	3	0		1
+0	406	1541	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13363	eng-US	3	0		1
+0	435	1541	0	\N		sckenhancedselection	13364	eng-US	3	0		1
+0	196	1542	0	\N	Tried it	ezstring	13365	eng-US	2	0	tried it	1
+0	197	1542	0	\N	Otto Patch	ezstring	13366	eng-US	2	0	otto patch	1
+0	198	1542	0	\N	Booted on a laptop from my drawer in under a minute. The disk tools are all there.	eztext	13367	eng-US	2	0		1
+0	196	1543	0	\N	Size	ezstring	13368	eng-US	2	0	size	1
+0	197	1543	0	\N	Suki Bitflip	ezstring	13369	eng-US	2	0	suki bitflip	1
+0	198	1543	0	\N	30 MB is impressive. I wonder what they had to leave out.	eztext	13370	eng-US	2	0		1
+0	369	1544	0	\N	Ask SlashNews: How do you keep a ten-year-old codebase readable?	ezstring	13371	eng-US	3	0	ask slashnews: how do you keep a ten-year-old codebase readable?	1
+0	370	1544	0	\N		ezstring	13372	eng-US	3	0		1
+0	384	1544	0	265	Ask SlashNews: How do you keep a ten-year-old codebase readable?	ezurl	13373	eng-US	3	0		1
+0	405	1544	0	0		ezurl	13374	eng-US	3	0		1
+0	372	1544	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>I maintain a project older than some of its contributors. What habits keep it understandable for newcomers?</paragraph></section>\n	ezxmltext	13375	eng-US	3	0		1
+0	373	1544	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13376	eng-US	3	0		1
+0	379	1544	0	\N		ezkeyword	13377	eng-US	3	0		1
+13378	374	1544	0	1		ezboolean	13378	eng-US	3	1		1
+0	376	1544	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13380	eng-US	3	0		1
+0	381	1544	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13381	eng-US	3	0		1
+0	380	1544	0	\N		ezsrrating	13382	eng-US	3	0		1
+0	406	1544	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13383	eng-US	3	0		1
+0	435	1544	0	\N		sckenhancedselection	13384	eng-US	3	0		1
+0	196	1545	0	\N	Small commits	ezstring	13385	eng-US	2	0	small commits	1
+0	197	1545	0	\N	Mira Kernel	ezstring	13386	eng-US	2	0	mira kernel	1
+0	198	1545	0	\N	Small commits with messages that say why. The history becomes the documentation.	eztext	13387	eng-US	2	0		1
+0	196	1546	0	\N	Tests first	ezstring	13388	eng-US	2	0	tests first	1
+0	197	1546	0	\N	Ben Tinker	ezstring	13389	eng-US	2	0	ben tinker	1
+0	198	1546	0	\N	Write a test before every change you are afraid of. After a year you are afraid of fewer things.	eztext	13390	eng-US	2	0		1
+0	196	1547	0	\N	Delete code	ezstring	13391	eng-US	2	0	delete code	1
+0	197	1547	0	\N	Pia Uplink	ezstring	13392	eng-US	2	0	pia uplink	1
+0	198	1547	0	\N	Removing dead code is the cheapest readability win there is.	eztext	13393	eng-US	2	0		1
+0	369	1548	0	\N	Students build a weather station network from recycled phone parts	ezstring	13394	eng-US	3	0	students build a weather station network from recycled phone parts	1
+0	370	1548	0	\N		ezstring	13395	eng-US	3	0		1
+0	384	1548	0	266	Students build a weather station network from recycled phone parts	ezurl	13396	eng-US	3	0		1
+0	405	1548	0	0		ezurl	13397	eng-US	3	0		1
+0	372	1548	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A school class turned old phone sensors into twenty weather stations and publishes the readings as open data.</paragraph></section>\n	ezxmltext	13398	eng-US	3	0		1
+0	373	1548	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13399	eng-US	3	0		1
+0	379	1548	0	\N		ezkeyword	13400	eng-US	3	0		1
+13401	374	1548	0	1		ezboolean	13401	eng-US	3	1		1
+0	375	1548	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13402	eng-US	3	0		1
+0	376	1548	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13403	eng-US	3	0		1
+0	381	1548	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13404	eng-US	3	0		1
+0	380	1548	0	\N		ezsrrating	13405	eng-US	3	0		1
+0	406	1548	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13406	eng-US	3	0		1
+0	435	1548	0	\N		sckenhancedselection	13407	eng-US	3	0		1
+0	196	1549	0	\N	Open data	ezstring	13408	eng-US	2	0	open data	1
+0	197	1549	0	\N	Eli Orbit	ezstring	13409	eng-US	2	0	eli orbit	1
+0	198	1549	0	\N	Good to see the data published under an open license.	eztext	13410	eng-US	2	0		1
+0	369	1550	0	\N	Password managers: a plain-language guide for families	ezstring	13411	eng-US	3	0	password managers: a plain-language guide for families	1
+0	370	1550	0	\N		ezstring	13412	eng-US	3	0		1
+0	384	1550	0	267	Password managers: a plain-language guide for families	ezurl	13413	eng-US	3	0		1
+0	405	1550	0	0		ezurl	13414	eng-US	3	0		1
+0	372	1550	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A short guide that explains password managers, recovery codes and two-step sign-in without jargon.</paragraph></section>\n	ezxmltext	13415	eng-US	3	0		1
+0	373	1550	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13416	eng-US	3	0		1
+0	379	1550	0	\N		ezkeyword	13417	eng-US	3	0		1
+13418	374	1550	0	1		ezboolean	13418	eng-US	3	1		1
+0	375	1550	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13419	eng-US	3	0		1
+0	376	1550	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13420	eng-US	3	0		1
+0	381	1550	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13421	eng-US	3	0		1
+0	380	1550	0	\N		ezsrrating	13422	eng-US	3	0		1
+0	406	1550	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13423	eng-US	3	0		1
+0	435	1550	0	\N		sckenhancedselection	13424	eng-US	3	0		1
+0	196	1551	0	\N	Sent to my parents	ezstring	13425	eng-US	2	0	sent to my parents	1
+0	197	1551	0	\N	Rex Compiler	ezstring	13426	eng-US	2	0	rex compiler	1
+0	198	1551	0	\N	Exactly the level of detail they needed.	eztext	13427	eng-US	2	0		1
+0	196	1552	0	\N	Recovery codes	ezstring	13428	eng-US	2	0	recovery codes	1
+0	197	1552	0	\N	Ivy Signal	ezstring	13429	eng-US	2	0	ivy signal	1
+0	198	1552	0	\N	The section on printing recovery codes is the part most guides skip.	eztext	13430	eng-US	2	0		1
+0	369	1553	0	\N	Show SlashNews: A tiny static status page generator	ezstring	13431	eng-US	3	0	show slashnews: a tiny static status page generator	1
+0	370	1553	0	\N		ezstring	13432	eng-US	3	0		1
+0	384	1553	0	268	Show SlashNews: A tiny static status page generator	ezurl	13433	eng-US	3	0		1
+0	405	1553	0	0		ezurl	13434	eng-US	3	0		1
+0	372	1553	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>I wrote a status page generator that reads a list of checks and writes one HTML file. No database, no daemon.</paragraph></section>\n	ezxmltext	13435	eng-US	3	0		1
+0	373	1553	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13436	eng-US	3	0		1
+0	379	1553	0	\N		ezkeyword	13437	eng-US	3	0		1
+13438	374	1553	0	1		ezboolean	13438	eng-US	3	1		1
+0	375	1553	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13439	eng-US	3	0		1
+0	376	1553	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13440	eng-US	3	0		1
+0	381	1553	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13441	eng-US	3	0		1
+0	380	1553	0	\N		ezsrrating	13442	eng-US	3	0		1
+0	406	1553	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13443	eng-US	3	0		1
+0	435	1553	0	\N		sckenhancedselection	13444	eng-US	3	0		1
+0	196	1554	0	\N	Nice	ezstring	13445	eng-US	2	0	nice	1
+0	197	1554	0	\N	Kai Terminal	ezstring	13446	eng-US	2	0	kai terminal	1
+0	198	1554	0	\N	One HTML file is the right answer for a status page. It still works when everything else is down.	eztext	13447	eng-US	2	0		1
+0	369	1555	0	\N	Repair cafe reports more laptops fixed than phones for the first time	ezstring	13448	eng-US	3	0	repair cafe reports more laptops fixed than phones for the first time	1
+0	370	1555	0	\N		ezstring	13449	eng-US	3	0		1
+0	384	1555	0	269	Repair cafe reports more laptops fixed than phones for the first time	ezurl	13450	eng-US	3	0		1
+0	405	1555	0	0		ezurl	13451	eng-US	3	0		1
+0	372	1555	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A neighborhood repair cafe counted its fixes for the year: batteries, hinges and keyboards top the list.</paragraph></section>\n	ezxmltext	13452	eng-US	3	0		1
+0	373	1555	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13453	eng-US	3	0		1
+0	379	1555	0	\N		ezkeyword	13454	eng-US	3	0		1
+13455	374	1555	0	1		ezboolean	13455	eng-US	3	1		1
+0	375	1555	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13456	eng-US	3	0		1
+0	376	1555	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13457	eng-US	3	0		1
+0	370	1560	0	\N		ezstring	13497	eng-US	3	0		1
+0	381	1555	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13458	eng-US	3	0		1
+0	380	1555	0	\N		ezsrrating	13459	eng-US	3	0		1
+0	406	1555	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13460	eng-US	3	0		1
+0	435	1555	0	\N		sckenhancedselection	13461	eng-US	3	0		1
+0	196	1556	0	\N	Hinges	ezstring	13462	eng-US	2	0	hinges	1
+0	197	1556	0	\N	Cleo Byte	ezstring	13463	eng-US	2	0	cleo byte	1
+0	198	1556	0	\N	Hinges are always the first thing to go on my laptops too.	eztext	13464	eng-US	2	0		1
+0	369	1557	0	\N	Amateur astronomers time a satellite pass to the millisecond with radio receivers	ezstring	13465	eng-US	3	0	amateur astronomers time a satellite pass to the millisecond with radio receivers	1
+0	370	1557	0	\N		ezstring	13466	eng-US	3	0		1
+0	384	1557	0	270	Amateur astronomers time a satellite pass to the millisecond with radio receivers	ezurl	13467	eng-US	3	0		1
+0	405	1557	0	0		ezurl	13468	eng-US	3	0		1
+0	372	1557	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A club of radio amateurs compared their recordings and measured a satellite pass more precisely than expected.</paragraph></section>\n	ezxmltext	13469	eng-US	3	0		1
+0	373	1557	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13470	eng-US	3	0		1
+0	379	1557	0	\N		ezkeyword	13471	eng-US	3	0		1
+13472	374	1557	0	1		ezboolean	13472	eng-US	3	1		1
+0	375	1557	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13473	eng-US	3	0		1
+0	376	1557	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13474	eng-US	3	0		1
+0	381	1557	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13475	eng-US	3	0		1
+0	380	1557	0	\N		ezsrrating	13476	eng-US	3	0		1
+0	406	1557	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13477	eng-US	3	0		1
+0	435	1557	0	\N		sckenhancedselection	13478	eng-US	3	0		1
+0	369	1558	0	\N	Text editor turns 25 and still starts in under a tenth of a second	ezstring	13479	eng-US	3	0	text editor turns 25 and still starts in under a tenth of a second	1
+0	370	1558	0	\N		ezstring	13480	eng-US	3	0		1
+0	384	1558	0	271	Text editor turns 25 and still starts in under a tenth of a second	ezurl	13481	eng-US	3	0		1
+0	405	1558	0	0		ezurl	13482	eng-US	3	0		1
+0	372	1558	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The maintainers of a small text editor look back at 25 years of releases and the rule that kept it fast.</paragraph></section>\n	ezxmltext	13483	eng-US	3	0		1
+0	373	1558	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13484	eng-US	3	0		1
+0	379	1558	0	\N		ezkeyword	13485	eng-US	3	0		1
+13486	374	1558	0	1		ezboolean	13486	eng-US	3	1		1
+0	375	1558	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13487	eng-US	3	0		1
+0	376	1558	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13488	eng-US	3	0		1
+0	381	1558	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13489	eng-US	3	0		1
+0	380	1558	0	\N		ezsrrating	13490	eng-US	3	0		1
+0	406	1558	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13491	eng-US	3	0		1
+0	435	1558	0	\N		sckenhancedselection	13492	eng-US	3	0		1
+0	196	1559	0	\N	The rule	ezstring	13493	eng-US	2	0	the rule	1
+0	197	1559	0	\N	Otto Patch	ezstring	13494	eng-US	2	0	otto patch	1
+0	384	1560	0	272	Ask SlashNews: What was your first program?	ezurl	13498	eng-US	3	0		1
+0	405	1560	0	0		ezurl	13499	eng-US	3	0		1
+0	372	1560	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Mine printed my name forever until the teacher pulled the plug. What was yours?</paragraph></section>\n	ezxmltext	13500	eng-US	3	0		1
+0	373	1560	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13501	eng-US	3	0		1
+0	379	1560	0	\N		ezkeyword	13502	eng-US	3	0		1
+13503	374	1560	0	1		ezboolean	13503	eng-US	3	1		1
+0	375	1560	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13504	eng-US	3	0		1
+0	376	1560	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13505	eng-US	3	0		1
+0	381	1560	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13506	eng-US	3	0		1
+0	380	1560	0	\N		ezsrrating	13507	eng-US	3	0		1
+0	406	1560	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13508	eng-US	3	0		1
+0	435	1560	0	\N		sckenhancedselection	13509	eng-US	3	0		1
+0	196	1561	0	\N	Same	ezstring	13510	eng-US	2	0	same	1
+0	197	1561	0	\N	Rex Compiler	ezstring	13511	eng-US	2	0	rex compiler	1
+0	198	1561	0	\N	A loop that printed my name. Apparently we all started there.	eztext	13512	eng-US	2	0		1
+0	196	1562	0	\N	A calculator	ezstring	13513	eng-US	2	0	a calculator	1
+0	197	1562	0	\N	Suki Bitflip	ezstring	13514	eng-US	2	0	suki bitflip	1
+0	198	1562	0	\N	A calculator that could only add. Subtraction came a week later.	eztext	13515	eng-US	2	0		1
+0	369	1563	0	\N	Library opens a public mirror for free software downloads	ezstring	13516	eng-US	3	0	library opens a public mirror for free software downloads	1
+0	370	1563	0	\N		ezstring	13517	eng-US	3	0		1
+0	384	1563	0	273	Library opens a public mirror for free software downloads	ezurl	13518	eng-US	3	0		1
+0	405	1563	0	0		ezurl	13519	eng-US	3	0		1
+0	372	1563	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A city library now hosts a download mirror for several free software projects and offers its bandwidth to more.</paragraph></section>\n	ezxmltext	13520	eng-US	3	0		1
+0	373	1563	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13521	eng-US	3	0		1
+0	379	1563	0	\N		ezkeyword	13522	eng-US	3	0		1
+13523	374	1563	0	1		ezboolean	13523	eng-US	3	1		1
+0	375	1563	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13524	eng-US	3	0		1
+0	376	1563	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13525	eng-US	3	0		1
+0	381	1563	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13526	eng-US	3	0		1
+0	380	1563	0	\N		ezsrrating	13527	eng-US	3	0		1
+0	406	1563	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13528	eng-US	3	0		1
+0	435	1563	0	\N		sckenhancedselection	13529	eng-US	3	0		1
+0	369	1564	0	\N	Evening course teaches retirees to run their own home server	ezstring	13530	eng-US	3	0	evening course teaches retirees to run their own home server	1
+0	370	1564	0	\N		ezstring	13531	eng-US	3	0		1
+0	384	1564	0	274	Evening course teaches retirees to run their own home server	ezurl	13532	eng-US	3	0		1
+0	405	1564	0	0		ezurl	13533	eng-US	3	0		1
+0	372	1564	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Twelve evenings, one small computer each, and at the end every participant hosts their own photos and calendar.</paragraph></section>\n	ezxmltext	13534	eng-US	3	0		1
+0	435	1571	0	\N		sckenhancedselection	13608	eng-US	3	0		1
+0	373	1564	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13535	eng-US	3	0		1
+0	379	1564	0	\N		ezkeyword	13536	eng-US	3	0		1
+13537	374	1564	0	1		ezboolean	13537	eng-US	3	1		1
+0	375	1564	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13538	eng-US	3	0		1
+0	376	1564	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13539	eng-US	3	0		1
+0	381	1564	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13540	eng-US	3	0		1
+0	380	1564	0	\N		ezsrrating	13541	eng-US	3	0		1
+0	406	1564	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13542	eng-US	3	0		1
+0	435	1564	0	\N		sckenhancedselection	13543	eng-US	3	0		1
+0	196	1565	0	\N	Great idea	ezstring	13544	eng-US	2	0	great idea	1
+0	197	1565	0	\N	Mira Kernel	ezstring	13545	eng-US	2	0	mira kernel	1
+0	198	1565	0	\N	Self-hosting is easier to learn in a room together than from forum threads.	eztext	13546	eng-US	2	0		1
+0	369	1566	0	\N	Show SlashNews: A command line tool that explains cron lines in plain words	ezstring	13547	eng-US	3	0	show slashnews: a command line tool that explains cron lines in plain words	1
+0	370	1566	0	\N		ezstring	13548	eng-US	3	0		1
+0	384	1566	0	275	Show SlashNews: A command line tool that explains cron lines in plain words	ezurl	13549	eng-US	3	0		1
+0	405	1566	0	0		ezurl	13550	eng-US	3	0		1
+0	372	1566	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Paste a cron line, get a sentence back. It also warns about the classic day-of-month and day-of-week trap.</paragraph></section>\n	ezxmltext	13551	eng-US	3	0		1
+0	373	1566	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13552	eng-US	3	0		1
+0	379	1566	0	\N		ezkeyword	13553	eng-US	3	0		1
+13554	374	1566	0	1		ezboolean	13554	eng-US	3	1		1
+0	375	1566	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13555	eng-US	3	0		1
+0	376	1566	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13556	eng-US	3	0		1
+0	381	1566	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13557	eng-US	3	0		1
+0	380	1566	0	\N		ezsrrating	13558	eng-US	3	0		1
+0	406	1566	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13559	eng-US	3	0		1
+0	435	1566	0	\N		sckenhancedselection	13560	eng-US	3	0		1
+0	196	1567	0	\N	The trap	ezstring	13561	eng-US	2	0	the trap	1
+0	197	1567	0	\N	Pia Uplink	ezstring	13562	eng-US	2	0	pia uplink	1
+0	198	1567	0	\N	I fell into the day-of-week trap last month. Wish I had this then.	eztext	13563	eng-US	2	0		1
+0	369	1568	0	\N	Data center heats a swimming pool with its waste heat	ezstring	13564	eng-US	3	0	data center heats a swimming pool with its waste heat	1
+0	370	1568	0	\N		ezstring	13565	eng-US	3	0		1
+0	384	1568	0	276	Data center heats a swimming pool with its waste heat	ezurl	13566	eng-US	3	0		1
+0	405	1568	0	0		ezurl	13567	eng-US	3	0		1
+0	372	1568	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A small data center pipes its waste heat to the public pool next door and covers most of its heating.</paragraph></section>\n	ezxmltext	13568	eng-US	3	0		1
+0	373	1568	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13569	eng-US	3	0		1
+0	379	1568	0	\N		ezkeyword	13570	eng-US	3	0		1
+13571	374	1568	0	1		ezboolean	13571	eng-US	3	1		1
+0	375	1568	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13572	eng-US	3	0		1
+0	446	1584	0	1797013076		ezdatetime	13723	eng-US	3	1797013076		1
+0	376	1568	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13573	eng-US	3	0		1
+0	381	1568	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13574	eng-US	3	0		1
+0	380	1568	0	\N		ezsrrating	13575	eng-US	3	0		1
+0	406	1568	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13576	eng-US	3	0		1
+0	435	1568	0	\N		sckenhancedselection	13577	eng-US	3	0		1
+0	369	1569	0	\N	Fans restore a 1990s strategy game to run on current systems	ezstring	13578	eng-US	3	0	fans restore a 1990s strategy game to run on current systems	1
+0	370	1569	0	\N		ezstring	13579	eng-US	3	0		1
+0	384	1569	0	277	Fans restore a 1990s strategy game to run on current systems	ezurl	13580	eng-US	3	0		1
+0	405	1569	0	0		ezurl	13581	eng-US	3	0		1
+0	372	1569	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A group of fans rewrote the game's engine from scratch so the original data files run again.</paragraph></section>\n	ezxmltext	13582	eng-US	3	0		1
+0	373	1569	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13583	eng-US	3	0		1
+0	379	1569	0	\N		ezkeyword	13584	eng-US	3	0		1
+13585	374	1569	0	1		ezboolean	13585	eng-US	3	1		1
+0	375	1569	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13586	eng-US	3	0		1
+0	376	1569	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13587	eng-US	3	0		1
+0	381	1569	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13588	eng-US	3	0		1
+0	380	1569	0	\N		ezsrrating	13589	eng-US	3	0		1
+0	406	1569	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13590	eng-US	3	0		1
+0	435	1569	0	\N		sckenhancedselection	13591	eng-US	3	0		1
+0	196	1570	0	\N	Preservation	ezstring	13592	eng-US	2	0	preservation	1
+0	197	1570	0	\N	Rex Compiler	ezstring	13593	eng-US	2	0	rex compiler	1
+0	198	1570	0	\N	Engine rewrites are the only way many of these games survive.	eztext	13594	eng-US	2	0		1
+0	369	1571	0	\N	Town council publishes its first plain-language data protection notice	ezstring	13595	eng-US	3	0	town council publishes its first plain-language data protection notice	1
+0	370	1571	0	\N		ezstring	13596	eng-US	3	0		1
+0	384	1571	0	278	Town council publishes its first plain-language data protection notice	ezurl	13597	eng-US	3	0		1
+0	405	1571	0	0		ezurl	13598	eng-US	3	0		1
+0	372	1571	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>One page, short sentences, every data store listed with its purpose and how long it is kept.</paragraph></section>\n	ezxmltext	13599	eng-US	3	0		1
+0	373	1571	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13600	eng-US	3	0		1
+0	379	1571	0	\N		ezkeyword	13601	eng-US	3	0		1
+13602	374	1571	0	1		ezboolean	13602	eng-US	3	1		1
+0	375	1571	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13603	eng-US	3	0		1
+0	376	1571	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13604	eng-US	3	0		1
+0	381	1571	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13605	eng-US	3	0		1
+0	380	1571	0	\N		ezsrrating	13606	eng-US	3	0		1
+0	406	1571	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13607	eng-US	3	0		1
+0	369	1572	0	\N	Ask SlashNews: Which science book changed how you think about computers?	ezstring	13609	eng-US	3	0	ask slashnews: which science book changed how you think about computers?	1
+0	370	1572	0	\N		ezstring	13610	eng-US	3	0		1
+0	384	1572	0	279	Ask SlashNews: Which science book changed how you think about computers?	ezurl	13611	eng-US	3	0		1
+0	405	1572	0	0		ezurl	13612	eng-US	3	0		1
+0	372	1572	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Looking for reading for the winter. Bonus points for books that are not about computers at all.</paragraph></section>\n	ezxmltext	13613	eng-US	3	0		1
+0	373	1572	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13614	eng-US	3	0		1
+0	379	1572	0	\N		ezkeyword	13615	eng-US	3	0		1
+13616	374	1572	0	1		ezboolean	13616	eng-US	3	1		1
+0	375	1572	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13617	eng-US	3	0		1
+0	376	1572	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13618	eng-US	3	0		1
+0	381	1572	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13619	eng-US	3	0		1
+0	380	1572	0	\N		ezsrrating	13620	eng-US	3	0		1
+0	406	1572	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13621	eng-US	3	0		1
+0	435	1572	0	\N		sckenhancedselection	13622	eng-US	3	0		1
+0	196	1573	0	\N	Biology	ezstring	13623	eng-US	2	0	biology	1
+0	197	1573	0	\N	Otto Patch	ezstring	13624	eng-US	2	0	otto patch	1
+0	198	1573	0	\N	A biology textbook. Cells handle errors better than most of my software.	eztext	13625	eng-US	2	0		1
+0	369	1574	0	\N	Train operator replaces paper timetables with solar e-ink signs	ezstring	13626	eng-US	3	0	train operator replaces paper timetables with solar e-ink signs	1
+0	370	1574	0	\N		ezstring	13627	eng-US	3	0		1
+0	384	1574	0	280	Train operator replaces paper timetables with solar e-ink signs	ezurl	13628	eng-US	3	0		1
+0	405	1574	0	0		ezurl	13629	eng-US	3	0		1
+0	372	1574	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>The signs update over the mobile network and run all year on a palm-sized solar panel.</paragraph></section>\n	ezxmltext	13630	eng-US	3	0		1
+0	373	1574	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13631	eng-US	3	0		1
+0	379	1574	0	\N		ezkeyword	13632	eng-US	3	0		1
+13633	374	1574	0	1		ezboolean	13633	eng-US	3	1		1
+0	375	1574	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13634	eng-US	3	0		1
+0	376	1574	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13635	eng-US	3	0		1
+0	381	1574	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13636	eng-US	3	0		1
+0	380	1574	0	\N		ezsrrating	13637	eng-US	3	0		1
+0	406	1574	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13638	eng-US	3	0		1
+0	435	1574	0	\N		sckenhancedselection	13639	eng-US	3	0		1
+0	196	1575	0	\N	Readable	ezstring	13640	eng-US	2	0	readable	1
+0	197	1575	0	\N	Kai Terminal	ezstring	13641	eng-US	2	0	kai terminal	1
+0	198	1575	0	\N	E-ink is the only display I can read in full sun.	eztext	13642	eng-US	2	0		1
+0	369	1576	0	\N	Show SlashNews: My shell prompt that shows the build status of the current branch	ezstring	13643	eng-US	3	0	show slashnews: my shell prompt that shows the build status of the current branch	1
+0	370	1576	0	\N		ezstring	13644	eng-US	3	0		1
+0	384	1576	0	281	Show SlashNews: My shell prompt that shows the build status of the current branch	ezurl	13645	eng-US	3	0		1
+0	405	1576	0	0		ezurl	13646	eng-US	3	0		1
+0	437	1585	0	\N	Read the logs before you read the forums.	ezstring	13724	eng-US	3	0	read the logs before you read the forums.	1
+0	372	1576	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>A few lines of shell that put a green or red dot in the prompt, read from a cached file so the prompt stays fast.</paragraph></section>\n	ezxmltext	13647	eng-US	3	0		1
+0	373	1576	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13648	eng-US	3	0		1
+0	379	1576	0	\N		ezkeyword	13649	eng-US	3	0		1
+13650	374	1576	0	1		ezboolean	13650	eng-US	3	1		1
+0	375	1576	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13651	eng-US	3	0		1
+0	376	1576	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13652	eng-US	3	0		1
+0	381	1576	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13653	eng-US	3	0		1
+0	380	1576	0	\N		ezsrrating	13654	eng-US	3	0		1
+0	406	1576	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13655	eng-US	3	0		1
+0	435	1576	0	\N		sckenhancedselection	13656	eng-US	3	0		1
+0	369	1577	0	\N	Volunteers map every public drinking fountain in a large city	ezstring	13657	eng-US	3	0	volunteers map every public drinking fountain in a large city	1
+0	370	1577	0	\N		ezstring	13658	eng-US	3	0		1
+0	384	1577	0	282	Volunteers map every public drinking fountain in a large city	ezurl	13659	eng-US	3	0		1
+0	405	1577	0	0		ezurl	13660	eng-US	3	0		1
+0	372	1577	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>Over one summer, volunteers checked and mapped more than two thousand fountains, and the map is open for anyone to use.</paragraph></section>\n	ezxmltext	13661	eng-US	3	0		1
+0	373	1577	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13662	eng-US	3	0		1
+0	379	1577	0	\N		ezkeyword	13663	eng-US	3	0		1
+13664	374	1577	0	1		ezboolean	13664	eng-US	3	1		1
+0	375	1577	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13665	eng-US	3	0		1
+0	376	1577	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13666	eng-US	3	0		1
+0	381	1577	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13667	eng-US	3	0		1
+0	380	1577	0	\N		ezsrrating	13668	eng-US	3	0		1
+0	406	1577	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13669	eng-US	3	0		1
+0	435	1577	0	\N		sckenhancedselection	13670	eng-US	3	0		1
+0	196	1578	0	\N	Summer	ezstring	13671	eng-US	2	0	summer	1
+0	197	1578	0	\N	Suki Bitflip	ezstring	13672	eng-US	2	0	suki bitflip	1
+0	198	1578	0	\N	Useful in a heat wave. Good work.	eztext	13673	eng-US	2	0		1
+0	369	1579	0	\N	Ask SlashNews: How do you test a backup?	ezstring	13674	eng-US	3	0	ask slashnews: how do you test a backup?	1
+0	370	1579	0	\N		ezstring	13675	eng-US	3	0		1
+0	384	1579	0	283	Ask SlashNews: How do you test a backup?	ezurl	13676	eng-US	3	0		1
+0	405	1579	0	0		ezurl	13677	eng-US	3	0		1
+0	372	1579	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"><paragraph>We back up every night. Nobody has ever restored one. How often do you test, and how?</paragraph></section>\n	ezxmltext	13678	eng-US	3	0		1
+0	373	1579	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13679	eng-US	3	0		1
+0	379	1579	0	\N		ezkeyword	13680	eng-US	3	0		1
+13681	374	1579	0	1		ezboolean	13681	eng-US	3	1		1
+0	375	1579	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<related-objects><relation-list/></related-objects>\n	ezobjectrelationlist	13682	eng-US	3	0		1
+0	438	1585	0	\N		ezstring	13725	eng-US	3	0		1
+0	376	1579	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13683	eng-US	3	0		1
+0	381	1579	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13684	eng-US	3	0		1
+0	380	1579	0	\N		ezsrrating	13685	eng-US	3	0		1
+0	406	1579	0	\N	<?xml version="1.0" encoding="utf-8"?>\n<ezdiggboxoption><name><![CDATA[Diggs]]></name><options><option id="0" additional_price="0"><![CDATA[digg]]></option><option id="1" additional_price="0"><![CDATA[undigg]]></option></options></ezdiggboxoption>\n	ezdiggboxoption	13686	eng-US	3	0		1
+0	435	1579	0	\N		sckenhancedselection	13687	eng-US	3	0		1
+0	196	1580	0	\N	Monthly	ezstring	13688	eng-US	2	0	monthly	1
+0	197	1580	0	\N	Mira Kernel	ezstring	13689	eng-US	2	0	mira kernel	1
+0	198	1580	0	\N	Restore to a spare machine once a month and open a few files. If it hurts, do it more often.	eztext	13690	eng-US	2	0		1
+0	196	1581	0	\N	Automate	ezstring	13691	eng-US	2	0	automate	1
+0	197	1581	0	\N	Rex Compiler	ezstring	13692	eng-US	2	0	rex compiler	1
+0	198	1581	0	\N	Automate the restore and check a known file's checksum every night.	eztext	13693	eng-US	2	0		1
+0	437	1582	0	\N	A good commit message is a letter to the person who fixes your bug next year.	ezstring	13694	eng-US	3	0	a good commit message is a letter to the person who fixes your bug next year.	1
+0	438	1582	0	\N		ezstring	13695	eng-US	3	0		1
+0	439	1582	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13696	eng-US	3	0		1
+0	440	1582	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13697	eng-US	3	0		1
+13698	441	1582	0	1		ezboolean	13698	eng-US	3	1		1
+0	442	1582	0	\N		ezkeyword	13699	eng-US	3	0		1
+0	443	1582	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13700	eng-US	3	0		1
+0	444	1582	0	0		ezurl	13701	eng-US	3	0		1
+0	445	1582	0	0		ezurl	13702	eng-US	3	0		1
+0	446	1582	0	1797013076		ezdatetime	13703	eng-US	3	1797013076		1
+0	437	1583	0	\N	The best time to write the test was before the bug. The second best time is now.	ezstring	13704	eng-US	3	0	the best time to write the test was before the bug. the second best time is now.	1
+0	438	1583	0	\N		ezstring	13705	eng-US	3	0		1
+0	439	1583	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13706	eng-US	3	0		1
+0	440	1583	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13707	eng-US	3	0		1
+13708	441	1583	0	1		ezboolean	13708	eng-US	3	1		1
+0	442	1583	0	\N		ezkeyword	13709	eng-US	3	0		1
+0	443	1583	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13710	eng-US	3	0		1
+0	444	1583	0	0		ezurl	13711	eng-US	3	0		1
+0	445	1583	0	0		ezurl	13712	eng-US	3	0		1
+0	446	1583	0	1797013076		ezdatetime	13713	eng-US	3	1797013076		1
+0	437	1584	0	\N	Every legacy system was somebody's brilliant new idea once.	ezstring	13714	eng-US	3	0	every legacy system was somebody's brilliant new idea once.	1
+0	438	1584	0	\N		ezstring	13715	eng-US	3	0		1
+0	439	1584	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13716	eng-US	3	0		1
+0	440	1584	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13717	eng-US	3	0		1
+13718	441	1584	0	1		ezboolean	13718	eng-US	3	1		1
+0	442	1584	0	\N		ezkeyword	13719	eng-US	3	0		1
+0	443	1584	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13720	eng-US	3	0		1
+0	444	1584	0	0		ezurl	13721	eng-US	3	0		1
+0	445	1584	0	0		ezurl	13722	eng-US	3	0		1
+0	439	1585	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13726	eng-US	3	0		1
+0	440	1585	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13727	eng-US	3	0		1
+13728	441	1585	0	1		ezboolean	13728	eng-US	3	1		1
+0	442	1585	0	\N		ezkeyword	13729	eng-US	3	0		1
+0	443	1585	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13730	eng-US	3	0		1
+0	444	1585	0	0		ezurl	13731	eng-US	3	0		1
+0	445	1585	0	0		ezurl	13732	eng-US	3	0		1
+0	446	1585	0	1797013076		ezdatetime	13733	eng-US	3	1797013076		1
+0	437	1586	0	\N	A backup you have never restored is only a hope with a file name.	ezstring	13734	eng-US	3	0	a backup you have never restored is only a hope with a file name.	1
+0	438	1586	0	\N		ezstring	13735	eng-US	3	0		1
+0	439	1586	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13736	eng-US	3	0		1
+0	440	1586	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13737	eng-US	3	0		1
+13738	441	1586	0	1		ezboolean	13738	eng-US	3	1		1
+0	442	1586	0	\N		ezkeyword	13739	eng-US	3	0		1
+0	443	1586	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13740	eng-US	3	0		1
+0	444	1586	0	0		ezurl	13741	eng-US	3	0		1
+0	445	1586	0	0		ezurl	13742	eng-US	3	0		1
+0	446	1586	0	1797013076		ezdatetime	13743	eng-US	3	1797013076		1
+0	437	1587	0	\N	The quickest server to secure is the one you switched off on purpose.	ezstring	13744	eng-US	3	0	the quickest server to secure is the one you switched off on purpose.	1
+0	438	1587	0	\N		ezstring	13745	eng-US	3	0		1
+0	439	1587	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13746	eng-US	3	0		1
+0	440	1587	0	1045487555	<?xml version="1.0" encoding="utf-8"?>\n<section xmlns:image="http://ez.no/namespaces/ezpublish3/image/" xmlns:xhtml="http://ez.no/namespaces/ezpublish3/xhtml/" xmlns:custom="http://ez.no/namespaces/ezpublish3/custom/"/>\n	ezxmltext	13747	eng-US	3	0		1
+13748	441	1587	0	1		ezboolean	13748	eng-US	3	1		1
+0	442	1587	0	\N		ezkeyword	13749	eng-US	3	0		1
+0	443	1587	0	0	<?xml version="1.0" encoding="UTF-8"?>\n<MetaData><title/><keywords/><description/><canonical_url/><priority/><change>daily</change><sitemap_use>1</sitemap_use><og_image/><og_image_width/><og_image_height/><og_image_alt/><og_image_type/><license/><license_holder/><license_year/><license_custom_url/><license_custom_terms/></MetaData>\n	xrowmetadata	13750	eng-US	3	0		1
+0	444	1587	0	0		ezurl	13751	eng-US	3	0		1
+0	445	1587	0	0		ezurl	13752	eng-US	3	0		1
+0	446	1587	0	1797013076		ezdatetime	13753	eng-US	3	1797013076		1
 \.
 
 
@@ -10185,6 +11015,7 @@ eng-US	8	92	3	contact	eng-US
 eng-US	5	93	2	contact form	eng-US
 eng-US	3	94	2	newsletter	eng-US
 eng-US	14	242	3	digg	eng-US
+eng-US	15	242	3	slash	eng-US
 eng-US	1	243	3	Articles	eng-US
 eng-US	1	247	3	Artwork	eng-US
 eng-US	1	248	3	Brand	eng-US
@@ -10476,6 +11307,66 @@ eng-US	1	1524	3	Knowledge is power.\n\t-- Francis Bacon	eng-US
 eng-US	1	1525	3	The journey of a thousand miles begins with a single step.\n\t-- Lao Tzu, Tao Te Ching	eng-US
 eng-US	1	1526	3	Real knowledge is to know the extent of one's ignorance.\n\t-- Confucius	eng-US
 eng-US	1	1527	3	The man who moves a mountain begins by carrying away small stones.\n\t-- Confucius	eng-US
+eng-US	1	1528	3	ask	eng-US
+eng-US	1	1529	3	show	eng-US
+eng-US	1	1530	3	past	eng-US
+eng-US	1	1531	3	comments	eng-US
+eng-US	1	1532	3	lists	eng-US
+eng-US	1	1533	3	legal	eng-US
+eng-US	1	1534	3	credits	eng-US
+eng-US	1	1535	3	Kai Terminal	eng-US
+eng-US	1	1536	3	Mira Kernel	eng-US
+eng-US	1	1537	3	Otto Patch	eng-US
+eng-US	1	1538	3	Pia Uplink	eng-US
+eng-US	1	1539	3	Rex Compiler	eng-US
+eng-US	1	1540	3	Suki Bitflip	eng-US
+eng-US	1	1541	3	Small distribution ships a 30 MB rescue image that boots on ten-year-old laptops	eng-US
+eng-US	1	1542	2	Tried it	eng-US
+eng-US	1	1543	2	Size	eng-US
+eng-US	1	1544	3	Ask SlashNews: How do you keep a ten-year-old codebase readable?	eng-US
+eng-US	1	1545	2	Small commits	eng-US
+eng-US	1	1546	2	Tests first	eng-US
+eng-US	1	1547	2	Delete code	eng-US
+eng-US	1	1548	3	Students build a weather station network from recycled phone parts	eng-US
+eng-US	1	1549	2	Open data	eng-US
+eng-US	1	1550	3	Password managers: a plain-language guide for families	eng-US
+eng-US	1	1551	2	Sent to my parents	eng-US
+eng-US	1	1552	2	Recovery codes	eng-US
+eng-US	1	1553	3	Show SlashNews: A tiny static status page generator	eng-US
+eng-US	1	1554	2	Nice	eng-US
+eng-US	1	1555	3	Repair cafe reports more laptops fixed than phones for the first time	eng-US
+eng-US	1	1556	2	Hinges	eng-US
+eng-US	1	1557	3	Amateur astronomers time a satellite pass to the millisecond with radio receivers	eng-US
+eng-US	1	1558	3	Text editor turns 25 and still starts in under a tenth of a second	eng-US
+eng-US	1	1559	2	The rule	eng-US
+eng-US	1	1560	3	Ask SlashNews: What was your first program?	eng-US
+eng-US	1	1561	2	Same	eng-US
+eng-US	1	1562	2	A calculator	eng-US
+eng-US	1	1563	3	Library opens a public mirror for free software downloads	eng-US
+eng-US	1	1564	3	Evening course teaches retirees to run their own home server	eng-US
+eng-US	1	1565	2	Great idea	eng-US
+eng-US	1	1566	3	Show SlashNews: A command line tool that explains cron lines in plain words	eng-US
+eng-US	1	1567	2	The trap	eng-US
+eng-US	1	1568	3	Data center heats a swimming pool with its waste heat	eng-US
+eng-US	1	1569	3	Fans restore a 1990s strategy game to run on current systems	eng-US
+eng-US	1	1570	2	Preservation	eng-US
+eng-US	1	1571	3	Town council publishes its first plain-language data protection notice	eng-US
+eng-US	1	1572	3	Ask SlashNews: Which science book changed how you think about computers?	eng-US
+eng-US	1	1573	2	Biology	eng-US
+eng-US	1	1574	3	Train operator replaces paper timetables with solar e-ink signs	eng-US
+eng-US	1	1575	2	Readable	eng-US
+eng-US	1	1576	3	Show SlashNews: My shell prompt that shows the build status of the current branch	eng-US
+eng-US	1	1577	3	Volunteers map every public drinking fountain in a large city	eng-US
+eng-US	1	1578	2	Summer	eng-US
+eng-US	1	1579	3	Ask SlashNews: How do you test a backup?	eng-US
+eng-US	1	1580	2	Monthly	eng-US
+eng-US	1	1581	2	Automate	eng-US
+eng-US	1	1582	3	A good commit message is a letter to the person who fixes your bug next year.	eng-US
+eng-US	1	1583	3	The best time to write the test was before the bug. The second best time is now.	eng-US
+eng-US	1	1584	3	Every legacy system was somebody's brilliant new idea once.	eng-US
+eng-US	1	1585	3	Read the logs before you read the forums.	eng-US
+eng-US	1	1586	3	A backup you have never restored is only a hope with a file name.	eng-US
+eng-US	1	1587	3	The quickest server to secure is the one you switched off on purpose.	eng-US
 \.
 
 
@@ -10492,14 +11383,14 @@ COPY public.ezcontentobject_trash (contentobject_id, contentobject_version, dept
 --
 
 COPY public.ezcontentobject_tree (contentobject_id, contentobject_is_published, contentobject_version, depth, is_hidden, is_invisible, main_node_id, modified_subnode, node_id, parent_node_id, path_identification_string, path_string, priority, remote_id, sort_field, sort_order) FROM stdin;
-0	1	1	0	0	0	1	1796993408	1	1		/1/	0	629709ba256fe317c3ddcee35453a96a	1	1
-759	1	1	1	0	0	2	1796993148	2	1		/1/2/	0	f3e90596361e31d496d4026eb624c983	8	0
-4	1	2	1	0	0	5	1796966822	5	1	users	/1/5/	0	3f6d92f8044aed134f32153517850f5a	1	1
-11	1	3	2	0	0	12	1796966756	12	5	users/members	/1/5/12/	0	602dcf84765e56b7f999eaafd3821dd3	1	1
+0	1	1	0	0	0	1	1797013267	1	1		/1/	0	629709ba256fe317c3ddcee35453a96a	1	1
+759	1	1	1	0	0	2	1797013267	2	1		/1/2/	0	f3e90596361e31d496d4026eb624c983	8	0
+4	1	2	1	0	0	5	1797013083	5	1	users	/1/5/	0	3f6d92f8044aed134f32153517850f5a	1	1
+11	1	3	2	0	0	12	1797013083	12	5	users/members	/1/5/12/	0	602dcf84765e56b7f999eaafd3821dd3	1	1
 12	1	1	2	0	0	13	1796966822	13	5	users/administrator-users	/1/5/13/	0	769380b7aa94541679167eab817ca893	1	1
 13	1	1	2	0	0	14	1081860719	14	5	users/editors	/1/5/14/	0	f7dda2854fc68f7c8455d9cb14bd04a9	1	1
 14	1	9	3	0	0	15	1730791200	15	13	users/administrator-users/administrator-user	/1/5/13/15/	0	e5161a99f733200b9ed4e80f9c16187b	1	1
-41	1	2	1	0	0	43	1796993408	43	1	media	/1/43/	0	75c715a51699d2d309a924eca6a95145	9	1
+41	1	2	1	0	0	43	1797013096	43	1	media	/1/43/	0	75c715a51699d2d309a924eca6a95145	9	1
 42	1	1	2	0	0	44	1796966822	44	5	users/anonymous-users	/1/5/44/	0	4fdf0072da953bb276c0c7e0141c5c9b	9	1
 10	1	2	3	0	0	45	1796966822	45	44	users/anonymous-users/anonymous-user	/1/5/44/45/	0	2cf8343bee7b482bab82b269d8fecd76	9	1
 45	1	1	1	0	0	48	1796966823	48	1	setup2	/1/48/	0	182ce1b5af0c09fa378557c462ba2617	9	1
@@ -10517,144 +11408,144 @@ COPY public.ezcontentobject_tree (contentobject_id, contentobject_is_published, 
 62	1	1	3	0	0	64	1796966823	64	59	media/banners/pencils-support	/1/43/59/64/	0	95e29503817570c6458fa0f37d227306	1	1
 63	1	1	3	0	0	65	1796966823	65	59	media/banners/woman-training	/1/43/59/65/	0	aa4a1afd9c02d00f2f31186e8a271332	1	1
 64	1	1	3	0	0	66	1796966823	66	59	media/banners/woman-solutions	/1/43/59/66/	0	93d5115082a23b266613868051b8d803	1	1
-69	1	13	3	0	0	71	1796972323	71	710	digg/about	/1/2/710/71/	10000	e74472eaa56fc0f7523ddb60a5290a33	8	0
-92	1	8	3	0	0	94	1796967301	94	710	digg/contact	/1/2/710/94/	9970	ecc1f4e5dfce65d8694af6ee315bfb7c	1	1
-93	1	5	4	0	0	95	1796967300	95	94	digg/contact/contact-form	/1/2/710/94/95/	0	8b71347678fc370a2c8f32801c062b0a	1	1
-94	1	3	4	0	0	96	1796967301	96	94	digg/contact/newsletter	/1/2/710/94/96/	0	bebbf897a49fb5ae17600c80216a2bc7	1	1
+69	1	13	3	0	0	71	1796972323	71	710	slash/about	/1/2/710/71/	10000	e74472eaa56fc0f7523ddb60a5290a33	8	0
+92	1	8	3	0	0	94	1796967301	94	710	slash/contact	/1/2/710/94/	9970	ecc1f4e5dfce65d8694af6ee315bfb7c	1	1
+93	1	5	4	0	0	95	1796967300	95	94	slash/contact/contact-form	/1/2/710/94/95/	0	8b71347678fc370a2c8f32801c062b0a	1	1
+94	1	3	4	0	0	96	1796967301	96	94	slash/contact/newsletter	/1/2/710/94/96/	0	bebbf897a49fb5ae17600c80216a2bc7	1	1
 243	1	1	3	0	0	245	1796969706	245	51	media/images/articles	/1/43/51/245/	0	e7eeaf73c9bd821dc260d849f73a3598	1	1
 247	1	1	3	0	0	249	1712112539	249	51	media/images/artwork	/1/43/51/249/	0	bf8927ea98493f9baed6853a03850b1d	1	1
 248	1	1	3	0	0	250	1796969706	250	51	media/images/brand	/1/43/51/250/	0	7c236389e94f769021b8b9a283cc00bc	1	1
 250	1	1	3	0	0	252	1712112539	252	51	media/images/galleries	/1/43/51/252/	0	f33686096b7e551a24e9c19cb04128c2	1	1
 251	1	1	3	0	0	253	1796969707	253	51	media/images/products	/1/43/51/253/	0	bf80970e31b3365dae3f5169a1ae079b	1	1
 256	1	1	2	0	0	258	1712112542	258	5	users/partners	/1/5/258/	0	0a7b17fb2851b9d5c2c088dddfacc7b4	1	1
-257	1	4	3	0	0	259	1727260883	259	710	digg/login	/1/2/710/259/	2000000	4bd6a4c0cf7bf1413ba2aa509c35dfff	1	1
-259	1	5	3	0	0	260	1727171786	260	710	digg/signup	/1/2/710/260/	30000	8d61593f74f7fe193c26c7c70cd5c89f	2	0
-262	1	7	4	0	0	263	1796972322	263	807	digg/tools/sitemap	/1/2/710/807/263/	9990	fdf4b718232b6c23997c16028a2e0107	1	1
-264	1	8	4	0	0	265	1796972322	265	807	digg/tools/search	/1/2/710/807/265/	9980	61cd94132f910afbdb4a6acf3d0d1e89	1	1
-280	1	10	3	0	0	277	1796968106	277	710	digg/all	/1/2/710/277/	100000	44766a0fe9077ead295f9d3cb648fa69	1	1
+257	1	4	3	0	0	259	1727260883	259	710	slash/login	/1/2/710/259/	2000000	4bd6a4c0cf7bf1413ba2aa509c35dfff	1	1
+259	1	5	3	0	0	260	1727171786	260	710	slash/signup	/1/2/710/260/	30000	8d61593f74f7fe193c26c7c70cd5c89f	2	0
+262	1	7	4	0	0	263	1796972322	263	807	slash/tools/sitemap	/1/2/710/807/263/	9990	fdf4b718232b6c23997c16028a2e0107	1	1
+264	1	8	4	0	0	265	1796972322	265	807	slash/tools/search	/1/2/710/807/265/	9980	61cd94132f910afbdb4a6acf3d0d1e89	1	1
+280	1	10	3	0	0	277	1796968106	277	710	slash/all	/1/2/710/277/	100000	44766a0fe9077ead295f9d3cb648fa69	1	1
 469	1	1	3	0	0	448	1796965883	448	51	media/images/community	/1/43/51/448/	0	c399a5938238a87b3ba055cccb460bbf	1	1
-721	1	6	3	0	0	687	1796993148	687	710	digg/c	/1/2/710/687/	11000	be73a7f524ee590b88729bba0b352efb	8	0
-722	1	7	4	0	0	688	1796993148	688	687	digg/c/news	/1/2/710/687/688/	10200	f354c78998b957b9a98f00572149b3ff	2	0
-723	1	2	4	0	0	689	1796972206	689	687	digg/c/apple	/1/2/710/687/689/	9900	3c63b37ac7977f9c8b958d18152b883c	1	1
-724	1	2	4	0	0	690	1796972206	690	687	digg/c/deals	/1/2/710/687/690/	9800	3e40d9794bbcc38fe6617dc72999ebf6	1	1
-725	1	2	4	0	0	691	1796972206	691	687	digg/c/design	/1/2/710/687/691/	7900	4bcce7bb45b31c9771ccdf525c9b30ba	1	1
-726	1	2	4	0	0	692	1796972207	692	687	digg/c/gaming	/1/2/710/687/692/	6500	64fcdc8a28d4c468dfcb392ba287406d	1	1
-727	1	2	4	0	0	693	1796972207	693	687	digg/c/hardware	/1/2/710/687/693/	6000	ed67d6b55cd0d932551a8d158b5930ed	1	1
-728	1	2	4	0	0	694	1796972207	694	687	digg/c/links	/1/2/710/687/694/	4900	700c59b12e008de652193fc9461c7a5b	1	1
-729	1	2	4	0	0	695	1796972207	695	687	digg/c/linux-unix	/1/2/710/687/695/	4700	107d5ff8ba3486fb7d86c27c7a76ef82	1	1
-730	1	2	4	0	0	696	1796972207	696	687	digg/c/mods	/1/2/710/687/696/	3900	b784f80cd371de8c2d63a1df74f58dab	1	1
-731	1	2	4	0	0	697	1796972207	697	687	digg/c/movies	/1/2/710/687/697/	3800	533f9efab14bd5eeb25d6d41547622ac	1	1
-732	1	2	4	0	0	698	1796972207	698	687	digg/c/music	/1/2/710/687/698/	3700	1deda091b31e901d67dede83abd40636	1	1
-733	1	2	4	0	0	699	1796972207	699	687	digg/c/programming	/1/2/710/687/699/	3000	68ef4f87f897037117468f81cb9c087f	1	1
-734	1	2	4	0	0	700	1796972207	700	687	digg/c/science	/1/2/710/687/700/	2400	3493969e51504a873fb7d90b58afcb6d	1	1
-735	1	2	4	0	0	701	1796972207	701	687	digg/c/robots	/1/2/710/687/701/	2600	66ac9345c145158e48ea618206cdfcce	1	1
-736	1	2	4	0	0	702	1796972207	702	687	digg/c/security	/1/2/710/687/702/	2300	864b8dc3dd72190cdeed8fbccd6dc784	1	1
-737	1	2	4	0	0	703	1796972207	703	687	digg/c/software	/1/2/710/687/703/	2100	c9bba88b63a5776b6b5dfb4e79c939dd	1	1
-738	1	2	4	0	0	704	1796972207	704	687	digg/c/technology	/1/2/710/687/704/	1700	54df0b71ec028314418a058beadc92f0	1	1
-756	1	11	3	0	0	707	1796968106	707	710	digg/stories	/1/2/710/707/	20000	38686710c93d6c0ddc6b6a345c85bef9	1	1
-757	1	6	4	0	0	708	1796972323	708	807	digg/tools/top-users	/1/2/710/807/708/	1990	f106e5f0cc3eea3e75b42c58477f2830	1	1
-758	1	6	4	0	0	709	1796972323	709	807	digg/tools/top-stories	/1/2/710/807/709/	1980	29dd26ffd1db10e2ba0756a6465d5cd7	1	1
-242	1	14	2	0	0	710	1796993148	710	2	digg	/1/2/710/	0	1df6de7fbc5693808df13d5ab350bcc9	8	0
-864	1	4	4	0	0	805	1796967301	805	94	digg/contact/bug-report	/1/2/710/94/805/	0	78cc7740de6118581bb606f57f835425	1	1
-871	1	6	3	0	0	807	1796972323	807	710	digg/tools	/1/2/710/807/	9989	cdf4080e04a31f98f9bb2ec038735779	1	1
-1270	1	1	4	0	0	893	1796972206	893	687	digg/c/diggclone	/1/2/710/687/893/	7700	e0cc3a1f8cdf4a8e47842fe5e8d7f52f	1	1
-1271	1	1	4	0	0	894	1796972206	894	687	digg/c/digg	/1/2/710/687/894/	7800	3b583dca5175a483828e61cfba6ad7d3	1	1
-1272	1	1	4	0	0	895	1796972207	895	687	digg/c/jobs	/1/2/710/687/895/	5100	951ddb0979fe97580e95f2084dd2e1e5	1	1
-1273	1	1	4	0	0	896	1796972207	896	687	digg/c/xbox	/1/2/710/687/896/	200	78f2f44884646f8ecb77225d54c95d45	1	1
-1274	1	1	4	0	0	897	1796972207	897	687	digg/c/wireless	/1/2/710/687/897/	400	275bc1d215f8db3e411745f588b65b06	1	1
-1275	1	1	4	0	0	898	1796972207	898	687	digg/c/windows	/1/2/710/687/898/	500	b77452871d201db8ff04e6eba3c6b607	1	1
-1276	1	1	4	0	0	899	1796972207	899	687	digg/c/wikipedia	/1/2/710/687/899/	600	aad3bf07cb3d4812d5a93b19b808c9e3	1	1
-1277	1	1	4	0	0	900	1796972207	900	687	digg/c/virtualization	/1/2/710/687/900/	900	3e6ab60695a438a426ae57a2ad236527	1	1
-1278	1	1	4	0	0	901	1796972207	901	687	digg/c/united-states	/1/2/710/687/901/	1100	1501ef3ddc2343f9c48088ad0294d966	1	1
-1279	1	1	4	0	0	902	1796972207	902	687	digg/c/united-kingdom	/1/2/710/687/902/	1200	6e96024bdfff8e2e3c15f1747538c0b2	1	1
-1280	1	1	4	0	0	903	1796972207	903	687	digg/c/ubuntu	/1/2/710/687/903/	1300	92fbf8502006c512c52d2226bbec99fd	1	1
-1281	1	1	4	0	0	904	1796972207	904	687	digg/c/transportation	/1/2/710/687/904/	1500	28fdd65a3d253545206b43734a1d17f0	1	1
-1282	1	1	4	0	0	905	1796972207	905	687	digg/c/television	/1/2/710/687/905/	1600	50394977acb6022565f2f9beaffea937	1	1
-1283	1	1	4	0	0	906	1796972207	906	687	digg/c/supercomputing	/1/2/710/687/906/	1800	a572e6c4d3f7f08a395b89eef94c8d42	1	1
-1284	1	1	4	0	0	907	1796972207	907	687	digg/c/star-wars	/1/2/710/687/907/	1900	2ca7f291fa0f82a87494d500ca4b72a5	1	1
-1285	1	1	4	0	0	908	1796972207	908	687	digg/c/space	/1/2/710/687/908/	2000	b07f26818b64b4a60c99636c1a34bd70	1	1
-1286	1	1	4	0	0	909	1796972207	909	687	digg/c/social-media	/1/2/710/687/909/	2200	6091af57d60e9cf2ec941893514733df	1	1
-1287	1	1	4	0	0	910	1796972207	910	687	digg/c/sci-fi	/1/2/710/687/910/	2500	0cd57c7523ccde733d6987e62b5e57c2	1	1
-1288	1	1	4	0	0	911	1796972207	911	687	digg/c/robotics	/1/2/710/687/911/	2700	611729a6de392c2fbea38eacb5da08c7	1	1
-1289	1	1	4	0	0	912	1796972207	912	687	digg/c/republicans	/1/2/710/687/912/	2800	6b0c40ff5d8412c7548876230bc9a2c9	1	1
-1290	1	1	4	0	0	913	1796972207	913	687	digg/c/python	/1/2/710/687/913/	2900	9e62f9a62d01fa62a3ea485bd19ee757	1	1
-1291	1	1	4	0	0	914	1796972207	914	687	digg/c/privacy	/1/2/710/687/914/	3100	4de240aa0ee84fc16aa0bcdf564d1d4e	1	1
-1292	1	1	4	0	0	915	1796972207	915	687	digg/c/piracy	/1/2/710/687/915/	3200	1b5d1829d9602db03fda7c492458f1fd	1	1
-1293	1	1	4	0	0	916	1796972207	916	687	digg/c/oracle	/1/2/710/687/916/	3300	047caf88815bbd466d22de80b3a24a50	1	1
-1294	1	1	4	0	0	917	1796972207	917	687	digg/c/operating-systems	/1/2/710/687/917/	3400	f27fea30608f4587a549c4fa75ad1e4d	1	1
-1295	1	1	4	0	0	918	1796972207	918	687	digg/c/open-source	/1/2/710/687/918/	3500	97c0c06baa3b743664a1faf27a14ff77	1	1
-1296	1	1	4	0	0	919	1796972207	919	687	digg/c/nasa	/1/2/710/687/919/	3600	05bad19a1987b9f342b526a12b207393	1	1
-1297	1	1	4	0	0	920	1796972207	920	687	digg/c/mobile	/1/2/710/687/920/	4000	a730f6a610dae02cbbc9b9e0af48f1d1	1	1
-1298	1	1	4	0	0	921	1796972207	921	687	digg/c/military	/1/2/710/687/921/	4100	770e9d454bbc56c9f208035495a476e9	1	1
-1299	1	1	4	0	0	922	1796972207	922	687	digg/c/microsoft	/1/2/710/687/922/	4200	f59fd35cd65eb2196746c26cee3c8eaa	1	1
-1300	1	1	4	0	0	923	1796972207	923	687	digg/c/mathematics	/1/2/710/687/923/	4400	df560e778d09eef31c806fbef51101e6	1	1
-1301	1	1	4	0	0	924	1796972207	924	687	digg/c/mars	/1/2/710/687/924/	4500	23947d758140bd1d8b19d9b5d7a9b723	1	1
-1302	1	1	4	0	0	925	1796972207	925	687	digg/c/macos	/1/2/710/687/925/	4600	1ba542d239eeb03a1fb0a7e2fcf3c853	1	1
-1303	1	1	4	0	0	926	1796972207	926	687	digg/c/linux	/1/2/710/687/926/	4800	317a1c0eefb520775247de2bfc21c0bd	1	1
-1304	1	1	4	0	0	927	1796972207	927	687	digg/c/legal	/1/2/710/687/927/	5000	20fcc0e25d4ea29d66d3d5fe7994b7dd	1	1
-1305	1	1	4	0	0	928	1796972207	928	687	digg/c/java	/1/2/710/687/928/	5200	ef9cfaee975da600e607fd2d280a8025	1	1
-1306	1	1	4	0	0	929	1796972207	929	687	digg/c/it	/1/2/710/687/929/	5300	e279c53b78f3147cca37ab4aeda11a53	1	1
-1307	1	1	4	0	0	930	1796972207	930	687	digg/c/iphone	/1/2/710/687/930/	5400	ac6a1730f6c3a753337b5ba9dab37f30	1	1
-1308	1	1	4	0	0	931	1796972207	931	687	digg/c/ios	/1/2/710/687/931/	5500	4f622eb6ae37c8623b0949275b7214c8	1	1
-1309	1	1	4	0	0	932	1796972207	932	687	digg/c/internet	/1/2/710/687/932/	5600	0d492ab23d3df973de8447995a23a377	1	1
-1310	1	1	4	0	0	933	1796972207	933	687	digg/c/idle	/1/2/710/687/933/	5700	99167dbb8b4d2ca48989166063c9e35e	1	1
-1311	1	1	4	0	0	934	1796972207	934	687	digg/c/humor	/1/2/710/687/934/	5800	63b26078576d017d57c06c026fc4b82c	1	1
-1312	1	1	4	0	0	935	1796972207	935	687	digg/c/graphics	/1/2/710/687/935/	6100	740f504ae1f6bcd5c6cd6c96ecc563dd	1	1
-1313	1	1	4	0	0	936	1796972207	936	687	digg/c/government	/1/2/710/687/936/	6200	1cecb9c036b6e6916d6274bf1fccbe48	1	1
-1314	1	1	4	0	0	937	1796972207	937	687	digg/c/google	/1/2/710/687/937/	6300	6a45b30b0ac460af31b367bb43df723e	1	1
-1315	1	1	4	0	0	938	1796972207	938	687	digg/c/gnu	/1/2/710/687/938/	6400	edcc44b153e527f32b565e52698f66e1	1	1
-1316	1	1	4	0	0	939	1796972207	939	687	digg/c/fps-games	/1/2/710/687/939/	6600	dc592706e33b77522369467a3f019492	1	1
-1317	1	1	4	0	0	940	1796972207	940	687	digg/c/food	/1/2/710/687/940/	6700	6ce8e4a92f02acb8d4805e764599c1c8	1	1
-1318	1	1	4	0	0	941	1796972207	941	687	digg/c/firefox	/1/2/710/687/941/	6800	020cabf647d5bba28aa630b6e4d1077c	1	1
-1319	1	1	4	0	0	942	1796972207	942	687	digg/c/finance	/1/2/710/687/942/	6900	1548c5263e1555c02ce6ab9429325cae	1	1
-1320	1	1	4	0	0	943	1796972207	943	687	digg/c/facebook	/1/2/710/687/943/	7000	80eb894c9c17abef1b597b6e93a4a55e	1	1
-1321	1	1	4	0	0	944	1796972206	944	687	digg/c/european-union	/1/2/710/687/944/	7200	0f776bc325ed9bf13dd51017fa3dd3f0	1	1
-1322	1	1	4	0	0	945	1796972206	945	687	digg/c/energy	/1/2/710/687/945/	7300	eb3742301917bfa078b21b41c54c5daf	1	1
-1323	1	1	4	0	0	946	1796972206	946	687	digg/c/encryption	/1/2/710/687/946/	7400	a9841bdeaedaade00bc2ef7e9159b164	1	1
-1324	1	1	4	0	0	947	1796972206	947	687	digg/c/education	/1/2/710/687/947/	7500	789ddfce0abc9d388d3b4c3bbede79eb	1	1
-1325	1	1	4	0	0	948	1796972206	948	687	digg/c/earth-science	/1/2/710/687/948/	7600	f182d81af9f33357f2d6ae5a5d0b0f87	1	1
-1326	1	1	4	0	0	949	1796972206	949	687	digg/c/democrats	/1/2/710/687/949/	8000	298469b1eef6c8c1db942694194173ac	1	1
-1327	1	1	4	0	0	950	1796972206	950	687	digg/c/cybercrime	/1/2/710/687/950/	8100	1d8ba8b6d98ee7c6a6021c2c9741210f	1	1
-1328	1	1	4	0	0	951	1796972206	951	687	digg/c/cryptocurrency	/1/2/710/687/951/	8200	5421dd6798d02dd43c59e3ccc0bb5914	1	1
-1329	1	1	4	0	0	952	1796972206	952	687	digg/c/commodore	/1/2/710/687/952/	8300	ea130befc3fd7561ef3388b042d0b63e	1	1
-1330	1	1	4	0	0	953	1796972206	953	687	digg/c/cloud	/1/2/710/687/953/	8400	15512241e7fc563517dd503b777d8edf	1	1
-1331	1	1	4	0	0	954	1796972206	954	687	digg/c/chrome	/1/2/710/687/954/	8600	b38ef431290c1e84de4133a448478e87	1	1
-1332	1	1	4	0	0	955	1796972206	955	687	digg/c/china	/1/2/710/687/955/	8700	0f77b11feabe97f139213199a89484d2	1	1
-1333	1	1	4	0	0	956	1796972206	956	687	digg/c/canada	/1/2/710/687/956/	8800	3a7643600757d5461b7b372c88d1fe51	1	1
-1334	1	1	4	0	0	957	1796972206	957	687	digg/c/business	/1/2/710/687/957/	8900	e8de1450a15e1e395c961db9a646b750	1	1
-1335	1	1	4	0	0	958	1796972206	958	687	digg/c/build	/1/2/710/687/958/	9000	f8145fcd392da6e3748f5d611cee0378	1	1
-1336	1	1	4	0	0	959	1796972206	959	687	digg/c/bugs-debugging	/1/2/710/687/959/	9100	31665818aaf491b32196a6844cf2839c	1	1
-1337	1	1	4	0	0	960	1796972206	960	687	digg/c/books	/1/2/710/687/960/	9200	b9a39e0f3de44cb16982cd7c0db26e93	1	1
-1338	1	1	4	0	0	961	1796972206	961	687	digg/c/artificial-intelligence	/1/2/710/687/961/	9300	5825b3c6ef7ebc3293a51bcdd8b66f4f	1	1
-1339	1	1	4	0	0	962	1796972206	962	687	digg/c/android	/1/2/710/687/962/	9500	f345083cc7d342128244776139bd1b9e	1	1
-1340	1	1	4	0	0	963	1796972206	963	687	digg/c/amd	/1/2/710/687/963/	9600	3b7e12af25c4e641704606d4fe3c5f6b	1	1
-1341	1	1	4	0	0	964	1796972206	964	687	digg/c/events	/1/2/710/687/964/	7100	038ac46962ec2c10ceff11a8dc75af44	1	1
-1342	1	1	4	0	0	965	1796972207	965	687	digg/c/worldnews	/1/2/710/687/965/	300	8b7fdfddfd0d2f3620e162a67ca1ee01	1	1
-1343	1	1	4	0	0	966	1796972206	966	687	digg/c/exponential	/1/2/710/687/966/	10100	2d64424c7eeae0f0f8c73443768136a8	1	1
-1344	1	1	4	0	0	967	1796972206	967	687	digg/c/images	/1/2/710/687/967/	10000	9b31e268c42a6aaf328541f500f4e34c	1	1
-1345	1	1	4	0	0	968	1796972207	968	687	digg/c/memes	/1/2/710/687/968/	4300	9f548c05b4d609c87f76b1d2157387b2	1	1
-1346	1	1	4	0	0	969	1796972207	969	687	digg/c/tv	/1/2/710/687/969/	1400	fcc65e7e700baaf60926fdc9ce054bc9	1	1
-1347	1	1	4	0	0	970	1796972207	970	687	digg/c/visuals	/1/2/710/687/970/	800	839eecf1ad9bbbcf8adca934238047a4	1	1
-1348	1	1	4	0	0	971	1796972207	971	687	digg/c/videos	/1/2/710/687/971/	1000	4e6f77090fa4bba00e23799cd0197e5d	1	1
-1349	1	1	4	0	0	972	1796972207	972	687	digg/c/web-services	/1/2/710/687/972/	700	7514cc4427ae925615871bed34fd0455	1	1
-1350	1	1	4	0	0	973	1796972206	973	687	digg/c/apps	/1/2/710/687/973/	9400	514e3f898d7c4ad097aac8a3676553e3	1	1
-1351	1	1	4	0	0	974	1796972207	974	687	digg/c/health	/1/2/710/687/974/	5900	918f4a6189df5924e8804e833367bc94	1	1
-1352	1	1	4	0	0	975	1796972207	975	687	digg/c/yro	/1/2/710/687/975/	100	f4f11a46668201daad1cd612eedb9dd0	1	1
-1353	1	1	4	0	0	976	1796972206	976	687	digg/c/classifieds	/1/2/710/687/976/	8500	3528f4d58a60394fb14a1a1aea20841b	1	1
-1354	1	1	4	0	0	977	1796972206	977	687	digg/c/ads	/1/2/710/687/977/	9700	aa97abe631e5219ecbd524de20c74828	1	1
+721	1	6	3	0	0	687	1797013095	687	710	slash/c	/1/2/710/687/	11000	be73a7f524ee590b88729bba0b352efb	8	0
+722	1	7	4	0	0	688	1796993148	688	687	slash/c/news	/1/2/710/687/688/	10200	f354c78998b957b9a98f00572149b3ff	2	0
+723	1	2	4	0	0	689	1796972206	689	687	slash/c/apple	/1/2/710/687/689/	9900	3c63b37ac7977f9c8b958d18152b883c	1	1
+724	1	2	4	0	0	690	1796972206	690	687	slash/c/deals	/1/2/710/687/690/	9800	3e40d9794bbcc38fe6617dc72999ebf6	1	1
+725	1	2	4	0	0	691	1796972206	691	687	slash/c/design	/1/2/710/687/691/	7900	4bcce7bb45b31c9771ccdf525c9b30ba	1	1
+726	1	2	4	0	0	692	1797013092	692	687	slash/c/gaming	/1/2/710/687/692/	6500	64fcdc8a28d4c468dfcb392ba287406d	1	1
+727	1	2	4	0	0	693	1797013088	693	687	slash/c/hardware	/1/2/710/687/693/	6000	ed67d6b55cd0d932551a8d158b5930ed	1	1
+728	1	2	4	0	0	694	1796972207	694	687	slash/c/links	/1/2/710/687/694/	4900	700c59b12e008de652193fc9461c7a5b	1	1
+729	1	2	4	0	0	695	1797013094	695	687	slash/c/linux-unix	/1/2/710/687/695/	4700	107d5ff8ba3486fb7d86c27c7a76ef82	1	1
+730	1	2	4	0	0	696	1796972207	696	687	slash/c/mods	/1/2/710/687/696/	3900	b784f80cd371de8c2d63a1df74f58dab	1	1
+731	1	2	4	0	0	697	1796972207	697	687	slash/c/movies	/1/2/710/687/697/	3800	533f9efab14bd5eeb25d6d41547622ac	1	1
+732	1	2	4	0	0	698	1796972207	698	687	slash/c/music	/1/2/710/687/698/	3700	1deda091b31e901d67dede83abd40636	1	1
+733	1	2	4	0	0	699	1797013090	699	687	slash/c/programming	/1/2/710/687/699/	3000	68ef4f87f897037117468f81cb9c087f	1	1
+734	1	2	4	0	0	700	1797013093	700	687	slash/c/science	/1/2/710/687/700/	2400	3493969e51504a873fb7d90b58afcb6d	1	1
+735	1	2	4	0	0	701	1796972207	701	687	slash/c/robots	/1/2/710/687/701/	2600	66ac9345c145158e48ea618206cdfcce	1	1
+736	1	2	4	0	0	702	1797013087	702	687	slash/c/security	/1/2/710/687/702/	2300	864b8dc3dd72190cdeed8fbccd6dc784	1	1
+737	1	2	4	0	0	703	1797013095	703	687	slash/c/software	/1/2/710/687/703/	2100	c9bba88b63a5776b6b5dfb4e79c939dd	1	1
+738	1	2	4	0	0	704	1797013094	704	687	slash/c/technology	/1/2/710/687/704/	1700	54df0b71ec028314418a058beadc92f0	1	1
+756	1	11	3	0	0	707	1796968106	707	710	slash/stories	/1/2/710/707/	20000	38686710c93d6c0ddc6b6a345c85bef9	1	1
+757	1	6	4	0	0	708	1796972323	708	807	slash/tools/top-users	/1/2/710/807/708/	1990	f106e5f0cc3eea3e75b42c58477f2830	1	1
+758	1	6	4	0	0	709	1796972323	709	807	slash/tools/top-stories	/1/2/710/807/709/	1980	29dd26ffd1db10e2ba0756a6465d5cd7	1	1
+242	1	15	2	0	0	710	1797013267	710	2	slash	/1/2/710/	0	1df6de7fbc5693808df13d5ab350bcc9	8	0
+864	1	4	4	0	0	805	1796967301	805	94	slash/contact/bug-report	/1/2/710/94/805/	0	78cc7740de6118581bb606f57f835425	1	1
+871	1	6	3	0	0	807	1796972323	807	710	slash/tools	/1/2/710/807/	9989	cdf4080e04a31f98f9bb2ec038735779	1	1
+1270	1	1	4	0	0	893	1796972206	893	687	slash/c/diggclone	/1/2/710/687/893/	7700	e0cc3a1f8cdf4a8e47842fe5e8d7f52f	1	1
+1271	1	1	4	0	0	894	1796972206	894	687	slash/c/digg	/1/2/710/687/894/	7800	3b583dca5175a483828e61cfba6ad7d3	1	1
+1272	1	1	4	0	0	895	1796972207	895	687	slash/c/jobs	/1/2/710/687/895/	5100	951ddb0979fe97580e95f2084dd2e1e5	1	1
+1273	1	1	4	0	0	896	1796972207	896	687	slash/c/xbox	/1/2/710/687/896/	200	78f2f44884646f8ecb77225d54c95d45	1	1
+1274	1	1	4	0	0	897	1796972207	897	687	slash/c/wireless	/1/2/710/687/897/	400	275bc1d215f8db3e411745f588b65b06	1	1
+1275	1	1	4	0	0	898	1796972207	898	687	slash/c/windows	/1/2/710/687/898/	500	b77452871d201db8ff04e6eba3c6b607	1	1
+1276	1	1	4	0	0	899	1796972207	899	687	slash/c/wikipedia	/1/2/710/687/899/	600	aad3bf07cb3d4812d5a93b19b808c9e3	1	1
+1277	1	1	4	0	0	900	1796972207	900	687	slash/c/virtualization	/1/2/710/687/900/	900	3e6ab60695a438a426ae57a2ad236527	1	1
+1278	1	1	4	0	0	901	1796972207	901	687	slash/c/united-states	/1/2/710/687/901/	1100	1501ef3ddc2343f9c48088ad0294d966	1	1
+1279	1	1	4	0	0	902	1796972207	902	687	slash/c/united-kingdom	/1/2/710/687/902/	1200	6e96024bdfff8e2e3c15f1747538c0b2	1	1
+1280	1	1	4	0	0	903	1796972207	903	687	slash/c/ubuntu	/1/2/710/687/903/	1300	92fbf8502006c512c52d2226bbec99fd	1	1
+1281	1	1	4	0	0	904	1796972207	904	687	slash/c/transportation	/1/2/710/687/904/	1500	28fdd65a3d253545206b43734a1d17f0	1	1
+1282	1	1	4	0	0	905	1796972207	905	687	slash/c/television	/1/2/710/687/905/	1600	50394977acb6022565f2f9beaffea937	1	1
+1283	1	1	4	0	0	906	1796972207	906	687	slash/c/supercomputing	/1/2/710/687/906/	1800	a572e6c4d3f7f08a395b89eef94c8d42	1	1
+1284	1	1	4	0	0	907	1796972207	907	687	slash/c/star-wars	/1/2/710/687/907/	1900	2ca7f291fa0f82a87494d500ca4b72a5	1	1
+1285	1	1	4	0	0	908	1797013088	908	687	slash/c/space	/1/2/710/687/908/	2000	b07f26818b64b4a60c99636c1a34bd70	1	1
+1286	1	1	4	0	0	909	1796972207	909	687	slash/c/social-media	/1/2/710/687/909/	2200	6091af57d60e9cf2ec941893514733df	1	1
+1287	1	1	4	0	0	910	1796972207	910	687	slash/c/sci-fi	/1/2/710/687/910/	2500	0cd57c7523ccde733d6987e62b5e57c2	1	1
+1288	1	1	4	0	0	911	1796972207	911	687	slash/c/robotics	/1/2/710/687/911/	2700	611729a6de392c2fbea38eacb5da08c7	1	1
+1289	1	1	4	0	0	912	1796972207	912	687	slash/c/republicans	/1/2/710/687/912/	2800	6b0c40ff5d8412c7548876230bc9a2c9	1	1
+1290	1	1	4	0	0	913	1796972207	913	687	slash/c/python	/1/2/710/687/913/	2900	9e62f9a62d01fa62a3ea485bd19ee757	1	1
+1291	1	1	4	0	0	914	1797013093	914	687	slash/c/privacy	/1/2/710/687/914/	3100	4de240aa0ee84fc16aa0bcdf564d1d4e	1	1
+1292	1	1	4	0	0	915	1796972207	915	687	slash/c/piracy	/1/2/710/687/915/	3200	1b5d1829d9602db03fda7c492458f1fd	1	1
+1293	1	1	4	0	0	916	1796972207	916	687	slash/c/oracle	/1/2/710/687/916/	3300	047caf88815bbd466d22de80b3a24a50	1	1
+1294	1	1	4	0	0	917	1796972207	917	687	slash/c/operating-systems	/1/2/710/687/917/	3400	f27fea30608f4587a549c4fa75ad1e4d	1	1
+1295	1	1	4	0	0	918	1797013092	918	687	slash/c/open-source	/1/2/710/687/918/	3500	97c0c06baa3b743664a1faf27a14ff77	1	1
+1296	1	1	4	0	0	919	1796972207	919	687	slash/c/nasa	/1/2/710/687/919/	3600	05bad19a1987b9f342b526a12b207393	1	1
+1297	1	1	4	0	0	920	1796972207	920	687	slash/c/mobile	/1/2/710/687/920/	4000	a730f6a610dae02cbbc9b9e0af48f1d1	1	1
+1298	1	1	4	0	0	921	1796972207	921	687	slash/c/military	/1/2/710/687/921/	4100	770e9d454bbc56c9f208035495a476e9	1	1
+1299	1	1	4	0	0	922	1796972207	922	687	slash/c/microsoft	/1/2/710/687/922/	4200	f59fd35cd65eb2196746c26cee3c8eaa	1	1
+1300	1	1	4	0	0	923	1796972207	923	687	slash/c/mathematics	/1/2/710/687/923/	4400	df560e778d09eef31c806fbef51101e6	1	1
+1301	1	1	4	0	0	924	1796972207	924	687	slash/c/mars	/1/2/710/687/924/	4500	23947d758140bd1d8b19d9b5d7a9b723	1	1
+1302	1	1	4	0	0	925	1796972207	925	687	slash/c/macos	/1/2/710/687/925/	4600	1ba542d239eeb03a1fb0a7e2fcf3c853	1	1
+1303	1	1	4	0	0	926	1796972207	926	687	slash/c/linux	/1/2/710/687/926/	4800	317a1c0eefb520775247de2bfc21c0bd	1	1
+1304	1	1	4	0	0	927	1796972207	927	687	slash/c/legal	/1/2/710/687/927/	5000	20fcc0e25d4ea29d66d3d5fe7994b7dd	1	1
+1305	1	1	4	0	0	928	1796972207	928	687	slash/c/java	/1/2/710/687/928/	5200	ef9cfaee975da600e607fd2d280a8025	1	1
+1306	1	1	4	0	0	929	1796972207	929	687	slash/c/it	/1/2/710/687/929/	5300	e279c53b78f3147cca37ab4aeda11a53	1	1
+1307	1	1	4	0	0	930	1796972207	930	687	slash/c/iphone	/1/2/710/687/930/	5400	ac6a1730f6c3a753337b5ba9dab37f30	1	1
+1308	1	1	4	0	0	931	1796972207	931	687	slash/c/ios	/1/2/710/687/931/	5500	4f622eb6ae37c8623b0949275b7214c8	1	1
+1309	1	1	4	0	0	932	1797013090	932	687	slash/c/internet	/1/2/710/687/932/	5600	0d492ab23d3df973de8447995a23a377	1	1
+1310	1	1	4	0	0	933	1796972207	933	687	slash/c/idle	/1/2/710/687/933/	5700	99167dbb8b4d2ca48989166063c9e35e	1	1
+1311	1	1	4	0	0	934	1796972207	934	687	slash/c/humor	/1/2/710/687/934/	5800	63b26078576d017d57c06c026fc4b82c	1	1
+1312	1	1	4	0	0	935	1796972207	935	687	slash/c/graphics	/1/2/710/687/935/	6100	740f504ae1f6bcd5c6cd6c96ecc563dd	1	1
+1313	1	1	4	0	0	936	1796972207	936	687	slash/c/government	/1/2/710/687/936/	6200	1cecb9c036b6e6916d6274bf1fccbe48	1	1
+1314	1	1	4	0	0	937	1796972207	937	687	slash/c/google	/1/2/710/687/937/	6300	6a45b30b0ac460af31b367bb43df723e	1	1
+1315	1	1	4	0	0	938	1796972207	938	687	slash/c/gnu	/1/2/710/687/938/	6400	edcc44b153e527f32b565e52698f66e1	1	1
+1316	1	1	4	0	0	939	1796972207	939	687	slash/c/fps-games	/1/2/710/687/939/	6600	dc592706e33b77522369467a3f019492	1	1
+1317	1	1	4	0	0	940	1796972207	940	687	slash/c/food	/1/2/710/687/940/	6700	6ce8e4a92f02acb8d4805e764599c1c8	1	1
+1318	1	1	4	0	0	941	1796972207	941	687	slash/c/firefox	/1/2/710/687/941/	6800	020cabf647d5bba28aa630b6e4d1077c	1	1
+1319	1	1	4	0	0	942	1796972207	942	687	slash/c/finance	/1/2/710/687/942/	6900	1548c5263e1555c02ce6ab9429325cae	1	1
+1320	1	1	4	0	0	943	1796972207	943	687	slash/c/facebook	/1/2/710/687/943/	7000	80eb894c9c17abef1b597b6e93a4a55e	1	1
+1321	1	1	4	0	0	944	1796972206	944	687	slash/c/european-union	/1/2/710/687/944/	7200	0f776bc325ed9bf13dd51017fa3dd3f0	1	1
+1322	1	1	4	0	0	945	1797013092	945	687	slash/c/energy	/1/2/710/687/945/	7300	eb3742301917bfa078b21b41c54c5daf	1	1
+1323	1	1	4	0	0	946	1796972206	946	687	slash/c/encryption	/1/2/710/687/946/	7400	a9841bdeaedaade00bc2ef7e9159b164	1	1
+1324	1	1	4	0	0	947	1797013091	947	687	slash/c/education	/1/2/710/687/947/	7500	789ddfce0abc9d388d3b4c3bbede79eb	1	1
+1325	1	1	4	0	0	948	1796972206	948	687	slash/c/earth-science	/1/2/710/687/948/	7600	f182d81af9f33357f2d6ae5a5d0b0f87	1	1
+1326	1	1	4	0	0	949	1796972206	949	687	slash/c/democrats	/1/2/710/687/949/	8000	298469b1eef6c8c1db942694194173ac	1	1
+1327	1	1	4	0	0	950	1796972206	950	687	slash/c/cybercrime	/1/2/710/687/950/	8100	1d8ba8b6d98ee7c6a6021c2c9741210f	1	1
+1328	1	1	4	0	0	951	1796972206	951	687	slash/c/cryptocurrency	/1/2/710/687/951/	8200	5421dd6798d02dd43c59e3ccc0bb5914	1	1
+1329	1	1	4	0	0	952	1796972206	952	687	slash/c/commodore	/1/2/710/687/952/	8300	ea130befc3fd7561ef3388b042d0b63e	1	1
+1330	1	1	4	0	0	953	1796972206	953	687	slash/c/cloud	/1/2/710/687/953/	8400	15512241e7fc563517dd503b777d8edf	1	1
+1331	1	1	4	0	0	954	1796972206	954	687	slash/c/chrome	/1/2/710/687/954/	8600	b38ef431290c1e84de4133a448478e87	1	1
+1332	1	1	4	0	0	955	1796972206	955	687	slash/c/china	/1/2/710/687/955/	8700	0f77b11feabe97f139213199a89484d2	1	1
+1333	1	1	4	0	0	956	1796972206	956	687	slash/c/canada	/1/2/710/687/956/	8800	3a7643600757d5461b7b372c88d1fe51	1	1
+1334	1	1	4	0	0	957	1796972206	957	687	slash/c/business	/1/2/710/687/957/	8900	e8de1450a15e1e395c961db9a646b750	1	1
+1335	1	1	4	0	0	958	1796972206	958	687	slash/c/build	/1/2/710/687/958/	9000	f8145fcd392da6e3748f5d611cee0378	1	1
+1336	1	1	4	0	0	959	1796972206	959	687	slash/c/bugs-debugging	/1/2/710/687/959/	9100	31665818aaf491b32196a6844cf2839c	1	1
+1337	1	1	4	0	0	960	1796972206	960	687	slash/c/books	/1/2/710/687/960/	9200	b9a39e0f3de44cb16982cd7c0db26e93	1	1
+1338	1	1	4	0	0	961	1796972206	961	687	slash/c/artificial-intelligence	/1/2/710/687/961/	9300	5825b3c6ef7ebc3293a51bcdd8b66f4f	1	1
+1339	1	1	4	0	0	962	1796972206	962	687	slash/c/android	/1/2/710/687/962/	9500	f345083cc7d342128244776139bd1b9e	1	1
+1340	1	1	4	0	0	963	1796972206	963	687	slash/c/amd	/1/2/710/687/963/	9600	3b7e12af25c4e641704606d4fe3c5f6b	1	1
+1341	1	1	4	0	0	964	1796972206	964	687	slash/c/events	/1/2/710/687/964/	7100	038ac46962ec2c10ceff11a8dc75af44	1	1
+1342	1	1	4	0	0	965	1797013095	965	687	slash/c/worldnews	/1/2/710/687/965/	300	8b7fdfddfd0d2f3620e162a67ca1ee01	1	1
+1343	1	1	4	0	0	966	1796972206	966	687	slash/c/exponential	/1/2/710/687/966/	10100	2d64424c7eeae0f0f8c73443768136a8	1	1
+1344	1	1	4	0	0	967	1796972206	967	687	slash/c/images	/1/2/710/687/967/	10000	9b31e268c42a6aaf328541f500f4e34c	1	1
+1345	1	1	4	0	0	968	1796972207	968	687	slash/c/memes	/1/2/710/687/968/	4300	9f548c05b4d609c87f76b1d2157387b2	1	1
+1346	1	1	4	0	0	969	1796972207	969	687	slash/c/tv	/1/2/710/687/969/	1400	fcc65e7e700baaf60926fdc9ce054bc9	1	1
+1347	1	1	4	0	0	970	1796972207	970	687	slash/c/visuals	/1/2/710/687/970/	800	839eecf1ad9bbbcf8adca934238047a4	1	1
+1348	1	1	4	0	0	971	1796972207	971	687	slash/c/videos	/1/2/710/687/971/	1000	4e6f77090fa4bba00e23799cd0197e5d	1	1
+1349	1	1	4	0	0	972	1796972207	972	687	slash/c/web-services	/1/2/710/687/972/	700	7514cc4427ae925615871bed34fd0455	1	1
+1350	1	1	4	0	0	973	1796972206	973	687	slash/c/apps	/1/2/710/687/973/	9400	514e3f898d7c4ad097aac8a3676553e3	1	1
+1351	1	1	4	0	0	974	1796972207	974	687	slash/c/health	/1/2/710/687/974/	5900	918f4a6189df5924e8804e833367bc94	1	1
+1352	1	1	4	0	0	975	1796972207	975	687	slash/c/yro	/1/2/710/687/975/	100	f4f11a46668201daad1cd612eedb9dd0	1	1
+1353	1	1	4	0	0	976	1796972206	976	687	slash/c/classifieds	/1/2/710/687/976/	8500	3528f4d58a60394fb14a1a1aea20841b	1	1
+1354	1	1	4	0	0	977	1796972206	977	687	slash/c/ads	/1/2/710/687/977/	9700	aa97abe631e5219ecbd524de20c74828	1	1
 1356	1	2	3	0	0	979	1796980574	979	51	media/images/the-objects-on-this-site-a-member-submits-stories-comments-and-diggs-a-story-lives-in-a-category-and-shows-up-in-feeds-and-on-spy	/1/43/51/979/	0	2af6aa22b642110e21d2beb5ed60e482	1	1
 1357	1	4	3	0	0	980	1796980574	980	51	media/images/a-story-s-journey-submit-upcoming-diggs-add-up-popular-while-it-is-liked-and-new-then-it-makes-room-for-newer-stories	/1/43/51/980/	0	12ab27d20b29ea51f0c1cbeb859c292e	1	1
 1358	1	4	3	0	0	981	1796980574	981	51	media/images/how-diggs-add-up-ada-ben-and-cleo-digg-3-ben-undiggs-2-and-diggs-again-3-ada-s-second-click-changes-nothing	/1/43/51/981/	0	3c82ea10c3e7d4e012fb069d73edb57e	1	1
 1359	1	4	3	0	0	982	1796980574	982	51	media/images/ranking-is-sorting-four-made-up-stories-put-in-order-with-the-most-diggs-first-the-upcoming-list-sorts-by-time-instead	/1/43/51/982/	0	204794afbe94a8f490137ad196436afa	1	1
 1360	1	4	3	0	0	983	1796980575	983	51	media/images/the-popular-shelf-liked-by-enough-members-and-still-fairly-new-means-the-front-page-most-dugg-first-if-not-upcoming-all-and-its-category	/1/43/51/983/	0	6b52ea453e0ef4b8ad6319548daeb6b2	1	1
-1361	1	4	4	0	0	984	1796972319	984	71	digg/about/introductions	/1/2/710/71/984/	0	e6139486807dc636ed95c47b1035ced5	1	1
-1362	1	4	4	0	0	985	1796972320	985	71	digg/about/algorithm	/1/2/710/71/985/	0	314d0f80f582dbda0e95e8f2123859a5	1	1
-1363	1	4	4	0	0	986	1796972321	986	71	digg/about/rest	/1/2/710/71/986/	45000	303beb0b9e5ed80739cf09ff9dfff022	1	1
-1364	1	4	4	0	0	987	1796972320	987	71	digg/about/open-source	/1/2/710/71/987/	43000	e25b6d0d6826b712007b1e6df0ee0ca3	1	1
-1365	1	2	4	0	0	988	1796968105	988	71	digg/about/terms	/1/2/710/71/988/	0	a6f43e2e355069e595cb83ba62d7049f	1	1
-1366	1	2	4	0	0	989	1796968105	989	71	digg/about/privacy-policy	/1/2/710/71/989/	0	ed524975d923299601ef88ee4d94cc5d	1	1
-1367	1	4	4	0	0	990	1796972322	990	71	digg/about/moderation	/1/2/710/71/990/	44000	fea8722700a4a2514ed6d11934522525	1	1
-1368	1	4	4	0	0	991	1796972323	991	807	digg/tools/users	/1/2/710/807/991/	0	fbee242d226234373efafb866bdc7b63	1	1
+1361	1	4	4	0	0	984	1796972319	984	71	slash/about/introductions	/1/2/710/71/984/	0	e6139486807dc636ed95c47b1035ced5	1	1
+1362	1	4	4	0	0	985	1796972320	985	71	slash/about/algorithm	/1/2/710/71/985/	0	314d0f80f582dbda0e95e8f2123859a5	1	1
+1363	1	4	4	0	0	986	1796972321	986	71	slash/about/rest	/1/2/710/71/986/	45000	303beb0b9e5ed80739cf09ff9dfff022	1	1
+1364	1	4	4	0	0	987	1796972320	987	71	slash/about/open-source	/1/2/710/71/987/	43000	e25b6d0d6826b712007b1e6df0ee0ca3	1	1
+1365	1	2	4	0	0	988	1796968105	988	71	slash/about/terms	/1/2/710/71/988/	0	a6f43e2e355069e595cb83ba62d7049f	1	1
+1366	1	2	4	0	0	989	1796968105	989	71	slash/about/privacy-policy	/1/2/710/71/989/	0	ed524975d923299601ef88ee4d94cc5d	1	1
+1367	1	4	4	0	0	990	1796972322	990	71	slash/about/moderation	/1/2/710/71/990/	44000	fea8722700a4a2514ed6d11934522525	1	1
+1368	1	4	4	0	0	991	1796972323	991	807	slash/tools/users	/1/2/710/807/991/	0	fbee242d226234373efafb866bdc7b63	1	1
 1369	1	1	3	0	0	992	1796966753	992	12	users/members/ada-reader	/1/5/12/992/	0	034ba76350636d752ef0292f3b943ec3	1	1
 1370	1	1	3	0	0	993	1796966755	993	12	users/members/ben-tinker	/1/5/12/993/	0	43c2883dca17bfc161aef05f413598e7	1	1
 1371	1	1	3	0	0	994	1796966755	994	12	users/members/cleo-byte	/1/5/12/994/	0	a74c26a5e0246723e3e15809ceebb0a8	1	1
@@ -10663,143 +11554,143 @@ COPY public.ezcontentobject_tree (contentobject_id, contentobject_is_published, 
 1374	1	1	3	0	0	997	1796966756	997	12	users/members/fay-lantern	/1/5/12/997/	0	3adfd12b0f44db50ac7bc51aee77f7b7	1	1
 1375	1	1	3	0	0	998	1796966756	998	12	users/members/gus-pixel	/1/5/12/998/	0	9c4c973d4618af06e381ff6579a8b3b7	1	1
 1376	1	1	3	0	0	999	1796966756	999	12	users/members/ivy-signal	/1/5/12/999/	0	b1df4f28555ba19fa758cadf3d458aa0	1	1
-1377	1	1	5	0	0	1000	1793892351	1000	688	digg/c/news/community-news-sites-are-back-and-members-pick-the-front-page	/1/2/710/687/688/1000/	0	350cd932ed1d0693d4ef23ae330b8545	4	1
-1378	1	1	5	0	0	1001	1794007551	1001	965	digg/c/worldnews/coastal-towns-test-floating-solar-farms-on-old-harbors	/1/2/710/687/965/1001/	0	2aebcdfca3bbe98e9ff05ead7106cb2e	4	1
-1379	1	1	5	0	0	1002	1796966758	1002	704	digg/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences	/1/2/710/687/704/1002/	0	b106eac14bc51d2a7ddb124a3a6c36cd	4	1
-1380	1	1	6	0	0	1003	1796966757	1003	1002	digg/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/bookmarked	/1/2/710/687/704/1002/1003/	0	8ef711a497997d98f5285e639432bf66	1	1
-1381	1	1	6	0	0	1004	1796966757	1004	1002	digg/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/bookmarked2	/1/2/710/687/704/1002/1004/	0	263f17e15a2f37d214a3061859cf32b7	1	1
-1382	1	1	6	0	0	1005	1796966758	1005	1002	digg/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/great-find	/1/2/710/687/704/1002/1005/	0	582fd2a6089abec755ba8baada677d7f	1	1
-1383	1	1	6	0	0	1006	1796966758	1006	1002	digg/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/interesting	/1/2/710/687/704/1002/1006/	0	98493c1798c4a46b2c3fffa17c55001e	1	1
-1384	1	1	5	0	0	1007	1795224351	1007	700	digg/c/science/tardigrades-the-tiny-animals-that-survive-almost-anything	/1/2/710/687/700/1007/	0	55e1c3d22db969837f722b7093634fc2	4	1
-1385	1	1	5	0	0	1008	1796966759	1008	699	digg/c/programming/php-8-features-you-can-start-using-today	/1/2/710/687/699/1008/	0	ff76adcf473da0916e6a20a6470105d1	4	1
-1386	1	1	6	0	0	1009	1796966759	1009	1008	digg/c/programming/php-8-features-you-can-start-using-today/i-tried-this	/1/2/710/687/699/1008/1009/	0	51619e2137cb7d4a7b4e312a5739c237	1	1
-1387	1	1	5	0	0	1010	1796966759	1010	702	digg/c/security/a-friendly-checklist-for-securing-your-home-router	/1/2/710/687/702/1010/	0	b42560dec658e7268c82620fed70bcd4	4	1
-1388	1	1	6	0	0	1011	1796966759	1011	1010	digg/c/security/a-friendly-checklist-for-securing-your-home-router/good-read	/1/2/710/687/702/1010/1011/	0	45911e0cc85718dc9543c891d538fe2a	1	1
-1389	1	1	5	0	0	1012	1793899551	1012	703	digg/c/software/plain-text-note-taking-is-having-a-moment	/1/2/710/687/703/1012/	0	93d8c64ded867061b53fddf7ef2dce1e	4	1
-1390	1	1	5	0	0	1013	1796966760	1013	695	digg/c/linux-unix/the-linux-kernel-archives-every-release-since-the-beginning	/1/2/710/687/695/1013/	0	56634792305646245ce5d6cfe599a7c0	4	1
-1391	1	1	6	0	0	1014	1796966760	1014	1013	digg/c/linux-unix/the-linux-kernel-archives-every-release-since-the-beginning/question	/1/2/710/687/695/1013/1014/	0	7416550f6b3bb266a5408c2d8a6faaae	1	1
-1392	1	1	5	0	0	1015	1795897551	1015	966	digg/c/exponential/exponential-6-0-15-what-a-content-management-system-release-looks-like	/1/2/710/687/966/1015/	0	92bf32b1ece623f14d69aaa8a4406925	4	1
-1393	1	1	5	0	0	1016	1796966761	1016	893	digg/c/diggclone/diggclone-run-your-own-community-news-site	/1/2/710/687/893/1016/	0	675d621483a1e33882830f4d24f2baaa	4	1
-1394	1	1	6	0	0	1017	1796966761	1017	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/i-tried-this	/1/2/710/687/893/1016/1017/	0	549f6afd080ca0c346168daea9853d92	1	1
-1395	1	1	6	0	0	1018	1796966761	1018	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/i-tried-this2	/1/2/710/687/893/1016/1018/	0	e0d6f514d4c5f55823b2b751c32ff2b2	1	1
-1396	1	1	6	0	0	1019	1796966761	1019	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/thanks-for-sharing	/1/2/710/687/893/1016/1019/	0	b76df897876fb4b9b457f1b6beb343bd	1	1
-1397	1	1	6	0	0	1020	1796966761	1020	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/bookmarked	/1/2/710/687/893/1016/1020/	0	e09d2fd1135a3f1475eda9931dec1204	1	1
-1398	1	1	6	0	0	1021	1796966761	1021	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/great-find	/1/2/710/687/893/1016/1021/	0	bbb9d246024482eb69983909b9e7b08b	1	1
-1399	1	1	6	0	0	1022	1796966761	1022	1016	digg/c/diggclone/diggclone-run-your-own-community-news-site/bookmarked2	/1/2/710/687/893/1016/1022/	0	7551f4a37a164b7b92ae73f3c30ccf88	1	1
-1400	1	1	5	0	0	1023	1796966762	1023	908	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard	/1/2/710/687/908/1023/	0	d0e1334d8acf32d64fe69cd8b79cfd85	4	1
-1401	1	1	6	0	0	1024	1796966762	1024	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/thanks-for-sharing	/1/2/710/687/908/1023/1024/	0	a85205e83459501b0c6ada97778edc86	1	1
-1402	1	1	6	0	0	1025	1796966762	1025	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/i-tried-this	/1/2/710/687/908/1023/1025/	0	f77aba279a2455049d0f7b2bbfad5454	1	1
-1403	1	1	6	0	0	1026	1796966762	1026	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/great-find	/1/2/710/687/908/1023/1026/	0	963958cb41a3c79a1c176a8bb9408024	1	1
-1404	1	1	6	0	0	1027	1796966762	1027	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/good-read	/1/2/710/687/908/1023/1027/	0	83bf7a586d7132ba8c3e3d40f525fe3a	1	1
-1405	1	1	6	0	0	1028	1796966762	1028	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/great-find2	/1/2/710/687/908/1023/1028/	0	9b9ac7465898e8ef6c31a036c9c63455	1	1
-1406	1	1	6	0	0	1029	1796966762	1029	1023	digg/c/space/how-to-spot-the-international-space-station-from-your-backyard/question	/1/2/710/687/908/1023/1029/	0	5b98bb1ae7995b8261d8b6276624959d	1	1
-1407	1	1	5	0	0	1030	1796966763	1030	919	digg/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades	/1/2/710/687/919/1030/	0	7576a9f8b6ea997165966fcf32c64153	4	1
-1408	1	1	6	0	0	1031	1796966763	1031	1030	digg/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades/great-find	/1/2/710/687/919/1030/1031/	0	901324dfa04c045a992992dffd51674c	1	1
-1409	1	1	6	0	0	1032	1796966763	1032	1030	digg/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades/i-tried-this	/1/2/710/687/919/1030/1032/	0	bc370e68d989c19725ca48da3c02a798	1	1
-1410	1	1	5	0	0	1033	1796966763	1033	913	digg/c/python/a-gentle-introduction-to-python-virtual-environments	/1/2/710/687/913/1033/	0	593fa5b0ed499e3c36b398b607c87d61	4	1
-1411	1	1	6	0	0	1034	1796966763	1034	1033	digg/c/python/a-gentle-introduction-to-python-virtual-environments/great-find	/1/2/710/687/913/1033/1034/	0	d873800c30d83672848029f66a7f66b8	1	1
-1412	1	1	5	0	0	1035	1796966764	1035	914	digg/c/privacy/what-your-phone-shares-when-you-are-not-looking	/1/2/710/687/914/1035/	0	70b07fadfdbd96c762c3f4304959d1d0	4	1
-1413	1	1	6	0	0	1036	1796966764	1036	1035	digg/c/privacy/what-your-phone-shares-when-you-are-not-looking/thanks-for-sharing	/1/2/710/687/914/1035/1036/	0	308e6d5c2d4ad91ad35478025394d57f	1	1
-1414	1	1	6	0	0	1037	1796966764	1037	1035	digg/c/privacy/what-your-phone-shares-when-you-are-not-looking/thanks-for-sharing2	/1/2/710/687/914/1035/1037/	0	39b1d23033a68552fabf5b3fa077596f	1	1
-1415	1	1	6	0	0	1038	1796966764	1038	1035	digg/c/privacy/what-your-phone-shares-when-you-are-not-looking/great-find	/1/2/710/687/914/1035/1038/	0	73115fd171aecdb4e906221c6a533ef7	1	1
-1416	1	1	6	0	0	1039	1796966764	1039	1035	digg/c/privacy/what-your-phone-shares-when-you-are-not-looking/more-like-this-please	/1/2/710/687/914/1035/1039/	0	edaef0a625422569ebadbc6ce42ab891	1	1
-1417	1	1	5	0	0	1040	1796966766	1040	911	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good	/1/2/710/687/911/1040/	0	817086f052b21de5b10b4f514d1140ae	4	1
-1418	1	1	6	0	0	1041	1796966765	1041	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/i-tried-this	/1/2/710/687/911/1040/1041/	0	9ee07da033e566913c0ff74dd5d87332	1	1
-1419	1	1	6	0	0	1042	1796966765	1042	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/interesting	/1/2/710/687/911/1040/1042/	0	2e96cdad3dfdc8c4f91ce7146fb78e63	1	1
-1420	1	1	6	0	0	1043	1796966765	1043	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/interesting2	/1/2/710/687/911/1040/1043/	0	57ff1537fc338d72f033599bde3d1372	1	1
-1421	1	1	6	0	0	1044	1796966766	1044	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/great-find	/1/2/710/687/911/1040/1044/	0	d3a61cc02cc55daf57f7b985bbb44b4b	1	1
-1422	1	1	6	0	0	1045	1796966766	1045	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/i-tried-this2	/1/2/710/687/911/1040/1045/	0	f9bf62f6d8a2877678adddfee1454707	1	1
-1423	1	1	6	0	0	1046	1796966766	1046	1040	digg/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/thanks-for-sharing	/1/2/710/687/911/1040/1046/	0	bed84959038b775eae96208216872e6e	1	1
-1424	1	1	5	0	0	1047	1796495151	1047	918	digg/c/open-source/what-the-gnu-general-public-license-actually-asks-of-you	/1/2/710/687/918/1047/	0	848e867542c130bf64e5c53d77510f55	4	1
-1425	1	1	5	0	0	1048	1796966767	1048	923	digg/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone	/1/2/710/687/923/1048/	0	41d99dbf7f29be441c429960524e8481	4	1
-1426	1	1	6	0	0	1049	1796966767	1049	1048	digg/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/interesting	/1/2/710/687/923/1048/1049/	0	bf28fb0ea1ea3346581ca97d11f2045f	1	1
-1427	1	1	6	0	0	1050	1796966767	1050	1048	digg/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/thanks-for-sharing	/1/2/710/687/923/1048/1050/	0	15cfab5ca059c64decc0743b1c0c784a	1	1
-1428	1	1	6	0	0	1051	1796966767	1051	1048	digg/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/interesting2	/1/2/710/687/923/1048/1051/	0	2458d2ed560d3c56e9ed44d5682e6720	1	1
-1429	1	1	6	0	0	1052	1796966767	1052	1048	digg/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/great-find	/1/2/710/687/923/1048/1052/	0	02546a42b726fc61fff2d58751a1a139	1	1
-1430	1	1	5	0	0	1053	1796966768	1053	692	digg/c/gaming/speedrunners-find-a-new-shortcut-in-a-twenty-year-old-platformer	/1/2/710/687/692/1053/	0	4ff8271e0fccc557b2c7fec1261286ad	4	1
-1431	1	1	6	0	0	1054	1796966768	1054	1053	digg/c/gaming/speedrunners-find-a-new-shortcut-in-a-twenty-year-old-platformer/bookmarked	/1/2/710/687/692/1053/1054/	0	f2cf0d60eb6ab8b223185bbef8a580a8	1	1
-1432	1	1	5	0	0	1055	1796063151	1055	693	digg/c/hardware/building-a-quiet-home-server-from-spare-parts	/1/2/710/687/693/1055/	0	063753f39fd198b2dbc0f05939ac7de9	4	1
-1433	1	1	5	0	0	1056	1796966768	1056	691	digg/c/design/why-good-forms-ask-fewer-questions	/1/2/710/687/691/1056/	0	3c47b8290d71788429796c2259e5ad8d	4	1
-1434	1	1	6	0	0	1057	1796966768	1057	1056	digg/c/design/why-good-forms-ask-fewer-questions/great-find	/1/2/710/687/691/1056/1057/	0	dbe9d1b0ed2988a0158cf88e6280433f	1	1
-1435	1	1	5	0	0	1058	1795415151	1058	698	digg/c/music/musicians-share-the-cheapest-gear-that-sounds-great	/1/2/710/687/698/1058/	0	707d135482309cdf6758a624f9ffac7a	4	1
-1436	1	1	5	0	0	1059	1794857151	1059	697	digg/c/movies/the-practical-effects-behind-classic-science-fiction-films	/1/2/710/687/697/1059/	0	94d778cd5188912ad10fc3bab5abdee5	4	1
-1437	1	1	5	0	0	1060	1796966769	1060	905	digg/c/television/why-old-sitcoms-look-so-different-on-new-tvs	/1/2/710/687/905/1060/	0	f6209c683524e7759969b708f91f7e61	4	1
-1438	1	1	6	0	0	1061	1796966769	1061	1060	digg/c/television/why-old-sitcoms-look-so-different-on-new-tvs/interesting	/1/2/710/687/905/1060/1061/	0	e46ec4a1db0ddedf95b710d86a0381f9	1	1
-1439	1	1	5	0	0	1062	1796966770	1062	961	digg/c/artificial-intelligence/how-spam-filters-learned-to-read	/1/2/710/687/961/1062/	0	d4d5d8d0a7c86f9fd344673838575bcd	4	1
-1440	1	1	6	0	0	1063	1796966769	1063	1062	digg/c/artificial-intelligence/how-spam-filters-learned-to-read/i-tried-this	/1/2/710/687/961/1062/1063/	0	1974acaecb4941b9bb42949357cb8c5b	1	1
-1441	1	1	6	0	0	1064	1796966770	1064	1062	digg/c/artificial-intelligence/how-spam-filters-learned-to-read/i-tried-this2	/1/2/710/687/961/1062/1064/	0	ae6e208c73a9f925a43f732a86dfe020	1	1
-1442	1	1	5	0	0	1065	1796966771	1065	953	digg/c/cloud/backups-the-3-2-1-rule-explained	/1/2/710/687/953/1065/	0	84f81634cbf9eecb495424ca895831cd	4	1
-1443	1	1	6	0	0	1066	1796966770	1066	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/question	/1/2/710/687/953/1065/1066/	0	1ec602362ec69eaab0868ea126ba18ba	1	1
-1444	1	1	6	0	0	1067	1796966770	1067	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/thanks-for-sharing	/1/2/710/687/953/1065/1067/	0	48b15ea62b82ef42cea4aadb6b585ac8	1	1
-1445	1	1	6	0	0	1068	1796966770	1068	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/question2	/1/2/710/687/953/1065/1068/	0	b631c0bd72cb27c00d9f63ac592514bc	1	1
-1446	1	1	6	0	0	1069	1796966770	1069	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/question3	/1/2/710/687/953/1065/1069/	0	8e4caba2f32e8f4536927708ba68bf92	1	1
-1447	1	1	6	0	0	1070	1796966771	1070	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/interesting	/1/2/710/687/953/1065/1070/	0	05dc9c95f43919d0657f1ff9c85a429f	1	1
-1448	1	1	6	0	0	1071	1796966771	1071	1065	digg/c/cloud/backups-the-3-2-1-rule-explained/thanks-for-sharing2	/1/2/710/687/953/1065/1071/	0	46a2dac843c408faf947161a290314de	1	1
-1449	1	1	5	0	0	1072	1796966771	1072	946	digg/c/encryption/public-key-cryptography-in-plain-words	/1/2/710/687/946/1072/	0	7c8cb2e2e36edfc7d6a825831df408de	4	1
-1450	1	1	6	0	0	1073	1796966771	1073	1072	digg/c/encryption/public-key-cryptography-in-plain-words/interesting	/1/2/710/687/946/1072/1073/	0	13c511c09137bb63cf24d67aacd24345	1	1
-1451	1	1	6	0	0	1074	1796966771	1074	1072	digg/c/encryption/public-key-cryptography-in-plain-words/question	/1/2/710/687/946/1072/1074/	0	92ea4d2ab31c5398ab5a42fc3c50631c	1	1
-1452	1	1	6	0	0	1075	1796966771	1075	1072	digg/c/encryption/public-key-cryptography-in-plain-words/more-like-this-please	/1/2/710/687/946/1072/1075/	0	0a2a88b657593ddcf724c578743967f3	1	1
-1453	1	1	6	0	0	1076	1796966771	1076	1072	digg/c/encryption/public-key-cryptography-in-plain-words/more-like-this-please2	/1/2/710/687/946/1072/1076/	0	c3e00e8cd3a37f31cb3b3c8d26fa2683	1	1
-1454	1	1	5	0	0	1077	1795101951	1077	932	digg/c/internet/where-the-first-web-page-still-lives	/1/2/710/687/932/1077/	0	e0be059ea28d897be96722686946d501	4	1
-1455	1	1	5	0	0	1078	1796966772	1078	941	digg/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web	/1/2/710/687/941/1078/	0	5450dfb61f3c403cae97e2ae5e68df13	4	1
-1456	1	1	6	0	0	1079	1796966772	1079	1078	digg/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web/bookmarked	/1/2/710/687/941/1078/1079/	0	904972d45ce30a3240237c3365f99e0d	1	1
-1457	1	1	6	0	0	1080	1796966772	1080	1078	digg/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web/bookmarked2	/1/2/710/687/941/1078/1080/	0	c9e8ed26930c5ee4d0b3a9f9769d158c	1	1
-1458	1	1	5	0	0	1081	1796966772	1081	960	digg/c/books/members-recommend-the-best-books-about-how-computers-work	/1/2/710/687/960/1081/	0	cabf83b402996a6b19c229449d338e4e	4	1
-1459	1	1	6	0	0	1082	1796966772	1082	1081	digg/c/books/members-recommend-the-best-books-about-how-computers-work/question	/1/2/710/687/960/1081/1082/	0	39c88a66bd5257fcc131fec8d10d1045	1	1
-1460	1	1	6	0	0	1083	1796966772	1083	1081	digg/c/books/members-recommend-the-best-books-about-how-computers-work/interesting	/1/2/710/687/960/1081/1083/	0	b3148ae7b655c2b81df2754cc476851d	1	1
-1461	1	1	5	0	0	1084	1796966773	1084	940	digg/c/food/the-science-of-a-perfect-loaf-of-bread	/1/2/710/687/940/1084/	0	0748a24af69d310b8a7e2880f439a0d3	4	1
-1462	1	1	6	0	0	1085	1796966773	1085	1084	digg/c/food/the-science-of-a-perfect-loaf-of-bread/question	/1/2/710/687/940/1084/1085/	0	1eff5fae997dbf530b510f988af1243d	1	1
-1463	1	1	5	0	0	1086	1795393551	1086	947	digg/c/education/free-courses-that-teach-programming-from-zero	/1/2/710/687/947/1086/	0	440a688224d0d7fa471eae04e437edbc	4	1
-1464	1	1	5	0	0	1087	1796966775	1087	945	digg/c/energy/heat-pumps-explained-without-the-jargon	/1/2/710/687/945/1087/	0	a80430c37d08f5e2f481fbc9eb0be587	4	1
-1465	1	1	6	0	0	1088	1796966774	1088	1087	digg/c/energy/heat-pumps-explained-without-the-jargon/i-tried-this	/1/2/710/687/945/1087/1088/	0	01ad494289d74832d7963b6f063855aa	1	1
-1466	1	1	6	0	0	1089	1796966774	1089	1087	digg/c/energy/heat-pumps-explained-without-the-jargon/bookmarked	/1/2/710/687/945/1087/1089/	0	618ce4b83cbb1329f2813f51e63ecbd9	1	1
-1467	1	1	6	0	0	1090	1796966774	1090	1087	digg/c/energy/heat-pumps-explained-without-the-jargon/more-like-this-please	/1/2/710/687/945/1087/1090/	0	638adbf21efefeb3ef95de828efab56f	1	1
-1468	1	1	6	0	0	1091	1796966775	1091	1087	digg/c/energy/heat-pumps-explained-without-the-jargon/interesting	/1/2/710/687/945/1087/1091/	0	b25dd501216cc51a98ae8036bf333f60	1	1
-1469	1	1	5	0	0	1092	1796966776	1092	948	digg/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red	/1/2/710/687/948/1092/	0	cfd7ddc14bca0eca02aa3d0528b93aa2	4	1
-1470	1	1	6	0	0	1093	1796966775	1093	1092	digg/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red/question	/1/2/710/687/948/1092/1093/	0	7f72abdb5a95e3697c6b12a8b142a46f	1	1
-1471	1	1	6	0	0	1094	1796966776	1094	1092	digg/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red/thanks-for-sharing	/1/2/710/687/948/1092/1094/	0	b936014bed8ab08448fc2dceac8893e4	1	1
-1472	1	1	5	0	0	1095	1796966776	1095	957	digg/c/business/small-online-shops-share-what-actually-brings-customers	/1/2/710/687/957/1095/	0	a1d512c7bbc12b2ef68e996acc48c63f	4	1
-1473	1	1	6	0	0	1096	1796966776	1096	1095	digg/c/business/small-online-shops-share-what-actually-brings-customers/interesting	/1/2/710/687/957/1095/1096/	0	31c0fc19fc94650b818caf202aceaa36	1	1
-1474	1	1	6	0	0	1097	1796966776	1097	1095	digg/c/business/small-online-shops-share-what-actually-brings-customers/question	/1/2/710/687/957/1095/1097/	0	8277f85555abe7abadd5711d93940659	1	1
-1475	1	1	5	0	0	1098	1796966776	1098	920	digg/c/mobile/battery-tips-that-really-work-and-myths-that-do-not	/1/2/710/687/920/1098/	0	717764edaa1c6a3ea0778daa4d2a7587	4	1
-1476	1	1	6	0	0	1099	1796966776	1099	1098	digg/c/mobile/battery-tips-that-really-work-and-myths-that-do-not/more-like-this-please	/1/2/710/687/920/1098/1099/	0	2216c93ba08ebd17a9e532d3717c2a6a	1	1
-1477	1	1	5	0	0	1100	1796966777	1100	962	digg/c/android/getting-more-years-out-of-an-older-android-phone	/1/2/710/687/962/1100/	0	b5de8801ac33bb0d1d4d58cf6432ce47	4	1
-1478	1	1	6	0	0	1101	1796966777	1101	1100	digg/c/android/getting-more-years-out-of-an-older-android-phone/good-read	/1/2/710/687/962/1100/1101/	0	b0b37bd6e4a334056d8a9a67e1bcf27e	1	1
-1479	1	1	5	0	0	1102	1796966777	1102	934	digg/c/humor/error-messages-that-made-us-laugh	/1/2/710/687/934/1102/	0	f6f7946842f1ca27c26c1f77f2bc8f9e	4	1
-1480	1	1	6	0	0	1103	1796966777	1103	1102	digg/c/humor/error-messages-that-made-us-laugh/thanks-for-sharing	/1/2/710/687/934/1102/1103/	0	c638b9246f004807ad79f6266bd2c072	1	1
-1481	1	1	5	0	0	1104	1796966778	1104	968	digg/c/memes/the-oldest-internet-memes-explained-for-newcomers	/1/2/710/687/968/1104/	0	7f44afa4a74afbf39422032b1aa850d7	4	1
-1482	1	1	6	0	0	1105	1796966778	1105	1104	digg/c/memes/the-oldest-internet-memes-explained-for-newcomers/thanks-for-sharing	/1/2/710/687/968/1104/1105/	0	cb8fd195fd9bf80d525a283ec7a1e575	1	1
-1483	1	1	6	0	0	1106	1796966778	1106	1104	digg/c/memes/the-oldest-internet-memes-explained-for-newcomers/interesting	/1/2/710/687/968/1104/1106/	0	9d2bef7b878304d1d967de5581581bcd	1	1
-1484	1	1	5	0	0	1107	1796966778	1107	895	digg/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job	/1/2/710/687/895/1107/	0	456243787c98175ca4d34f017415485e	4	1
-1485	1	1	6	0	0	1108	1796966778	1108	1107	digg/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/interesting	/1/2/710/687/895/1107/1108/	0	d62886d7076680fa1ccf4dfc92c502fc	1	1
-1486	1	1	6	0	0	1109	1796966778	1109	1107	digg/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/bookmarked	/1/2/710/687/895/1107/1109/	0	0ac76de4938139176e17579f55c7f003	1	1
-1487	1	1	6	0	0	1110	1796966778	1110	1107	digg/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/great-find	/1/2/710/687/895/1107/1110/	0	362fbbd44f879d7aa94dc5da6cc5ff88	1	1
-1488	1	1	5	0	0	1111	1794543951	1111	952	digg/c/commodore/the-home-computer-that-taught-a-generation-to-program	/1/2/710/687/952/1111/	0	119989e4aa9b7c5162a458071672bbad	4	1
-1489	1	1	5	0	0	1112	1796966779	1112	972	digg/c/web-services/self-hosting-your-own-rss-reader	/1/2/710/687/972/1112/	0	fa450f314737a6c8cae142d1ba0fd681	4	1
-1490	1	1	6	0	0	1113	1796966779	1113	1112	digg/c/web-services/self-hosting-your-own-rss-reader/interesting	/1/2/710/687/972/1112/1113/	0	0e9999e5f2f662b001f4131fb39eec7c	1	1
-1491	1	1	6	0	0	1114	1796966779	1114	1112	digg/c/web-services/self-hosting-your-own-rss-reader/bookmarked	/1/2/710/687/972/1112/1114/	0	5ff22f5d0be36f191e7bf8b4743d7be9	1	1
-1492	1	1	6	0	0	1115	1796966779	1115	1112	digg/c/web-services/self-hosting-your-own-rss-reader/good-read	/1/2/710/687/972/1112/1115/	0	cbd31b9311e950ed17f63e7c9c1b707b	1	1
-1493	1	1	6	0	0	1116	1796966779	1116	1112	digg/c/web-services/self-hosting-your-own-rss-reader/bookmarked2	/1/2/710/687/972/1112/1116/	0	f7b9515e91ca82155e781980b2a4d51a	1	1
-1494	1	1	5	0	0	1117	1796966780	1117	974	digg/c/health/desk-stretches-for-people-who-sit-all-day	/1/2/710/687/974/1117/	0	e53051a98e73e41714d918e0515f7e7f	4	1
-1495	1	1	6	0	0	1118	1796966780	1118	1117	digg/c/health/desk-stretches-for-people-who-sit-all-day/more-like-this-please	/1/2/710/687/974/1117/1118/	0	2e044cd190101cc68ca7d678d46f89f2	1	1
-1496	1	1	5	0	0	1119	1796966780	1119	964	digg/c/events/local-meetups-are-the-best-way-to-learn-a-new-tool	/1/2/710/687/964/1119/	0	2b506585bd8da678e500259abfee9482	4	1
-1497	1	1	6	0	0	1120	1796966780	1120	1119	digg/c/events/local-meetups-are-the-best-way-to-learn-a-new-tool/thanks-for-sharing	/1/2/710/687/964/1119/1120/	0	a98eca1fe5625f55f17a7ea13e29f517	1	1
-1498	1	1	5	0	0	1121	1796966782	1121	694	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well	/1/2/710/687/694/1121/	0	9ddb85183f3d6912525cd0d1a8b9a18b	4	1
-1499	1	1	6	0	0	1122	1796966781	1122	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/thanks-for-sharing	/1/2/710/687/694/1121/1122/	0	88acf12bb2ceca7636fcfe6597cc8080	1	1
-1500	1	1	6	0	0	1123	1796966781	1123	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/thanks-for-sharing2	/1/2/710/687/694/1121/1123/	0	b383805091b83cc6bcacda0c9af29013	1	1
-1501	1	1	6	0	0	1124	1796966781	1124	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/bookmarked	/1/2/710/687/694/1121/1124/	0	8b6116f6f7d7f9c074357ca85c2accc8	1	1
-1502	1	1	6	0	0	1125	1796966782	1125	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/i-tried-this	/1/2/710/687/694/1121/1125/	0	335d82255418a956f135c33136957b1d	1	1
-1503	1	1	6	0	0	1126	1796966782	1126	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/bookmarked2	/1/2/710/687/694/1121/1126/	0	1d60c08add7b774d2254a6eb7876fffd	1	1
-1504	1	1	6	0	0	1127	1796966782	1127	1121	digg/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/question	/1/2/710/687/694/1121/1127/	0	3a18b8e650fde4a97245eb8598d2f80c	1	1
-1505	1	1	5	0	0	1128	1793597151	1128	951	digg/c/cryptocurrency/what-a-blockchain-is-in-five-sentences	/1/2/710/687/951/1128/	0	1dc1e5d3641c6b54e4b591c87286d708	4	1
+1377	1	1	5	0	0	1000	1793892351	1000	688	slash/c/news/community-news-sites-are-back-and-members-pick-the-front-page	/1/2/710/687/688/1000/	0	350cd932ed1d0693d4ef23ae330b8545	4	1
+1378	1	1	5	0	0	1001	1794007551	1001	965	slash/c/worldnews/coastal-towns-test-floating-solar-farms-on-old-harbors	/1/2/710/687/965/1001/	0	2aebcdfca3bbe98e9ff05ead7106cb2e	4	1
+1379	1	1	5	0	0	1002	1796966758	1002	704	slash/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences	/1/2/710/687/704/1002/	0	b106eac14bc51d2a7ddb124a3a6c36cd	4	1
+1380	1	1	6	0	0	1003	1796966757	1003	1002	slash/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/bookmarked	/1/2/710/687/704/1002/1003/	0	8ef711a497997d98f5285e639432bf66	1	1
+1381	1	1	6	0	0	1004	1796966757	1004	1002	slash/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/bookmarked2	/1/2/710/687/704/1002/1004/	0	263f17e15a2f37d214a3061859cf32b7	1	1
+1382	1	1	6	0	0	1005	1796966758	1005	1002	slash/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/great-find	/1/2/710/687/704/1002/1005/	0	582fd2a6089abec755ba8baada677d7f	1	1
+1383	1	1	6	0	0	1006	1796966758	1006	1002	slash/c/technology/why-the-humble-usb-c-cable-has-so-many-hidden-differences/interesting	/1/2/710/687/704/1002/1006/	0	98493c1798c4a46b2c3fffa17c55001e	1	1
+1384	1	1	5	0	0	1007	1795224351	1007	700	slash/c/science/tardigrades-the-tiny-animals-that-survive-almost-anything	/1/2/710/687/700/1007/	0	55e1c3d22db969837f722b7093634fc2	4	1
+1385	1	1	5	0	0	1008	1796966759	1008	699	slash/c/programming/php-8-features-you-can-start-using-today	/1/2/710/687/699/1008/	0	ff76adcf473da0916e6a20a6470105d1	4	1
+1386	1	1	6	0	0	1009	1796966759	1009	1008	slash/c/programming/php-8-features-you-can-start-using-today/i-tried-this	/1/2/710/687/699/1008/1009/	0	51619e2137cb7d4a7b4e312a5739c237	1	1
+1387	1	1	5	0	0	1010	1796966759	1010	702	slash/c/security/a-friendly-checklist-for-securing-your-home-router	/1/2/710/687/702/1010/	0	b42560dec658e7268c82620fed70bcd4	4	1
+1388	1	1	6	0	0	1011	1796966759	1011	1010	slash/c/security/a-friendly-checklist-for-securing-your-home-router/good-read	/1/2/710/687/702/1010/1011/	0	45911e0cc85718dc9543c891d538fe2a	1	1
+1389	1	1	5	0	0	1012	1793899551	1012	703	slash/c/software/plain-text-note-taking-is-having-a-moment	/1/2/710/687/703/1012/	0	93d8c64ded867061b53fddf7ef2dce1e	4	1
+1390	1	1	5	0	0	1013	1796966760	1013	695	slash/c/linux-unix/the-linux-kernel-archives-every-release-since-the-beginning	/1/2/710/687/695/1013/	0	56634792305646245ce5d6cfe599a7c0	4	1
+1391	1	1	6	0	0	1014	1796966760	1014	1013	slash/c/linux-unix/the-linux-kernel-archives-every-release-since-the-beginning/question	/1/2/710/687/695/1013/1014/	0	7416550f6b3bb266a5408c2d8a6faaae	1	1
+1392	1	1	5	0	0	1015	1795897551	1015	966	slash/c/exponential/exponential-6-0-15-what-a-content-management-system-release-looks-like	/1/2/710/687/966/1015/	0	92bf32b1ece623f14d69aaa8a4406925	4	1
+1393	1	1	5	0	0	1016	1796966761	1016	893	slash/c/diggclone/diggclone-run-your-own-community-news-site	/1/2/710/687/893/1016/	0	675d621483a1e33882830f4d24f2baaa	4	1
+1394	1	1	6	0	0	1017	1796966761	1017	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/i-tried-this	/1/2/710/687/893/1016/1017/	0	549f6afd080ca0c346168daea9853d92	1	1
+1395	1	1	6	0	0	1018	1796966761	1018	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/i-tried-this2	/1/2/710/687/893/1016/1018/	0	e0d6f514d4c5f55823b2b751c32ff2b2	1	1
+1396	1	1	6	0	0	1019	1796966761	1019	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/thanks-for-sharing	/1/2/710/687/893/1016/1019/	0	b76df897876fb4b9b457f1b6beb343bd	1	1
+1397	1	1	6	0	0	1020	1796966761	1020	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/bookmarked	/1/2/710/687/893/1016/1020/	0	e09d2fd1135a3f1475eda9931dec1204	1	1
+1398	1	1	6	0	0	1021	1796966761	1021	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/great-find	/1/2/710/687/893/1016/1021/	0	bbb9d246024482eb69983909b9e7b08b	1	1
+1399	1	1	6	0	0	1022	1796966761	1022	1016	slash/c/diggclone/diggclone-run-your-own-community-news-site/bookmarked2	/1/2/710/687/893/1016/1022/	0	7551f4a37a164b7b92ae73f3c30ccf88	1	1
+1400	1	1	5	0	0	1023	1796966762	1023	908	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard	/1/2/710/687/908/1023/	0	d0e1334d8acf32d64fe69cd8b79cfd85	4	1
+1401	1	1	6	0	0	1024	1796966762	1024	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/thanks-for-sharing	/1/2/710/687/908/1023/1024/	0	a85205e83459501b0c6ada97778edc86	1	1
+1402	1	1	6	0	0	1025	1796966762	1025	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/i-tried-this	/1/2/710/687/908/1023/1025/	0	f77aba279a2455049d0f7b2bbfad5454	1	1
+1403	1	1	6	0	0	1026	1796966762	1026	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/great-find	/1/2/710/687/908/1023/1026/	0	963958cb41a3c79a1c176a8bb9408024	1	1
+1404	1	1	6	0	0	1027	1796966762	1027	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/good-read	/1/2/710/687/908/1023/1027/	0	83bf7a586d7132ba8c3e3d40f525fe3a	1	1
+1405	1	1	6	0	0	1028	1796966762	1028	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/great-find2	/1/2/710/687/908/1023/1028/	0	9b9ac7465898e8ef6c31a036c9c63455	1	1
+1406	1	1	6	0	0	1029	1796966762	1029	1023	slash/c/space/how-to-spot-the-international-space-station-from-your-backyard/question	/1/2/710/687/908/1023/1029/	0	5b98bb1ae7995b8261d8b6276624959d	1	1
+1407	1	1	5	0	0	1030	1796966763	1030	919	slash/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades	/1/2/710/687/919/1030/	0	7576a9f8b6ea997165966fcf32c64153	4	1
+1408	1	1	6	0	0	1031	1796966763	1031	1030	slash/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades/great-find	/1/2/710/687/919/1030/1031/	0	901324dfa04c045a992992dffd51674c	1	1
+1409	1	1	6	0	0	1032	1796966763	1032	1030	slash/c/nasa/the-voyager-probes-are-still-talking-to-us-after-decades/i-tried-this	/1/2/710/687/919/1030/1032/	0	bc370e68d989c19725ca48da3c02a798	1	1
+1410	1	1	5	0	0	1033	1796966763	1033	913	slash/c/python/a-gentle-introduction-to-python-virtual-environments	/1/2/710/687/913/1033/	0	593fa5b0ed499e3c36b398b607c87d61	4	1
+1411	1	1	6	0	0	1034	1796966763	1034	1033	slash/c/python/a-gentle-introduction-to-python-virtual-environments/great-find	/1/2/710/687/913/1033/1034/	0	d873800c30d83672848029f66a7f66b8	1	1
+1412	1	1	5	0	0	1035	1796966764	1035	914	slash/c/privacy/what-your-phone-shares-when-you-are-not-looking	/1/2/710/687/914/1035/	0	70b07fadfdbd96c762c3f4304959d1d0	4	1
+1413	1	1	6	0	0	1036	1796966764	1036	1035	slash/c/privacy/what-your-phone-shares-when-you-are-not-looking/thanks-for-sharing	/1/2/710/687/914/1035/1036/	0	308e6d5c2d4ad91ad35478025394d57f	1	1
+1414	1	1	6	0	0	1037	1796966764	1037	1035	slash/c/privacy/what-your-phone-shares-when-you-are-not-looking/thanks-for-sharing2	/1/2/710/687/914/1035/1037/	0	39b1d23033a68552fabf5b3fa077596f	1	1
+1415	1	1	6	0	0	1038	1796966764	1038	1035	slash/c/privacy/what-your-phone-shares-when-you-are-not-looking/great-find	/1/2/710/687/914/1035/1038/	0	73115fd171aecdb4e906221c6a533ef7	1	1
+1416	1	1	6	0	0	1039	1796966764	1039	1035	slash/c/privacy/what-your-phone-shares-when-you-are-not-looking/more-like-this-please	/1/2/710/687/914/1035/1039/	0	edaef0a625422569ebadbc6ce42ab891	1	1
+1417	1	1	5	0	0	1040	1796966766	1040	911	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good	/1/2/710/687/911/1040/	0	817086f052b21de5b10b4f514d1140ae	4	1
+1418	1	1	6	0	0	1041	1796966765	1041	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/i-tried-this	/1/2/710/687/911/1040/1041/	0	9ee07da033e566913c0ff74dd5d87332	1	1
+1419	1	1	6	0	0	1042	1796966765	1042	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/interesting	/1/2/710/687/911/1040/1042/	0	2e96cdad3dfdc8c4f91ce7146fb78e63	1	1
+1420	1	1	6	0	0	1043	1796966765	1043	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/interesting2	/1/2/710/687/911/1040/1043/	0	57ff1537fc338d72f033599bde3d1372	1	1
+1421	1	1	6	0	0	1044	1796966766	1044	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/great-find	/1/2/710/687/911/1040/1044/	0	d3a61cc02cc55daf57f7b985bbb44b4b	1	1
+1422	1	1	6	0	0	1045	1796966766	1045	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/i-tried-this2	/1/2/710/687/911/1040/1045/	0	f9bf62f6d8a2877678adddfee1454707	1	1
+1423	1	1	6	0	0	1046	1796966766	1046	1040	slash/c/robotics/robot-vacuum-maps-are-getting-surprisingly-good/thanks-for-sharing	/1/2/710/687/911/1040/1046/	0	bed84959038b775eae96208216872e6e	1	1
+1424	1	1	5	0	0	1047	1796495151	1047	918	slash/c/open-source/what-the-gnu-general-public-license-actually-asks-of-you	/1/2/710/687/918/1047/	0	848e867542c130bf64e5c53d77510f55	4	1
+1425	1	1	5	0	0	1048	1796966767	1048	923	slash/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone	/1/2/710/687/923/1048/	0	41d99dbf7f29be441c429960524e8481	4	1
+1426	1	1	6	0	0	1049	1796966767	1049	1048	slash/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/interesting	/1/2/710/687/923/1048/1049/	0	bf28fb0ea1ea3346581ca97d11f2045f	1	1
+1427	1	1	6	0	0	1050	1796966767	1050	1048	slash/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/thanks-for-sharing	/1/2/710/687/923/1048/1050/	0	15cfab5ca059c64decc0743b1c0c784a	1	1
+1428	1	1	6	0	0	1051	1796966767	1051	1048	slash/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/interesting2	/1/2/710/687/923/1048/1051/	0	2458d2ed560d3c56e9ed44d5682e6720	1	1
+1429	1	1	6	0	0	1052	1796966767	1052	1048	slash/c/mathematics/the-monty-hall-problem-still-fools-almost-everyone/great-find	/1/2/710/687/923/1048/1052/	0	02546a42b726fc61fff2d58751a1a139	1	1
+1430	1	1	5	0	0	1053	1796966768	1053	692	slash/c/gaming/speedrunners-find-a-new-shortcut-in-a-twenty-year-old-platformer	/1/2/710/687/692/1053/	0	4ff8271e0fccc557b2c7fec1261286ad	4	1
+1431	1	1	6	0	0	1054	1796966768	1054	1053	slash/c/gaming/speedrunners-find-a-new-shortcut-in-a-twenty-year-old-platformer/bookmarked	/1/2/710/687/692/1053/1054/	0	f2cf0d60eb6ab8b223185bbef8a580a8	1	1
+1432	1	1	5	0	0	1055	1796063151	1055	693	slash/c/hardware/building-a-quiet-home-server-from-spare-parts	/1/2/710/687/693/1055/	0	063753f39fd198b2dbc0f05939ac7de9	4	1
+1433	1	1	5	0	0	1056	1796966768	1056	691	slash/c/design/why-good-forms-ask-fewer-questions	/1/2/710/687/691/1056/	0	3c47b8290d71788429796c2259e5ad8d	4	1
+1434	1	1	6	0	0	1057	1796966768	1057	1056	slash/c/design/why-good-forms-ask-fewer-questions/great-find	/1/2/710/687/691/1056/1057/	0	dbe9d1b0ed2988a0158cf88e6280433f	1	1
+1435	1	1	5	0	0	1058	1795415151	1058	698	slash/c/music/musicians-share-the-cheapest-gear-that-sounds-great	/1/2/710/687/698/1058/	0	707d135482309cdf6758a624f9ffac7a	4	1
+1436	1	1	5	0	0	1059	1794857151	1059	697	slash/c/movies/the-practical-effects-behind-classic-science-fiction-films	/1/2/710/687/697/1059/	0	94d778cd5188912ad10fc3bab5abdee5	4	1
+1437	1	1	5	0	0	1060	1796966769	1060	905	slash/c/television/why-old-sitcoms-look-so-different-on-new-tvs	/1/2/710/687/905/1060/	0	f6209c683524e7759969b708f91f7e61	4	1
+1438	1	1	6	0	0	1061	1796966769	1061	1060	slash/c/television/why-old-sitcoms-look-so-different-on-new-tvs/interesting	/1/2/710/687/905/1060/1061/	0	e46ec4a1db0ddedf95b710d86a0381f9	1	1
+1439	1	1	5	0	0	1062	1796966770	1062	961	slash/c/artificial-intelligence/how-spam-filters-learned-to-read	/1/2/710/687/961/1062/	0	d4d5d8d0a7c86f9fd344673838575bcd	4	1
+1440	1	1	6	0	0	1063	1796966769	1063	1062	slash/c/artificial-intelligence/how-spam-filters-learned-to-read/i-tried-this	/1/2/710/687/961/1062/1063/	0	1974acaecb4941b9bb42949357cb8c5b	1	1
+1441	1	1	6	0	0	1064	1796966770	1064	1062	slash/c/artificial-intelligence/how-spam-filters-learned-to-read/i-tried-this2	/1/2/710/687/961/1062/1064/	0	ae6e208c73a9f925a43f732a86dfe020	1	1
+1442	1	1	5	0	0	1065	1796966771	1065	953	slash/c/cloud/backups-the-3-2-1-rule-explained	/1/2/710/687/953/1065/	0	84f81634cbf9eecb495424ca895831cd	4	1
+1443	1	1	6	0	0	1066	1796966770	1066	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/question	/1/2/710/687/953/1065/1066/	0	1ec602362ec69eaab0868ea126ba18ba	1	1
+1444	1	1	6	0	0	1067	1796966770	1067	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/thanks-for-sharing	/1/2/710/687/953/1065/1067/	0	48b15ea62b82ef42cea4aadb6b585ac8	1	1
+1445	1	1	6	0	0	1068	1796966770	1068	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/question2	/1/2/710/687/953/1065/1068/	0	b631c0bd72cb27c00d9f63ac592514bc	1	1
+1446	1	1	6	0	0	1069	1796966770	1069	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/question3	/1/2/710/687/953/1065/1069/	0	8e4caba2f32e8f4536927708ba68bf92	1	1
+1447	1	1	6	0	0	1070	1796966771	1070	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/interesting	/1/2/710/687/953/1065/1070/	0	05dc9c95f43919d0657f1ff9c85a429f	1	1
+1448	1	1	6	0	0	1071	1796966771	1071	1065	slash/c/cloud/backups-the-3-2-1-rule-explained/thanks-for-sharing2	/1/2/710/687/953/1065/1071/	0	46a2dac843c408faf947161a290314de	1	1
+1449	1	1	5	0	0	1072	1796966771	1072	946	slash/c/encryption/public-key-cryptography-in-plain-words	/1/2/710/687/946/1072/	0	7c8cb2e2e36edfc7d6a825831df408de	4	1
+1450	1	1	6	0	0	1073	1796966771	1073	1072	slash/c/encryption/public-key-cryptography-in-plain-words/interesting	/1/2/710/687/946/1072/1073/	0	13c511c09137bb63cf24d67aacd24345	1	1
+1451	1	1	6	0	0	1074	1796966771	1074	1072	slash/c/encryption/public-key-cryptography-in-plain-words/question	/1/2/710/687/946/1072/1074/	0	92ea4d2ab31c5398ab5a42fc3c50631c	1	1
+1452	1	1	6	0	0	1075	1796966771	1075	1072	slash/c/encryption/public-key-cryptography-in-plain-words/more-like-this-please	/1/2/710/687/946/1072/1075/	0	0a2a88b657593ddcf724c578743967f3	1	1
+1453	1	1	6	0	0	1076	1796966771	1076	1072	slash/c/encryption/public-key-cryptography-in-plain-words/more-like-this-please2	/1/2/710/687/946/1072/1076/	0	c3e00e8cd3a37f31cb3b3c8d26fa2683	1	1
+1454	1	1	5	0	0	1077	1795101951	1077	932	slash/c/internet/where-the-first-web-page-still-lives	/1/2/710/687/932/1077/	0	e0be059ea28d897be96722686946d501	4	1
+1455	1	1	5	0	0	1078	1796966772	1078	941	slash/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web	/1/2/710/687/941/1078/	0	5450dfb61f3c403cae97e2ae5e68df13	4	1
+1456	1	1	6	0	0	1079	1796966772	1079	1078	slash/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web/bookmarked	/1/2/710/687/941/1078/1079/	0	904972d45ce30a3240237c3365f99e0d	1	1
+1457	1	1	6	0	0	1080	1796966772	1080	1078	slash/c/firefox/browser-extensions-worth-trying-for-a-cleaner-web/bookmarked2	/1/2/710/687/941/1078/1080/	0	c9e8ed26930c5ee4d0b3a9f9769d158c	1	1
+1458	1	1	5	0	0	1081	1796966772	1081	960	slash/c/books/members-recommend-the-best-books-about-how-computers-work	/1/2/710/687/960/1081/	0	cabf83b402996a6b19c229449d338e4e	4	1
+1459	1	1	6	0	0	1082	1796966772	1082	1081	slash/c/books/members-recommend-the-best-books-about-how-computers-work/question	/1/2/710/687/960/1081/1082/	0	39c88a66bd5257fcc131fec8d10d1045	1	1
+1460	1	1	6	0	0	1083	1796966772	1083	1081	slash/c/books/members-recommend-the-best-books-about-how-computers-work/interesting	/1/2/710/687/960/1081/1083/	0	b3148ae7b655c2b81df2754cc476851d	1	1
+1461	1	1	5	0	0	1084	1796966773	1084	940	slash/c/food/the-science-of-a-perfect-loaf-of-bread	/1/2/710/687/940/1084/	0	0748a24af69d310b8a7e2880f439a0d3	4	1
+1462	1	1	6	0	0	1085	1796966773	1085	1084	slash/c/food/the-science-of-a-perfect-loaf-of-bread/question	/1/2/710/687/940/1084/1085/	0	1eff5fae997dbf530b510f988af1243d	1	1
+1463	1	1	5	0	0	1086	1795393551	1086	947	slash/c/education/free-courses-that-teach-programming-from-zero	/1/2/710/687/947/1086/	0	440a688224d0d7fa471eae04e437edbc	4	1
+1464	1	1	5	0	0	1087	1796966775	1087	945	slash/c/energy/heat-pumps-explained-without-the-jargon	/1/2/710/687/945/1087/	0	a80430c37d08f5e2f481fbc9eb0be587	4	1
+1465	1	1	6	0	0	1088	1796966774	1088	1087	slash/c/energy/heat-pumps-explained-without-the-jargon/i-tried-this	/1/2/710/687/945/1087/1088/	0	01ad494289d74832d7963b6f063855aa	1	1
+1466	1	1	6	0	0	1089	1796966774	1089	1087	slash/c/energy/heat-pumps-explained-without-the-jargon/bookmarked	/1/2/710/687/945/1087/1089/	0	618ce4b83cbb1329f2813f51e63ecbd9	1	1
+1467	1	1	6	0	0	1090	1796966774	1090	1087	slash/c/energy/heat-pumps-explained-without-the-jargon/more-like-this-please	/1/2/710/687/945/1087/1090/	0	638adbf21efefeb3ef95de828efab56f	1	1
+1468	1	1	6	0	0	1091	1796966775	1091	1087	slash/c/energy/heat-pumps-explained-without-the-jargon/interesting	/1/2/710/687/945/1087/1091/	0	b25dd501216cc51a98ae8036bf333f60	1	1
+1469	1	1	5	0	0	1092	1796966776	1092	948	slash/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red	/1/2/710/687/948/1092/	0	cfd7ddc14bca0eca02aa3d0528b93aa2	4	1
+1470	1	1	6	0	0	1093	1796966775	1093	1092	slash/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red/question	/1/2/710/687/948/1092/1093/	0	7f72abdb5a95e3697c6b12a8b142a46f	1	1
+1471	1	1	6	0	0	1094	1796966776	1094	1092	slash/c/earth-science/why-the-sky-is-blue-and-sunsets-are-red/thanks-for-sharing	/1/2/710/687/948/1092/1094/	0	b936014bed8ab08448fc2dceac8893e4	1	1
+1472	1	1	5	0	0	1095	1796966776	1095	957	slash/c/business/small-online-shops-share-what-actually-brings-customers	/1/2/710/687/957/1095/	0	a1d512c7bbc12b2ef68e996acc48c63f	4	1
+1473	1	1	6	0	0	1096	1796966776	1096	1095	slash/c/business/small-online-shops-share-what-actually-brings-customers/interesting	/1/2/710/687/957/1095/1096/	0	31c0fc19fc94650b818caf202aceaa36	1	1
+1474	1	1	6	0	0	1097	1796966776	1097	1095	slash/c/business/small-online-shops-share-what-actually-brings-customers/question	/1/2/710/687/957/1095/1097/	0	8277f85555abe7abadd5711d93940659	1	1
+1475	1	1	5	0	0	1098	1796966776	1098	920	slash/c/mobile/battery-tips-that-really-work-and-myths-that-do-not	/1/2/710/687/920/1098/	0	717764edaa1c6a3ea0778daa4d2a7587	4	1
+1476	1	1	6	0	0	1099	1796966776	1099	1098	slash/c/mobile/battery-tips-that-really-work-and-myths-that-do-not/more-like-this-please	/1/2/710/687/920/1098/1099/	0	2216c93ba08ebd17a9e532d3717c2a6a	1	1
+1477	1	1	5	0	0	1100	1796966777	1100	962	slash/c/android/getting-more-years-out-of-an-older-android-phone	/1/2/710/687/962/1100/	0	b5de8801ac33bb0d1d4d58cf6432ce47	4	1
+1478	1	1	6	0	0	1101	1796966777	1101	1100	slash/c/android/getting-more-years-out-of-an-older-android-phone/good-read	/1/2/710/687/962/1100/1101/	0	b0b37bd6e4a334056d8a9a67e1bcf27e	1	1
+1479	1	1	5	0	0	1102	1796966777	1102	934	slash/c/humor/error-messages-that-made-us-laugh	/1/2/710/687/934/1102/	0	f6f7946842f1ca27c26c1f77f2bc8f9e	4	1
+1480	1	1	6	0	0	1103	1796966777	1103	1102	slash/c/humor/error-messages-that-made-us-laugh/thanks-for-sharing	/1/2/710/687/934/1102/1103/	0	c638b9246f004807ad79f6266bd2c072	1	1
+1481	1	1	5	0	0	1104	1796966778	1104	968	slash/c/memes/the-oldest-internet-memes-explained-for-newcomers	/1/2/710/687/968/1104/	0	7f44afa4a74afbf39422032b1aa850d7	4	1
+1482	1	1	6	0	0	1105	1796966778	1105	1104	slash/c/memes/the-oldest-internet-memes-explained-for-newcomers/thanks-for-sharing	/1/2/710/687/968/1104/1105/	0	cb8fd195fd9bf80d525a283ec7a1e575	1	1
+1483	1	1	6	0	0	1106	1796966778	1106	1104	slash/c/memes/the-oldest-internet-memes-explained-for-newcomers/interesting	/1/2/710/687/968/1104/1106/	0	9d2bef7b878304d1d967de5581581bcd	1	1
+1484	1	1	5	0	0	1107	1796966778	1107	895	slash/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job	/1/2/710/687/895/1107/	0	456243787c98175ca4d34f017415485e	4	1
+1485	1	1	6	0	0	1108	1796966778	1108	1107	slash/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/interesting	/1/2/710/687/895/1107/1108/	0	d62886d7076680fa1ccf4dfc92c502fc	1	1
+1486	1	1	6	0	0	1109	1796966778	1109	1107	slash/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/bookmarked	/1/2/710/687/895/1107/1109/	0	0ac76de4938139176e17579f55c7f003	1	1
+1487	1	1	6	0	0	1110	1796966778	1110	1107	slash/c/jobs/what-hiring-managers-look-for-in-a-first-developer-job/great-find	/1/2/710/687/895/1107/1110/	0	362fbbd44f879d7aa94dc5da6cc5ff88	1	1
+1488	1	1	5	0	0	1111	1794543951	1111	952	slash/c/commodore/the-home-computer-that-taught-a-generation-to-program	/1/2/710/687/952/1111/	0	119989e4aa9b7c5162a458071672bbad	4	1
+1489	1	1	5	0	0	1112	1796966779	1112	972	slash/c/web-services/self-hosting-your-own-rss-reader	/1/2/710/687/972/1112/	0	fa450f314737a6c8cae142d1ba0fd681	4	1
+1490	1	1	6	0	0	1113	1796966779	1113	1112	slash/c/web-services/self-hosting-your-own-rss-reader/interesting	/1/2/710/687/972/1112/1113/	0	0e9999e5f2f662b001f4131fb39eec7c	1	1
+1491	1	1	6	0	0	1114	1796966779	1114	1112	slash/c/web-services/self-hosting-your-own-rss-reader/bookmarked	/1/2/710/687/972/1112/1114/	0	5ff22f5d0be36f191e7bf8b4743d7be9	1	1
+1492	1	1	6	0	0	1115	1796966779	1115	1112	slash/c/web-services/self-hosting-your-own-rss-reader/good-read	/1/2/710/687/972/1112/1115/	0	cbd31b9311e950ed17f63e7c9c1b707b	1	1
+1493	1	1	6	0	0	1116	1796966779	1116	1112	slash/c/web-services/self-hosting-your-own-rss-reader/bookmarked2	/1/2/710/687/972/1112/1116/	0	f7b9515e91ca82155e781980b2a4d51a	1	1
+1494	1	1	5	0	0	1117	1796966780	1117	974	slash/c/health/desk-stretches-for-people-who-sit-all-day	/1/2/710/687/974/1117/	0	e53051a98e73e41714d918e0515f7e7f	4	1
+1495	1	1	6	0	0	1118	1796966780	1118	1117	slash/c/health/desk-stretches-for-people-who-sit-all-day/more-like-this-please	/1/2/710/687/974/1117/1118/	0	2e044cd190101cc68ca7d678d46f89f2	1	1
+1496	1	1	5	0	0	1119	1796966780	1119	964	slash/c/events/local-meetups-are-the-best-way-to-learn-a-new-tool	/1/2/710/687/964/1119/	0	2b506585bd8da678e500259abfee9482	4	1
+1497	1	1	6	0	0	1120	1796966780	1120	1119	slash/c/events/local-meetups-are-the-best-way-to-learn-a-new-tool/thanks-for-sharing	/1/2/710/687/964/1119/1120/	0	a98eca1fe5625f55f17a7ea13e29f517	1	1
+1498	1	1	5	0	0	1121	1796966782	1121	694	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well	/1/2/710/687/694/1121/	0	9ddb85183f3d6912525cd0d1a8b9a18b	4	1
+1499	1	1	6	0	0	1122	1796966781	1122	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/thanks-for-sharing	/1/2/710/687/694/1121/1122/	0	88acf12bb2ceca7636fcfe6597cc8080	1	1
+1500	1	1	6	0	0	1123	1796966781	1123	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/thanks-for-sharing2	/1/2/710/687/694/1121/1123/	0	b383805091b83cc6bcacda0c9af29013	1	1
+1501	1	1	6	0	0	1124	1796966781	1124	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/bookmarked	/1/2/710/687/694/1121/1124/	0	8b6116f6f7d7f9c074357ca85c2accc8	1	1
+1502	1	1	6	0	0	1125	1796966782	1125	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/i-tried-this	/1/2/710/687/694/1121/1125/	0	335d82255418a956f135c33136957b1d	1	1
+1503	1	1	6	0	0	1126	1796966782	1126	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/bookmarked2	/1/2/710/687/694/1121/1126/	0	1d60c08add7b774d2254a6eb7876fffd	1	1
+1504	1	1	6	0	0	1127	1796966782	1127	1121	slash/c/links/a-list-of-useful-simple-websites-that-do-one-thing-well/question	/1/2/710/687/694/1121/1127/	0	3a18b8e650fde4a97245eb8598d2f80c	1	1
+1505	1	1	5	0	0	1128	1793597151	1128	951	slash/c/cryptocurrency/what-a-blockchain-is-in-five-sentences	/1/2/710/687/951/1128/	0	1dc1e5d3641c6b54e4b591c87286d708	4	1
 1507	1	1	3	0	0	1130	1796980575	1130	51	media/images/your-account-page-user-edit-with-the-api-keys-box	/1/43/51/1130/	0	0a874969a9eb45149a0473b01252da7c	1	1
 1508	1	1	3	0	0	1131	1796980575	1131	51	media/images/make-a-key-type-a-name-and-tick-the-boxes-your-bot-needs	/1/43/51/1131/	0	3863d37b534a4f4702d852acc08eec63	1	1
 1509	1	1	3	0	0	1132	1796980575	1132	51	media/images/your-new-key-is-shown-only-once-copy-it-now-here-the-key-is-hidden-with-x-s	/1/43/51/1132/	0	c9aa40a2f386829added5a2db10d8f33	1	1
 1510	1	1	3	0	0	1133	1796980576	1133	51	media/images/revoke-a-key-every-program-that-uses-it-stops-at-once	/1/43/51/1133/	0	ffee49d015ce2ef5321884ed5f622d45	1	1
-1511	1	2	4	0	0	1134	1796972321	1134	71	digg/about/credits	/1/2/710/71/1134/	10000	d2eedb33429ce9f5383d0775532f531f	1	1
-1512	1	2	4	0	0	1135	1796972322	1135	71	digg/about/license	/1/2/710/71/1135/	90000	df0771c978428e66bda809815602910d	1	1
-1513	1	2	4	0	0	1136	1796972323	1136	807	digg/tools/email-alerts	/1/2/710/807/1136/	9970	60d7f827730b0a886683c67901bccb98	1	1
-1515	1	1	2	0	0	1138	1796993408	1138	43	media/footer-quotes	/1/43/1138/	0	52fe1ad34f9364dcb43afd4f884faa81	1	1
+1511	1	2	4	0	0	1134	1796972321	1134	71	slash/about/credits	/1/2/710/71/1134/	10000	d2eedb33429ce9f5383d0775532f531f	1	1
+1512	1	2	4	0	0	1135	1796972322	1135	71	slash/about/license	/1/2/710/71/1135/	90000	df0771c978428e66bda809815602910d	1	1
+1513	1	2	4	0	0	1136	1796972323	1136	807	slash/tools/email-alerts	/1/2/710/807/1136/	9970	60d7f827730b0a886683c67901bccb98	1	1
+1515	1	1	2	0	0	1138	1797013096	1138	43	media/footer-quotes	/1/43/1138/	0	52fe1ad34f9364dcb43afd4f884faa81	1	1
 1516	1	1	3	0	0	1139	1796993405	1139	1138	media/footer-quotes/well-done-is-better-than-well-said-benjamin-franklin-poor-richard-s-almanack	/1/43/1138/1139/	0	f10197e18027735ccc910c15005e82b6	1	1
 1517	1	1	3	0	0	1140	1796993405	1140	1138	media/footer-quotes/lost-time-is-never-found-again-benjamin-franklin-poor-richard-s-almanack	/1/43/1138/1140/	0	471e802f905636dcaa93357b2640bf0f	1	1
 1518	1	1	3	0	0	1141	1796993405	1141	1138	media/footer-quotes/little-strokes-fell-great-oaks-benjamin-franklin-poor-richard-s-almanack	/1/43/1138/1141/	0	9704754060ccc64c2df478f4388ee4c8	1	1
@@ -10812,6 +11703,66 @@ COPY public.ezcontentobject_tree (contentobject_id, contentobject_is_published, 
 1525	1	1	3	0	0	1148	1796993407	1148	1138	media/footer-quotes/the-journey-of-a-thousand-miles-begins-with-a-single-step-lao-tzu-tao-te-ching	/1/43/1138/1148/	0	2bee4e4cff1fc067f64a960a06dd01c8	1	1
 1526	1	1	3	0	0	1149	1796993408	1149	1138	media/footer-quotes/real-knowledge-is-to-know-the-extent-of-one-s-ignorance-confucius	/1/43/1138/1149/	0	793ccfacfa50c32ae8b2eed4c71893ed	1	1
 1527	1	1	3	0	0	1150	1796993408	1150	1138	media/footer-quotes/the-man-who-moves-a-mountain-begins-by-carrying-away-small-stones-confucius	/1/43/1138/1150/	0	1c4ea25662d6060bb45a3103a4ac9aaa	1	1
+1528	1	1	3	0	0	1151	1797013150	1151	710	slash/ask	/1/2/710/1151/	100	3f6c399d4226b00dc7576ffe9eafba00	1	1
+1529	1	1	3	0	0	1152	1797013150	1152	710	slash/show	/1/2/710/1152/	101	3199846e5c5c0b4182979087a51e917f	1	1
+1530	1	1	3	0	0	1153	1797013150	1153	710	slash/past	/1/2/710/1153/	102	bafcca79c08f29caf7663be16d9167bd	1	1
+1531	1	1	3	0	0	1154	1797013150	1154	710	slash/comments	/1/2/710/1154/	103	6ef17384dfd170cb53a7636349ca1222	1	1
+1532	1	1	3	0	0	1155	1797013150	1155	710	slash/lists	/1/2/710/1155/	104	85d023a2273744131ef130cc3a03e474	1	1
+1533	1	1	3	0	0	1156	1797013150	1156	710	slash/legal	/1/2/710/1156/	105	dd848333f5c6dd4fc029afb2406aaa8b	1	1
+1534	1	1	3	0	0	1157	1797013150	1157	710	slash/credits	/1/2/710/1157/	106	fc48fa2f907cc8e7c037bf1d20dc2b91	1	1
+1535	1	1	3	0	0	1158	1797013081	1158	12	users/members/kai-terminal	/1/5/12/1158/	0	964a46d00ede218fde75fbca5d50dcce	1	1
+1536	1	1	3	0	0	1159	1797013081	1159	12	users/members/mira-kernel	/1/5/12/1159/	0	a893afef2a4a61e8c56c68d947463c11	1	1
+1537	1	1	3	0	0	1160	1797013081	1160	12	users/members/otto-patch	/1/5/12/1160/	0	7c810a2a3e72f3843aeaf7bfea20c673	1	1
+1538	1	1	3	0	0	1161	1797013082	1161	12	users/members/pia-uplink	/1/5/12/1161/	0	83d9d132e3ee1f09520997dbe53c0df3	1	1
+1539	1	1	3	0	0	1162	1797013082	1162	12	users/members/rex-compiler	/1/5/12/1162/	0	0a1f2889149787f760777f433baae8dd	1	1
+1540	1	1	3	0	0	1163	1797013083	1163	12	users/members/suki-bitflip	/1/5/12/1163/	0	1a5aaae3c85dafa4090669346031bf85	1	1
+1541	1	1	5	0	0	1164	1797013084	1164	695	slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops	/1/2/710/687/695/1164/	0	a6e6c173dcf60ef6b022e9293c283897	4	1
+1542	1	1	6	0	0	1165	1797013083	1165	1164	slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops/tried-it	/1/2/710/687/695/1164/1165/	0	a09a1e6fd8f59ac9a609fedf30c0383a	1	1
+1543	1	1	6	0	0	1166	1797013084	1166	1164	slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops/size	/1/2/710/687/695/1164/1166/	0	998de2b295a4662835fdd273a90964b9	1	1
+1544	1	1	5	0	0	1167	1797013085	1167	699	slash/c/programming/ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable	/1/2/710/687/699/1167/	0	c8101f3d73d11d3591ebd17c5e341481	4	1
+1545	1	1	6	0	0	1168	1797013084	1168	1167	slash/c/programming/ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable/small-commits	/1/2/710/687/699/1167/1168/	0	e3f3c65635b7de7bc6d21a3cfaf64196	1	1
+1546	1	1	6	0	0	1169	1797013085	1169	1167	slash/c/programming/ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable/tests-first	/1/2/710/687/699/1167/1169/	0	22030fbb9cac94af5a1393380af05061	1	1
+1547	1	1	6	0	0	1170	1797013085	1170	1167	slash/c/programming/ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable/delete-code	/1/2/710/687/699/1167/1170/	0	7bfc3111d3c4bc4368edff9ffa0bfe44	1	1
+1548	1	1	5	0	0	1171	1797013086	1171	700	slash/c/science/students-build-a-weather-station-network-from-recycled-phone-parts	/1/2/710/687/700/1171/	0	8c4f201cae2e974b729f56debb921696	4	1
+1549	1	1	6	0	0	1172	1797013086	1172	1171	slash/c/science/students-build-a-weather-station-network-from-recycled-phone-parts/open-data	/1/2/710/687/700/1171/1172/	0	eb5c4f297ab65ed2efbce089912a1a2b	1	1
+1550	1	1	5	0	0	1173	1797013087	1173	702	slash/c/security/password-managers-a-plain-language-guide-for-families	/1/2/710/687/702/1173/	0	69337e2e4907f73699a052f1523d28b2	4	1
+1551	1	1	6	0	0	1174	1797013086	1174	1173	slash/c/security/password-managers-a-plain-language-guide-for-families/sent-to-my-parents	/1/2/710/687/702/1173/1174/	0	bf694fc51d09a98b8ff432c2355e5bb5	1	1
+1552	1	1	6	0	0	1175	1797013087	1175	1173	slash/c/security/password-managers-a-plain-language-guide-for-families/recovery-codes	/1/2/710/687/702/1173/1175/	0	3f32a6a1f741cfa17bd9cd126d62c01e	1	1
+1553	1	1	5	0	0	1176	1797013087	1176	918	slash/c/open-source/show-slashnews-a-tiny-static-status-page-generator	/1/2/710/687/918/1176/	0	aaf410effb10c9438a6f46c6ddc7a7d5	4	1
+1554	1	1	6	0	0	1177	1797013087	1177	1176	slash/c/open-source/show-slashnews-a-tiny-static-status-page-generator/nice	/1/2/710/687/918/1176/1177/	0	fce17c666f50bfa90dad274f619d82c6	1	1
+1555	1	1	5	0	0	1178	1797013088	1178	693	slash/c/hardware/repair-cafe-reports-more-laptops-fixed-than-phones-for-the-first-time	/1/2/710/687/693/1178/	0	be967b70912de15e7f2b6c0875920e54	4	1
+1556	1	1	6	0	0	1179	1797013088	1179	1178	slash/c/hardware/repair-cafe-reports-more-laptops-fixed-than-phones-for-the-first-time/hinges	/1/2/710/687/693/1178/1179/	0	9d9b4c7f9494277dfc71c828a18e3bc7	1	1
+1557	1	1	5	0	0	1180	1796969876	1180	908	slash/c/space/amateur-astronomers-time-a-satellite-pass-to-the-millisecond-with-radio-receivers	/1/2/710/687/908/1180/	0	9096b161cd83f8763d291922db8dceb2	4	1
+1558	1	1	5	0	0	1181	1797013089	1181	703	slash/c/software/text-editor-turns-25-and-still-starts-in-under-a-tenth-of-a-second	/1/2/710/687/703/1181/	0	b54f9dea8e77173f8306cbfaaae6bd78	4	1
+1559	1	1	6	0	0	1182	1797013089	1182	1181	slash/c/software/text-editor-turns-25-and-still-starts-in-under-a-tenth-of-a-second/the-rule	/1/2/710/687/703/1181/1182/	0	02d0daa2d2cf8c42c3a984c13fd110bb	1	1
+1560	1	1	5	0	0	1183	1797013090	1183	699	slash/c/programming/ask-slashnews-what-was-your-first-program	/1/2/710/687/699/1183/	0	f6cd813b88efad3686cc32c0725ed9a0	4	1
+1561	1	1	6	0	0	1184	1797013090	1184	1183	slash/c/programming/ask-slashnews-what-was-your-first-program/same	/1/2/710/687/699/1183/1184/	0	1e11ca58d9cdf2427637342659d39422	1	1
+1562	1	1	6	0	0	1185	1797013090	1185	1183	slash/c/programming/ask-slashnews-what-was-your-first-program/a-calculator	/1/2/710/687/699/1183/1185/	0	2c7cd1aafad9f8b80a4612d5b73e6ae9	1	1
+1563	1	1	5	0	0	1186	1796948276	1186	932	slash/c/internet/library-opens-a-public-mirror-for-free-software-downloads	/1/2/710/687/932/1186/	0	ceb3638f67ea36878e621dce3d8be4a3	4	1
+1564	1	1	5	0	0	1187	1797013091	1187	947	slash/c/education/evening-course-teaches-retirees-to-run-their-own-home-server	/1/2/710/687/947/1187/	0	0e0bd37c2c41f8f1aeb3c1c685c31c01	4	1
+1565	1	1	6	0	0	1188	1797013091	1188	1187	slash/c/education/evening-course-teaches-retirees-to-run-their-own-home-server/great-idea	/1/2/710/687/947/1187/1188/	0	f3293d42a3d1bc4c5d32a99760f31590	1	1
+1566	1	1	5	0	0	1189	1797013092	1189	918	slash/c/open-source/show-slashnews-a-command-line-tool-that-explains-cron-lines-in-plain-words	/1/2/710/687/918/1189/	0	0e2f351bb1167fad2012474e6d830294	4	1
+1567	1	1	6	0	0	1190	1797013092	1190	1189	slash/c/open-source/show-slashnews-a-command-line-tool-that-explains-cron-lines-in-plain-words/the-trap	/1/2/710/687/918/1189/1190/	0	243632265cb33f9a98c29860f9d39a96	1	1
+1568	1	1	5	0	0	1191	1796912276	1191	945	slash/c/energy/data-center-heats-a-swimming-pool-with-its-waste-heat	/1/2/710/687/945/1191/	0	7955031166fd3546cc0eef68503847df	4	1
+1569	1	1	5	0	0	1192	1797013092	1192	692	slash/c/gaming/fans-restore-a-1990s-strategy-game-to-run-on-current-systems	/1/2/710/687/692/1192/	0	506499379f7dfbdf7ab022800debca68	4	1
+1570	1	1	6	0	0	1193	1797013092	1193	1192	slash/c/gaming/fans-restore-a-1990s-strategy-game-to-run-on-current-systems/preservation	/1/2/710/687/692/1192/1193/	0	f70fd29f5197849b9f4f63f08bf5624c	1	1
+1571	1	1	5	0	0	1194	1796883476	1194	914	slash/c/privacy/town-council-publishes-its-first-plain-language-data-protection-notice	/1/2/710/687/914/1194/	0	fc17d466fb3df65726ee70c7af642fe5	4	1
+1572	1	1	5	0	0	1195	1797013093	1195	700	slash/c/science/ask-slashnews-which-science-book-changed-how-you-think-about-computers	/1/2/710/687/700/1195/	0	23c7bd1595b69d978b5ea859451cfc71	4	1
+1573	1	1	6	0	0	1196	1797013093	1196	1195	slash/c/science/ask-slashnews-which-science-book-changed-how-you-think-about-computers/biology	/1/2/710/687/700/1195/1196/	0	e5c90b1cf49255a1bba1e6a8c3bf0038	1	1
+1574	1	1	5	0	0	1197	1797013094	1197	704	slash/c/technology/train-operator-replaces-paper-timetables-with-solar-e-ink-signs	/1/2/710/687/704/1197/	0	da9f3821b867e8b5f19e4621c1ad568f	4	1
+1575	1	1	6	0	0	1198	1797013094	1198	1197	slash/c/technology/train-operator-replaces-paper-timetables-with-solar-e-ink-signs/readable	/1/2/710/687/704/1197/1198/	0	5c828cccac22abe75c2c3fc77eb60d45	1	1
+1576	1	1	5	0	0	1199	1796840276	1199	695	slash/c/linux-unix/show-slashnews-my-shell-prompt-that-shows-the-build-status-of-the-current-branch	/1/2/710/687/695/1199/	0	f7618daf18252494f3c7dcd30f0cbcb3	4	1
+1577	1	1	5	0	0	1200	1797013095	1200	965	slash/c/worldnews/volunteers-map-every-public-drinking-fountain-in-a-large-city	/1/2/710/687/965/1200/	0	292350726922c776738d605000de985e	4	1
+1578	1	1	6	0	0	1201	1797013095	1201	1200	slash/c/worldnews/volunteers-map-every-public-drinking-fountain-in-a-large-city/summer	/1/2/710/687/965/1200/1201/	0	3b7f34c21d2c37db9a4cb12bce271c3b	1	1
+1579	1	1	5	0	0	1202	1797013095	1202	703	slash/c/software/ask-slashnews-how-do-you-test-a-backup	/1/2/710/687/703/1202/	0	e1921a2319dfbc7b00ee0479c8b6f099	4	1
+1580	1	1	6	0	0	1203	1797013095	1203	1202	slash/c/software/ask-slashnews-how-do-you-test-a-backup/monthly	/1/2/710/687/703/1202/1203/	0	74d9832d133e1e158a7294fb10ba7aca	1	1
+1581	1	1	6	0	0	1204	1797013095	1204	1202	slash/c/software/ask-slashnews-how-do-you-test-a-backup/automate	/1/2/710/687/703/1202/1204/	0	d50d569fec546efac1d40f7760697cec	1	1
+1582	1	1	3	0	0	1205	1797013095	1205	1138	media/footer-quotes/a-good-commit-message-is-a-letter-to-the-person-who-fixes-your-bug-next-year	/1/43/1138/1205/	0	09fcbc6701cbc06f3d54e06b0bdb9e16	1	1
+1583	1	1	3	0	0	1206	1797013096	1206	1138	media/footer-quotes/the-best-time-to-write-the-test-was-before-the-bug-the-second-best-time-is-now	/1/43/1138/1206/	0	5cc76e1ed668bede8e419a9ea3d6b972	1	1
+1584	1	1	3	0	0	1207	1797013096	1207	1138	media/footer-quotes/every-legacy-system-was-somebody-s-brilliant-new-idea-once	/1/43/1138/1207/	0	3a831561de380c105081fb71668d93b8	1	1
+1585	1	1	3	0	0	1208	1797013096	1208	1138	media/footer-quotes/read-the-logs-before-you-read-the-forums	/1/43/1138/1208/	0	5457a02aabd7ccb88cbc91972f24f2b8	1	1
+1586	1	1	3	0	0	1209	1797013096	1209	1138	media/footer-quotes/a-backup-you-have-never-restored-is-only-a-hope-with-a-file-name	/1/43/1138/1209/	0	f925d0b78e5affc4db1a5a1aa3cb6658	1	1
+1587	1	1	3	0	0	1210	1797013096	1210	1138	media/footer-quotes/the-quickest-server-to-secure-is-the-one-you-switched-off-on-purpose	/1/43/1138/1210/	0	dddaafe06e97349c10a3ffa194da96b4	1	1
 \.
 
 
@@ -11102,7 +12053,7 @@ COPY public.ezcontentobject_version (contentobject_id, created, creator_id, id, 
 1366	1796968105	14	2193	2	3	1796968105	1	0	2	0
 756	1796968106	14	2195	2	3	1796968106	1	0	11	0
 280	1796968106	14	2196	2	3	1796968106	1	0	10	0
-242	1796968106	14	2197	2	3	1796968106	1	0	14	0
+242	1796968106	14	2197	2	3	1796968106	3	0	14	0
 1507	1796970246	14	2209	2	3	1796970246	1	0	1	0
 1508	1796970246	14	2210	2	3	1796970246	1	0	1	0
 1509	1796970246	14	2211	2	3	1796970247	1	0	1	0
@@ -11139,6 +12090,67 @@ COPY public.ezcontentobject_version (contentobject_id, created, creator_id, id, 
 1525	1796993407	14	2259	2	3	1796993407	1	0	1	0
 1526	1796993407	14	2260	2	3	1796993407	1	0	1	0
 1527	1796993408	14	2261	2	3	1796993408	1	0	1	0
+242	1797013076	14	2262	2	3	1797013077	1	0	15	0
+1528	1797013078	14	2263	2	3	1797013078	1	0	1	0
+1529	1797013078	14	2264	2	3	1797013078	1	0	1	0
+1530	1797013078	14	2265	2	3	1797013078	1	0	1	0
+1531	1797013079	14	2266	2	3	1797013079	1	0	1	0
+1532	1797013079	14	2267	2	3	1797013079	1	0	1	0
+1533	1797013079	14	2268	2	3	1797013079	1	0	1	0
+1534	1797013080	14	2269	2	3	1797013080	1	0	1	0
+1535	1797013080	14	2270	2	3	1797013080	1	0	1	0
+1536	1797013081	14	2271	2	3	1797013081	1	0	1	0
+1537	1797013081	14	2272	2	3	1797013081	1	0	1	0
+1538	1797013082	14	2273	2	3	1797013082	1	0	1	0
+1539	1797013082	14	2274	2	3	1797013082	1	0	1	0
+1540	1797013083	14	2275	2	3	1797013083	1	0	1	0
+1541	1797009476	1535	2276	2	3	1797009476	1	0	1	0
+1542	1797010376	1537	2277	2	3	1797010376	1	0	1	0
+1543	1797011876	1540	2278	2	3	1797011876	1	0	1	0
+1544	1797005876	1539	2279	2	3	1797005876	1	0	1	0
+1545	1797006476	1536	2280	2	3	1797006476	1	0	1	0
+1546	1797008876	1370	2281	2	3	1797008876	1	0	1	0
+1547	1797010876	1538	2282	2	3	1797010876	1	0	1	0
+1548	1796998676	1538	2283	2	3	1796998676	1	0	1	0
+1549	1797000476	1373	2284	2	3	1797000476	1	0	1	0
+1550	1796991476	1536	2285	2	3	1796991476	1	0	1	0
+1551	1796992676	1539	2286	2	3	1796992676	1	0	1	0
+1552	1796995476	1376	2287	2	3	1796995476	1	0	1	0
+1553	1796984276	1540	2288	2	3	1796984276	1	0	1	0
+1554	1796984976	1535	2289	2	3	1796984976	1	0	1	0
+1555	1796977076	1537	2290	2	3	1796977076	1	0	1	0
+1556	1796979076	1371	2291	2	3	1796979076	1	0	1	0
+1557	1796969876	1535	2292	2	3	1796969876	1	0	1	0
+1558	1796962676	1536	2293	2	3	1796962676	1	0	1	0
+1559	1796964176	1537	2294	2	3	1796964176	1	0	1	0
+1560	1796955476	1538	2295	2	3	1796955476	1	0	1	0
+1561	1796955776	1539	2296	2	3	1796955776	1	0	1	0
+1562	1796958076	1540	2297	2	3	1796958076	1	0	1	0
+1563	1796948276	1539	2298	2	3	1796948276	1	0	1	0
+1564	1796941076	1540	2299	2	3	1796941076	1	0	1	0
+1565	1796941976	1536	2300	2	3	1796941976	1	0	1	0
+1566	1796926676	1537	2301	2	3	1796926676	1	0	1	0
+1567	1796927776	1538	2302	2	3	1796927776	1	0	1	0
+1568	1796912276	1535	2303	2	3	1796912276	1	0	1	0
+1569	1796897876	1538	2304	2	3	1796897876	1	0	1	0
+1570	1796899476	1539	2305	2	3	1796899476	1	0	1	0
+1571	1796883476	1536	2306	2	3	1796883476	1	0	1	0
+1572	1796869076	1539	2307	2	3	1796869076	1	0	1	0
+1573	1796871276	1537	2308	2	3	1796871276	1	0	1	0
+1574	1796854676	1540	2309	2	3	1796854676	1	0	1	0
+1575	1796855476	1535	2310	2	3	1796855476	1	0	1	0
+1576	1796840276	1537	2311	2	3	1796840276	1	0	1	0
+1577	1796825876	1538	2312	2	3	1796825876	1	0	1	0
+1578	1796828876	1540	2313	2	3	1796828876	1	0	1	0
+1579	1796811476	1535	2314	2	3	1796811476	1	0	1	0
+1580	1796811976	1536	2315	2	3	1796811976	1	0	1	0
+1581	1796815676	1539	2316	2	3	1796815676	1	0	1	0
+1582	1797013095	14	2317	2	3	1797013095	1	0	1	0
+1583	1797013095	14	2318	2	3	1797013095	1	0	1	0
+1584	1797013096	14	2319	2	3	1797013096	1	0	1	0
+1585	1797013096	14	2320	2	3	1797013096	1	0	1	0
+1586	1797013096	14	2321	2	3	1797013096	1	0	1	0
+1587	1797013096	14	2322	2	3	1797013096	1	0	1	0
 \.
 
 
@@ -12845,6 +13857,39 @@ COPY public.ezkeyword (class_id, id, keyword) FROM stdin;
 1	160	credit
 1	161	credits
 1	162	roll that credits theme song!
+47	163	rescue
+47	164	ask
+47	165	maintenance
+47	166	open data
+47	167	education
+47	168	passwords
+47	169	guide
+47	170	show
+47	171	monitoring
+47	172	repair
+47	173	right to repair
+47	174	radio
+47	175	software
+47	176	editors
+47	177	nostalgia
+47	178	internet
+47	179	mirrors
+47	180	libraries
+47	181	self-hosting
+47	182	cron
+47	183	data centers
+47	184	heat
+47	185	gaming
+47	186	preservation
+47	187	government
+47	188	technology
+47	189	e-ink
+47	190	transport
+47	191	shell
+47	192	maps
+47	193	volunteers
+47	194	backups
+47	195	operations
 \.
 
 
@@ -12861,27 +13906,37 @@ COPY public.ezkeyword_attribute_link (id, keyword_id, objectattribute_id) FROM s
 180	88	12195
 181	89	12209
 236	89	12797
+300	89	13570
 182	90	12209
 183	91	12223
+265	91	13357
+280	91	13454
 184	92	12223
 185	93	12249
 186	94	12263
 187	95	12280
 225	95	12686
+274	95	13417
 188	96	12280
 189	97	12297
 190	98	12311
+264	98	13357
+313	98	13649
 191	99	12311
 192	100	12328
 193	101	12328
 194	102	12342
 195	103	12342
+277	103	13437
 196	104	12374
 199	104	12406
+282	104	13471
 197	105	12374
+283	105	13471
 198	106	12406
 200	107	12426
 201	108	12443
+304	108	13601
 202	109	12443
 243	109	12863
 203	110	12469
@@ -12910,15 +13965,21 @@ COPY public.ezkeyword_attribute_link (id, keyword_id, objectattribute_id) FROM s
 226	132	12712
 227	133	12712
 247	133	12914
+286	133	13485
 228	134	12726
 229	135	12726
 230	136	12746
+306	136	13615
 231	137	12746
 250	137	12957
 232	138	12766
 233	139	12766
+271	139	13400
+307	139	13615
 234	140	12783
 235	141	12783
+268	141	13377
+289	141	13502
 238	142	12823
 239	143	12823
 240	144	12843
@@ -12936,10 +13997,51 @@ COPY public.ezkeyword_attribute_link (id, keyword_id, objectattribute_id) FROM s
 255	156	13014
 257	157	13031
 258	158	13031
+297	158	13553
 259	159	13063
 260	160	13111
 261	161	13111
 262	162	13111
+263	163	13357
+266	164	13377
+288	164	13502
+305	164	13615
+319	164	13680
+267	165	13377
+269	166	13400
+316	166	13663
+270	167	13400
+294	167	13536
+272	168	13417
+273	169	13417
+275	170	13437
+296	170	13553
+312	170	13649
+276	171	13437
+278	172	13454
+279	173	13454
+281	174	13471
+284	175	13485
+285	176	13485
+287	177	13502
+290	178	13522
+291	179	13522
+292	180	13522
+293	181	13536
+295	182	13553
+298	183	13570
+299	184	13570
+301	185	13584
+302	186	13584
+303	187	13601
+308	188	13632
+309	189	13632
+310	190	13632
+311	191	13649
+314	192	13663
+315	193	13663
+317	194	13680
+318	195	13680
 \.
 
 
@@ -13299,6 +14401,67 @@ COPY public.eznode_assignment (contentobject_id, contentobject_version, from_nod
 1525	1	0	1821	0	1	2	1138	2bee4e4cff1fc067f64a960a06dd01c8	0	0	1	1
 1526	1	0	1822	0	1	2	1138	793ccfacfa50c32ae8b2eed4c71893ed	0	0	1	1
 1527	1	0	1823	0	1	2	1138	1c4ea25662d6060bb45a3103a4ac9aaa	0	0	1	1
+242	15	-1	1824	0	1	2	2	1df6de7fbc5693808df13d5ab350bcc9	0	0	8	0
+1528	1	0	1825	0	1	2	710	3f6c399d4226b00dc7576ffe9eafba00	0	0	1	1
+1529	1	0	1826	0	1	2	710	3199846e5c5c0b4182979087a51e917f	0	0	1	1
+1530	1	0	1827	0	1	2	710	bafcca79c08f29caf7663be16d9167bd	0	0	1	1
+1531	1	0	1828	0	1	2	710	6ef17384dfd170cb53a7636349ca1222	0	0	1	1
+1532	1	0	1829	0	1	2	710	85d023a2273744131ef130cc3a03e474	0	0	1	1
+1533	1	0	1830	0	1	2	710	dd848333f5c6dd4fc029afb2406aaa8b	0	0	1	1
+1534	1	0	1831	0	1	2	710	fc48fa2f907cc8e7c037bf1d20dc2b91	0	0	1	1
+1535	1	0	1832	0	1	2	12	964a46d00ede218fde75fbca5d50dcce	0	0	1	1
+1536	1	0	1833	0	1	2	12	a893afef2a4a61e8c56c68d947463c11	0	0	1	1
+1537	1	0	1834	0	1	2	12	7c810a2a3e72f3843aeaf7bfea20c673	0	0	1	1
+1538	1	0	1835	0	1	2	12	83d9d132e3ee1f09520997dbe53c0df3	0	0	1	1
+1539	1	0	1836	0	1	2	12	0a1f2889149787f760777f433baae8dd	0	0	1	1
+1540	1	0	1837	0	1	2	12	1a5aaae3c85dafa4090669346031bf85	0	0	1	1
+1541	1	0	1838	0	1	2	695	a6e6c173dcf60ef6b022e9293c283897	0	0	4	1
+1542	1	0	1839	0	1	2	1164	a09a1e6fd8f59ac9a609fedf30c0383a	0	0	1	1
+1543	1	0	1840	0	1	2	1164	998de2b295a4662835fdd273a90964b9	0	0	1	1
+1544	1	0	1841	0	1	2	699	c8101f3d73d11d3591ebd17c5e341481	0	0	4	1
+1545	1	0	1842	0	1	2	1167	e3f3c65635b7de7bc6d21a3cfaf64196	0	0	1	1
+1546	1	0	1843	0	1	2	1167	22030fbb9cac94af5a1393380af05061	0	0	1	1
+1547	1	0	1844	0	1	2	1167	7bfc3111d3c4bc4368edff9ffa0bfe44	0	0	1	1
+1548	1	0	1845	0	1	2	700	8c4f201cae2e974b729f56debb921696	0	0	4	1
+1549	1	0	1846	0	1	2	1171	eb5c4f297ab65ed2efbce089912a1a2b	0	0	1	1
+1550	1	0	1847	0	1	2	702	69337e2e4907f73699a052f1523d28b2	0	0	4	1
+1551	1	0	1848	0	1	2	1173	bf694fc51d09a98b8ff432c2355e5bb5	0	0	1	1
+1552	1	0	1849	0	1	2	1173	3f32a6a1f741cfa17bd9cd126d62c01e	0	0	1	1
+1553	1	0	1850	0	1	2	918	aaf410effb10c9438a6f46c6ddc7a7d5	0	0	4	1
+1554	1	0	1851	0	1	2	1176	fce17c666f50bfa90dad274f619d82c6	0	0	1	1
+1555	1	0	1852	0	1	2	693	be967b70912de15e7f2b6c0875920e54	0	0	4	1
+1556	1	0	1853	0	1	2	1178	9d9b4c7f9494277dfc71c828a18e3bc7	0	0	1	1
+1557	1	0	1854	0	1	2	908	9096b161cd83f8763d291922db8dceb2	0	0	4	1
+1558	1	0	1855	0	1	2	703	b54f9dea8e77173f8306cbfaaae6bd78	0	0	4	1
+1559	1	0	1856	0	1	2	1181	02d0daa2d2cf8c42c3a984c13fd110bb	0	0	1	1
+1560	1	0	1857	0	1	2	699	f6cd813b88efad3686cc32c0725ed9a0	0	0	4	1
+1561	1	0	1858	0	1	2	1183	1e11ca58d9cdf2427637342659d39422	0	0	1	1
+1562	1	0	1859	0	1	2	1183	2c7cd1aafad9f8b80a4612d5b73e6ae9	0	0	1	1
+1563	1	0	1860	0	1	2	932	ceb3638f67ea36878e621dce3d8be4a3	0	0	4	1
+1564	1	0	1861	0	1	2	947	0e0bd37c2c41f8f1aeb3c1c685c31c01	0	0	4	1
+1565	1	0	1862	0	1	2	1187	f3293d42a3d1bc4c5d32a99760f31590	0	0	1	1
+1566	1	0	1863	0	1	2	918	0e2f351bb1167fad2012474e6d830294	0	0	4	1
+1567	1	0	1864	0	1	2	1189	243632265cb33f9a98c29860f9d39a96	0	0	1	1
+1568	1	0	1865	0	1	2	945	7955031166fd3546cc0eef68503847df	0	0	4	1
+1569	1	0	1866	0	1	2	692	506499379f7dfbdf7ab022800debca68	0	0	4	1
+1570	1	0	1867	0	1	2	1192	f70fd29f5197849b9f4f63f08bf5624c	0	0	1	1
+1571	1	0	1868	0	1	2	914	fc17d466fb3df65726ee70c7af642fe5	0	0	4	1
+1572	1	0	1869	0	1	2	700	23c7bd1595b69d978b5ea859451cfc71	0	0	4	1
+1573	1	0	1870	0	1	2	1195	e5c90b1cf49255a1bba1e6a8c3bf0038	0	0	1	1
+1574	1	0	1871	0	1	2	704	da9f3821b867e8b5f19e4621c1ad568f	0	0	4	1
+1575	1	0	1872	0	1	2	1197	5c828cccac22abe75c2c3fc77eb60d45	0	0	1	1
+1576	1	0	1873	0	1	2	695	f7618daf18252494f3c7dcd30f0cbcb3	0	0	4	1
+1577	1	0	1874	0	1	2	965	292350726922c776738d605000de985e	0	0	4	1
+1578	1	0	1875	0	1	2	1200	3b7f34c21d2c37db9a4cb12bce271c3b	0	0	1	1
+1579	1	0	1876	0	1	2	703	e1921a2319dfbc7b00ee0479c8b6f099	0	0	4	1
+1580	1	0	1877	0	1	2	1202	74d9832d133e1e158a7294fb10ba7aca	0	0	1	1
+1581	1	0	1878	0	1	2	1202	d50d569fec546efac1d40f7760697cec	0	0	1	1
+1582	1	0	1879	0	1	2	1138	09fcbc6701cbc06f3d54e06b0bdb9e16	0	0	1	1
+1583	1	0	1880	0	1	2	1138	5cc76e1ed668bede8e419a9ea3d6b972	0	0	1	1
+1584	1	0	1881	0	1	2	1138	3a831561de380c105081fb71668d93b8	0	0	1	1
+1585	1	0	1882	0	1	2	1138	5457a02aabd7ccb88cbc91972f24f2b8	0	0	1	1
+1586	1	0	1883	0	1	2	1138	f925d0b78e5affc4db1a5a1aa3cb6658	0	0	1	1
+1587	1	0	1884	0	1	2	1138	dddaafe06e97349c10a3ffa194da96b4	0	0	1	1
 \.
 
 
@@ -13872,8 +15035,8 @@ COPY public.ezpolicy_limitation_value (id, limitation_id, value) FROM stdin;
 1440	786	31
 1441	787	1
 1442	787	3
-1443	788	3966627288
-1444	789	3966627288
+1443	788	2646678708
+1444	789	2646678708
 1445	790	publish
 1446	790	read
 1447	790	vote
@@ -14075,110 +15238,110 @@ COPY public.ezrole (id, is_new, name, value, version) FROM stdin;
 --
 
 COPY public.ezrss_export (access_url, active, created, creator_id, description, id, image_id, main_node_only, modified, modifier_id, node_id, number_of_objects, opml_head, podcast_head, rss_version, site_access, status, title, url) FROM stdin;
-digg	1	1712112542	14	diggClone main atom feed	1	0	1	1796971679	14	0	50			ATOM	clone	1	diggClone	
-all	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	112	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / all	
-ads	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	113	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / ads	
-amd	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	114	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / amd	
-android	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	115	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / android	
-apple	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	116	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / apple	
-apps	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	117	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / apps	
-artificial-intelligence	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	118	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / artificial intelligence	
-books	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	119	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / books	
-bugs-debugging	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	120	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / bugs & debugging	
-build	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	121	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / build	
-business	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	122	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / business	
-canada	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	123	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / canada	
-china	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	124	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / china	
-chrome	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	125	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / chrome	
-classifieds	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	126	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / classifieds	
-cloud	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	127	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / cloud	
-commodore	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	128	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / commodore	
-cryptocurrency	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	129	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / cryptocurrency	
-cybercrime	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	130	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / cybercrime	
-deals	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	131	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / deals	
-democrats	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	132	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / democrats	
-design	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	133	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / design	
-digg-category	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	134	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / digg	
-diggclone	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	135	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / diggClone	
-earth-science	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	136	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / earth science	
-education	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	137	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / education	
-encryption	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	138	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / encryption	
-energy	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	139	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / energy	
-european-union	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	140	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / european union	
-events	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	141	0	1	1796971679	14	0	250			ATOM	clone	1	Websites / digg / c / events	
-exponential	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	142	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / exponential	
-facebook	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	143	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / facebook	
-finance	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	144	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / finance	
-firefox	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	145	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / firefox	
-food	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	146	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / food	
-fps-games	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	147	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / fps games	
-gaming	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	148	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / gaming	
-gnu	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	149	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / gnu	
-google	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	150	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / google	
-government	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	151	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / government	
-graphics	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	152	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / graphics	
-hardware	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	153	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / hardware	
-health	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	154	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / health	
-humor	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	155	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / humor	
-idle	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	156	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / idle	
-images	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	157	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / images	
-internet	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	158	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / internet	
-ios	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	159	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / ios	
-iphone	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	160	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / iphone	
-it	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	161	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / it	
-java	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	162	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / java	
-jobs	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	163	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / jobs	
-legal	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	164	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / legal	
-links	1	1796971385	14	Feed of User Submitted Content Submitted to diggClone	165	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / links	
-linux	1	1796971385	14	Feed of User Submitted Content Submitted to diggClone	166	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / linux	
-linux-unix	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	167	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / linux-unix	
-macos	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	168	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / macos	
-mars	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	169	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / mars	
-mathematics	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	170	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / mathematics	
-memes	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	171	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / memes	
-microsoft	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	172	0	1	1796971680	14	0	250			ATOM	clone	1	Websites / digg / c / microsoft	
-military	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	173	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / military	
-mobile	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	174	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / mobile	
-mods	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	175	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / mods	
-movies	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	176	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / movies	
-music	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	177	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / music	
-nasa	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	178	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / nasa	
-news	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	179	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / news	
-open-source	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	180	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / open source	
-operating-systems	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	181	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / operating systems	
-oracle	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	182	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / oracle	
-piracy	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	183	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / piracy	
-privacy	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	184	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / privacy	
-programming	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	185	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / programming	
-python	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	186	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / python	
-republicans	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	187	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / republicans	
-robotics	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	188	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / robotics	
-robots	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	189	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / robots	
-sci-fi	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	190	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / sci-fi	
-science	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	191	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / science	
-security	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	192	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / security	
-social-media	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	193	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / social media	
-software	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	194	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / software	
-space	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	195	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / space	
-star-wars	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	196	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / star wars	
-supercomputing	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	197	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / supercomputing	
-technology	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	198	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / technology	
-television	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	199	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / television	
-transportation	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	200	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / transportation	
-tv	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	201	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / tv	
-ubuntu	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	202	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / ubuntu	
-united-kingdom	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	203	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / united kingdom	
-united-states	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	204	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / united states	
-videos	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	205	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / videos	
-virtualization	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	206	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / virtualization	
-visuals	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	207	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / visuals	
-web-services	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	208	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / web services	
-wikipedia	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	209	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / wikipedia	
-windows	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	210	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / windows	
-wireless	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	211	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / wireless	
-worldnews	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	212	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / worldnews	
-xbox	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	213	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / xbox	
-yro	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	214	0	1	1796971681	14	0	250			ATOM	clone	1	Websites / digg / c / yro	
+main	1	1712112542	14	diggClone main atom feed	1	0	1	1796971679	14	0	50			ATOM	clone	1	slash	
+all	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	112	0	1	1796971679	14	0	250			ATOM	clone	1	slash / all	
+ads	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	113	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / ads	
+amd	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	114	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / amd	
+android	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	115	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / android	
+apple	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	116	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / apple	
+apps	1	1796971381	14	Feed of User Submitted Content Submitted to diggClone	117	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / apps	
+artificial-intelligence	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	118	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / artificial intelligence	
+books	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	119	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / books	
+bugs-debugging	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	120	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / bugs & debugging	
+build	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	121	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / build	
+business	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	122	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / business	
+canada	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	123	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / canada	
+china	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	124	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / china	
+chrome	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	125	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / chrome	
+classifieds	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	126	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / classifieds	
+cloud	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	127	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / cloud	
+commodore	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	128	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / commodore	
+cryptocurrency	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	129	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / cryptocurrency	
+cybercrime	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	130	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / cybercrime	
+deals	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	131	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / deals	
+democrats	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	132	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / democrats	
+design	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	133	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / design	
+digg-category	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	134	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / digg	
+diggclone	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	135	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / diggClone	
+earth-science	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	136	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / earth science	
+education	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	137	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / education	
+encryption	1	1796971382	14	Feed of User Submitted Content Submitted to diggClone	138	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / encryption	
+energy	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	139	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / energy	
+european-union	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	140	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / european union	
+events	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	141	0	1	1796971679	14	0	250			ATOM	clone	1	slash / c / events	
+exponential	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	142	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / exponential	
+facebook	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	143	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / facebook	
+finance	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	144	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / finance	
+firefox	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	145	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / firefox	
+food	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	146	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / food	
+fps-games	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	147	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / fps games	
+gaming	1	1796971383	14	Feed of User Submitted Content Submitted to diggClone	148	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / gaming	
+gnu	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	149	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / gnu	
+google	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	150	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / google	
+government	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	151	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / government	
+graphics	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	152	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / graphics	
+hardware	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	153	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / hardware	
+health	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	154	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / health	
+humor	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	155	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / humor	
+idle	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	156	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / idle	
+images	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	157	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / images	
+internet	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	158	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / internet	
+ios	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	159	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / ios	
+iphone	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	160	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / iphone	
+it	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	161	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / it	
+java	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	162	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / java	
+jobs	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	163	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / jobs	
+legal	1	1796971384	14	Feed of User Submitted Content Submitted to diggClone	164	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / legal	
+links	1	1796971385	14	Feed of User Submitted Content Submitted to diggClone	165	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / links	
+linux	1	1796971385	14	Feed of User Submitted Content Submitted to diggClone	166	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / linux	
+linux-unix	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	167	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / linux-unix	
+macos	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	168	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / macos	
+mars	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	169	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / mars	
+mathematics	1	1796971387	14	Feed of User Submitted Content Submitted to diggClone	170	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / mathematics	
+memes	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	171	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / memes	
+microsoft	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	172	0	1	1796971680	14	0	250			ATOM	clone	1	slash / c / microsoft	
+military	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	173	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / military	
+mobile	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	174	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / mobile	
+mods	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	175	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / mods	
+movies	1	1796971388	14	Feed of User Submitted Content Submitted to diggClone	176	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / movies	
+music	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	177	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / music	
+nasa	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	178	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / nasa	
+news	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	179	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / news	
+open-source	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	180	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / open source	
+operating-systems	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	181	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / operating systems	
+oracle	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	182	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / oracle	
+piracy	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	183	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / piracy	
+privacy	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	184	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / privacy	
+programming	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	185	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / programming	
+python	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	186	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / python	
+republicans	1	1796971389	14	Feed of User Submitted Content Submitted to diggClone	187	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / republicans	
+robotics	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	188	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / robotics	
+robots	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	189	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / robots	
+sci-fi	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	190	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / sci-fi	
+science	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	191	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / science	
+security	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	192	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / security	
+social-media	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	193	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / social media	
+software	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	194	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / software	
+space	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	195	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / space	
+star-wars	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	196	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / star wars	
+supercomputing	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	197	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / supercomputing	
+technology	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	198	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / technology	
+television	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	199	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / television	
+transportation	1	1796971390	14	Feed of User Submitted Content Submitted to diggClone	200	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / transportation	
+tv	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	201	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / tv	
+ubuntu	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	202	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / ubuntu	
+united-kingdom	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	203	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / united kingdom	
+united-states	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	204	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / united states	
+videos	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	205	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / videos	
+virtualization	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	206	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / virtualization	
+visuals	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	207	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / visuals	
+web-services	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	208	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / web services	
+wikipedia	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	209	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / wikipedia	
+windows	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	210	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / windows	
+wireless	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	211	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / wireless	
+worldnews	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	212	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / worldnews	
+xbox	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	213	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / xbox	
+yro	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	214	0	1	1796971681	14	0	250			ATOM	clone	1	slash / c / yro	
 ada-reader	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	215	0	1	1796971681	14	0	250			ATOM	clone	1	Users / Members / Ada Reader	
 ben-tinker	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	216	0	1	1796971681	14	0	250			ATOM	clone	1	Users / Members / Ben Tinker	
 cleo-byte	1	1796971391	14	Feed of User Submitted Content Submitted to diggClone	217	0	1	1796971681	14	0	250			ATOM	clone	1	Users / Members / Cleo Byte	
@@ -14968,50 +16131,6 @@ COPY public.ezsearch_object_word_link (contentclass_attribute_id, contentclass_i
 243	23	94	0	119594	message	0	12713	21	12568	1709208258	1	12705
 243	23	94	0	119595	message	0	12714	22	12705	1709208258	1	12713
 243	23	94	0	119596	message	0	0	23	12713	1709208258	1	12714
-247	24	242	0	119597	name	0	12655	0	0	1709295157	1	12587
-249	24	242	0	119598	left_column	0	12590	1	12587	1709295157	1	12655
-249	24	242	0	119599	left_column	0	12579	2	12655	1709295157	1	12590
-249	24	242	0	119600	left_column	0	12568	3	12590	1709295157	1	12579
-249	24	242	0	119601	left_column	0	12715	4	12579	1709295157	1	12568
-249	24	242	0	119602	left_column	0	12716	5	12568	1709295157	1	12715
-249	24	242	0	119603	left_column	0	12582	6	12715	1709295157	1	12716
-249	24	242	0	119604	left_column	0	12717	7	12716	1709295157	1	12582
-249	24	242	0	119605	left_column	0	12584	8	12582	1709295157	1	12717
-249	24	242	0	119606	left_column	0	12568	9	12717	1709295157	1	12584
-249	24	242	0	119607	left_column	0	12582	10	12584	1709295157	1	12568
-249	24	242	0	119608	left_column	0	12718	11	12568	1709295157	1	12582
-249	24	242	0	119609	left_column	0	12559	12	12582	1709295157	1	12718
-249	24	242	0	119610	left_column	0	12719	13	12718	1709295157	1	12559
-249	24	242	0	119611	left_column	0	12592	14	12559	1709295157	1	12719
-249	24	242	0	119612	left_column	0	12720	15	12719	1709295157	1	12592
-249	24	242	0	119613	left_column	0	12714	16	12592	1709295157	1	12720
-249	24	242	0	119614	left_column	0	12721	17	12720	1709295157	1	12714
-249	24	242	0	119615	left_column	0	12722	18	12714	1709295157	1	12721
-249	24	242	0	119616	left_column	0	12568	19	12721	1709295157	1	12722
-249	24	242	0	119617	left_column	0	12723	20	12722	1709295157	1	12568
-249	24	242	0	119618	left_column	0	12641	21	12568	1709295157	1	12723
-249	24	242	0	119619	left_column	0	12587	22	12723	1709295157	1	12641
-249	24	242	0	119620	left_column	0	12724	23	12641	1709295157	1	12587
-249	24	242	0	119621	left_column	0	12725	24	12587	1709295157	1	12724
-249	24	242	0	119622	left_column	0	12726	25	12724	1709295157	1	12725
-249	24	242	0	119623	left_column	0	12727	26	12725	1709295157	1	12726
-249	24	242	0	119624	left_column	0	12568	27	12726	1709295157	1	12727
-249	24	242	0	119625	left_column	0	12559	28	12727	1709295157	1	12568
-249	24	242	0	119626	left_column	0	12590	29	12568	1709295157	1	12559
-249	24	242	0	119627	left_column	0	12597	30	12559	1709295157	1	12590
-249	24	242	0	119628	left_column	0	12598	31	12590	1709295157	1	12597
-249	24	242	0	119629	left_column	0	12728	32	12597	1709295157	1	12598
-249	24	242	0	119630	left_column	0	12729	33	12598	1709295157	1	12728
-249	24	242	0	119631	left_column	0	12590	34	12728	1709295157	1	12729
-249	24	242	0	119632	left_column	0	12568	35	12729	1709295157	1	12590
-249	24	242	0	119633	left_column	0	12730	36	12590	1709295157	1	12568
-249	24	242	0	119634	left_column	0	12684	37	12568	1709295157	1	12730
-249	24	242	0	119635	left_column	0	12559	38	12730	1709295157	1	12684
-249	24	242	0	119636	left_column	0	12719	39	12684	1709295157	1	12559
-249	24	242	0	119637	left_column	0	12618	40	12559	1709295157	1	12719
-249	24	242	0	119638	left_column	0	12592	41	12719	1709295157	1	12618
-249	24	242	0	119639	left_column	0	12731	42	12618	1709295157	1	12592
-249	24	242	0	119640	left_column	0	0	43	12592	1709295157	1	12731
 4	1	243	0	119641	name	0	0	0	0	1709216753	3	12732
 4	1	247	0	119642	name	0	0	0	0	0	3	12733
 4	1	248	0	119643	name	0	0	0	0	0	3	12734
@@ -23735,6 +24854,1233 @@ COPY public.ezsearch_object_word_link (contentclass_attribute_id, contentclass_i
 437	52	1527	0	128514	name	0	14211	10	12610	1796993408	1	13142
 437	52	1527	0	128515	name	0	14163	11	13142	1796993408	1	14211
 437	52	1527	0	128516	name	0	0	12	14211	1796993408	1	14163
+247	24	242	0	128517	name	0	12655	0	0	1709295157	1	14212
+249	24	242	0	128518	left_column	0	12590	1	14212	1709295157	1	12655
+249	24	242	0	128519	left_column	0	12579	2	12655	1709295157	1	12590
+249	24	242	0	128520	left_column	0	12568	3	12590	1709295157	1	12579
+249	24	242	0	128521	left_column	0	12715	4	12579	1709295157	1	12568
+249	24	242	0	128522	left_column	0	14213	5	12568	1709295157	1	12715
+249	24	242	0	128523	left_column	0	12582	6	12715	1709295157	1	14213
+249	24	242	0	128524	left_column	0	12717	7	14213	1709295157	1	12582
+249	24	242	0	128525	left_column	0	12584	8	12582	1709295157	1	12717
+249	24	242	0	128526	left_column	0	12568	9	12717	1709295157	1	12584
+249	24	242	0	128527	left_column	0	12582	10	12584	1709295157	1	12568
+249	24	242	0	128528	left_column	0	12718	11	12568	1709295157	1	12582
+249	24	242	0	128529	left_column	0	12559	12	12582	1709295157	1	12718
+249	24	242	0	128530	left_column	0	12719	13	12718	1709295157	1	12559
+249	24	242	0	128531	left_column	0	12592	14	12559	1709295157	1	12719
+249	24	242	0	128532	left_column	0	14214	15	12719	1709295157	1	12592
+249	24	242	0	128533	left_column	0	12714	16	12592	1709295157	1	14214
+249	24	242	0	128534	left_column	0	14215	17	14214	1709295157	1	12714
+249	24	242	0	128535	left_column	0	12722	18	12714	1709295157	1	14215
+249	24	242	0	128536	left_column	0	12568	19	14215	1709295157	1	12722
+249	24	242	0	128537	left_column	0	14216	20	12722	1709295157	1	12568
+249	24	242	0	128538	left_column	0	12641	21	12568	1709295157	1	14216
+249	24	242	0	128539	left_column	0	12587	22	14216	1709295157	1	12641
+249	24	242	0	128540	left_column	0	12724	23	12641	1709295157	1	12587
+249	24	242	0	128541	left_column	0	14217	24	12587	1709295157	1	12724
+249	24	242	0	128542	left_column	0	12726	25	12724	1709295157	1	14217
+249	24	242	0	128543	left_column	0	14218	26	14217	1709295157	1	12726
+249	24	242	0	128544	left_column	0	12568	27	12726	1709295157	1	14218
+249	24	242	0	128545	left_column	0	12559	28	14218	1709295157	1	12568
+249	24	242	0	128546	left_column	0	12590	29	12568	1709295157	1	12559
+249	24	242	0	128547	left_column	0	12597	30	12559	1709295157	1	12590
+249	24	242	0	128548	left_column	0	12598	31	12590	1709295157	1	12597
+249	24	242	0	128549	left_column	0	12728	32	12597	1709295157	1	12598
+249	24	242	0	128550	left_column	0	12729	33	12598	1709295157	1	12728
+249	24	242	0	128551	left_column	0	12590	34	12728	1709295157	1	12729
+249	24	242	0	128552	left_column	0	12568	35	12729	1709295157	1	12590
+249	24	242	0	128553	left_column	0	14219	36	12590	1709295157	1	12568
+249	24	242	0	128554	left_column	0	12684	37	12568	1709295157	1	14219
+249	24	242	0	128555	left_column	0	12559	38	14219	1709295157	1	12684
+249	24	242	0	128556	left_column	0	12719	39	12684	1709295157	1	12559
+249	24	242	0	128557	left_column	0	12618	40	12559	1709295157	1	12719
+249	24	242	0	128558	left_column	0	12592	41	12719	1709295157	1	12618
+249	24	242	0	128559	left_column	0	12731	42	12618	1709295157	1	12592
+249	24	242	0	128560	left_column	0	0	43	12592	1709295157	1	12731
+4	1	1528	0	128561	name	0	12683	0	0	1797013078	1	12682
+119	1	1528	0	128562	short_description	0	12562	1	12682	1797013078	1	12683
+119	1	1528	0	128563	short_description	0	12682	2	12683	1797013078	1	12562
+119	1	1528	0	128564	short_description	0	12568	3	12562	1797013078	1	12682
+119	1	1528	0	128565	short_description	0	12581	4	12682	1797013078	1	12568
+119	1	1528	0	128566	short_description	0	13410	5	12568	1797013078	1	12581
+119	1	1528	0	128567	short_description	0	12580	6	12581	1797013078	1	13410
+119	1	1528	0	128568	short_description	0	12652	7	13410	1797013078	1	12580
+119	1	1528	0	128569	short_description	0	13192	8	12580	1797013078	1	12652
+119	1	1528	0	128570	short_description	0	12663	9	12652	1797013078	1	13192
+119	1	1528	0	128571	short_description	0	12682	10	13192	1797013078	1	12663
+119	1	1528	0	128572	short_description	0	14220	11	12663	1797013078	1	12682
+119	1	1528	0	128573	short_description	0	12590	12	12682	1797013078	1	14220
+119	1	1528	0	128574	short_description	0	12617	13	14220	1797013078	1	12590
+119	1	1528	0	128575	short_description	0	12729	14	12590	1797013078	1	12617
+119	1	1528	0	128576	short_description	0	12626	15	12617	1797013078	1	12729
+119	1	1528	0	128577	short_description	0	0	16	12729	1797013078	1	12626
+4	1	1529	0	128578	name	0	13172	0	0	1797013078	1	12612
+119	1	1529	0	128579	short_description	0	12562	1	12612	1797013078	1	13172
+119	1	1529	0	128580	short_description	0	13528	2	13172	1797013078	1	12562
+119	1	1529	0	128581	short_description	0	12592	3	12562	1797013078	1	13528
+119	1	1529	0	128582	short_description	0	14221	4	13528	1797013078	1	12592
+119	1	1529	0	128583	short_description	0	12590	5	12592	1797013078	1	14221
+119	1	1529	0	128584	short_description	0	12612	6	14221	1797013078	1	12590
+119	1	1529	0	128585	short_description	0	13410	7	12590	1797013078	1	12612
+119	1	1529	0	128586	short_description	0	12580	8	12612	1797013078	1	13410
+119	1	1529	0	128587	short_description	0	12652	9	13410	1797013078	1	12580
+119	1	1529	0	128588	short_description	0	13192	10	12580	1797013078	1	12652
+119	1	1529	0	128589	short_description	0	12663	11	12652	1797013078	1	13192
+119	1	1529	0	128590	short_description	0	12612	12	13192	1797013078	1	12663
+119	1	1529	0	128591	short_description	0	14220	13	12663	1797013078	1	12612
+119	1	1529	0	128592	short_description	0	12590	14	12612	1797013078	1	14220
+119	1	1529	0	128593	short_description	0	12617	15	14220	1797013078	1	12590
+119	1	1529	0	128594	short_description	0	12729	16	12590	1797013078	1	12617
+119	1	1529	0	128595	short_description	0	12626	17	12617	1797013078	1	12729
+119	1	1529	0	128596	short_description	0	0	18	12729	1797013078	1	12626
+4	1	1530	0	128597	name	0	12586	0	0	1797013078	1	14222
+119	1	1530	0	128598	short_description	0	12641	1	14222	1797013078	1	12586
+119	1	1530	0	128599	short_description	0	14223	2	12586	1797013078	1	12641
+119	1	1530	0	128600	short_description	0	13232	3	12641	1797013078	1	14223
+119	1	1530	0	128601	short_description	0	14057	4	14223	1797013078	1	13232
+119	1	1530	0	128602	short_description	0	13071	5	13232	1797013078	1	14057
+119	1	1530	0	128603	short_description	0	14057	6	14057	1797013078	1	13071
+119	1	1530	0	128604	short_description	0	0	7	13071	1797013078	1	14057
+4	1	1531	0	128605	name	0	12568	0	0	1797013079	1	12607
+119	1	1531	0	128606	short_description	0	13088	1	12607	1797013079	1	12568
+119	1	1531	0	128607	short_description	0	12607	2	12568	1797013079	1	13088
+119	1	1531	0	128608	short_description	0	12624	3	13088	1797013079	1	12607
+119	1	1531	0	128609	short_description	0	13084	4	12607	1797013079	1	12624
+119	1	1531	0	128610	short_description	0	12652	5	12624	1797013079	1	13084
+119	1	1531	0	128611	short_description	0	0	6	13084	1797013079	1	12652
+4	1	1532	0	128612	name	0	13084	0	0	1797013079	1	13116
+119	1	1532	0	128613	short_description	0	12617	1	13116	1797013079	1	13084
+119	1	1532	0	128614	short_description	0	12641	2	13084	1797013079	1	12617
+119	1	1532	0	128615	short_description	0	12667	3	12617	1797013079	1	12641
+119	1	1532	0	128616	short_description	0	12583	4	12641	1797013079	1	12667
+119	1	1532	0	128617	short_description	0	12624	5	12667	1797013079	1	12583
+119	1	1532	0	128618	short_description	0	12747	6	12583	1797013079	1	12624
+119	1	1532	0	128619	short_description	0	12658	7	12624	1797013079	1	12747
+119	1	1532	0	128620	short_description	0	0	8	12747	1797013079	1	12658
+4	1	1533	0	128621	name	0	13152	0	0	1797013079	1	12888
+119	1	1533	0	128622	short_description	0	12641	1	12888	1797013079	1	13152
+119	1	1533	0	128623	short_description	0	12699	2	13152	1797013079	1	12641
+119	1	1533	0	128624	short_description	0	12592	3	12641	1797013079	1	12699
+119	1	1533	0	128625	short_description	0	12861	4	12699	1797013079	1	12592
+119	1	1533	0	128626	short_description	0	0	5	12592	1797013079	1	12861
+4	1	1534	0	128627	name	0	12568	0	0	1797013080	1	13083
+119	1	1534	0	128628	short_description	0	12644	1	13083	1797013080	1	12568
+119	1	1534	0	128629	short_description	0	12645	2	12568	1797013080	1	12644
+119	1	1534	0	128630	short_description	0	12667	3	12644	1797013080	1	12645
+119	1	1534	0	128631	short_description	0	12583	4	12645	1797013080	1	12667
+119	1	1534	0	128632	short_description	0	12668	5	12667	1797013080	1	12583
+119	1	1534	0	128633	short_description	0	12624	6	12583	1797013080	1	12668
+119	1	1534	0	128634	short_description	0	0	7	12668	1797013080	1	12624
+8	4	1535	0	128635	first_name	0	13376	0	0	1797013081	2	14224
+9	4	1535	0	128636	last_name	0	14225	1	14224	1797013081	2	13376
+12	4	1535	0	128637	user_account	0	14225	2	13376	1797013081	2	14225
+12	4	1535	0	128638	user_account	0	12561	3	14225	1797013081	2	14225
+12	4	1535	0	128639	user_account	0	0	4	14225	1797013081	2	12561
+8	4	1536	0	128640	first_name	0	12886	0	0	1797013081	2	14226
+9	4	1536	0	128641	last_name	0	14227	1	14226	1797013081	2	12886
+12	4	1536	0	128642	user_account	0	14227	2	12886	1797013081	2	14227
+12	4	1536	0	128643	user_account	0	12561	3	14227	1797013081	2	14227
+12	4	1536	0	128644	user_account	0	0	4	14227	1797013081	2	12561
+8	4	1537	0	128645	first_name	0	14229	0	0	1797013081	2	14228
+9	4	1537	0	128646	last_name	0	14230	1	14228	1797013081	2	14229
+12	4	1537	0	128647	user_account	0	14230	2	14229	1797013081	2	14230
+12	4	1537	0	128648	user_account	0	12561	3	14230	1797013081	2	14230
+12	4	1537	0	128649	user_account	0	0	4	14230	1797013081	2	12561
+8	4	1538	0	128650	first_name	0	14232	0	0	1797013082	2	14231
+9	4	1538	0	128651	last_name	0	14233	1	14231	1797013082	2	14232
+12	4	1538	0	128652	user_account	0	14233	2	14232	1797013082	2	14233
+12	4	1538	0	128653	user_account	0	12561	3	14233	1797013082	2	14233
+12	4	1538	0	128654	user_account	0	0	4	14233	1797013082	2	12561
+8	4	1539	0	128655	first_name	0	14235	0	0	1797013082	2	14234
+9	4	1539	0	128656	last_name	0	14236	1	14234	1797013082	2	14235
+12	4	1539	0	128657	user_account	0	14236	2	14235	1797013082	2	14236
+12	4	1539	0	128658	user_account	0	12561	3	14236	1797013082	2	14236
+12	4	1539	0	128659	user_account	0	0	4	14236	1797013082	2	12561
+8	4	1540	0	128660	first_name	0	14238	0	0	1797013083	2	14237
+9	4	1540	0	128661	last_name	0	14239	1	14237	1797013083	2	14238
+12	4	1540	0	128662	user_account	0	14239	2	14238	1797013083	2	14239
+12	4	1540	0	128663	user_account	0	12561	3	14239	1797013083	2	14239
+12	4	1540	0	128664	user_account	0	0	4	14239	1797013083	2	12561
+369	47	1541	0	128665	title	0	12835	0	0	1797013083	1	13142
+369	47	1541	0	128666	title	0	13757	1	13142	1797013083	1	12835
+369	47	1541	0	128667	title	0	12580	2	12835	1797013083	1	13757
+369	47	1541	0	128668	title	0	13512	3	13757	1797013083	1	12580
+369	47	1541	0	128669	title	0	14240	4	12580	1797013083	1	13512
+369	47	1541	0	128670	title	0	14241	5	13512	1797013083	1	14240
+369	47	1541	0	128671	title	0	13015	6	14240	1797013083	1	14241
+369	47	1541	0	128672	title	0	12726	7	14241	1797013083	1	13015
+369	47	1541	0	128673	title	0	14242	8	13015	1797013083	1	12726
+369	47	1541	0	128674	title	0	12624	9	12726	1797013083	1	14242
+369	47	1541	0	128675	title	0	13800	10	14242	1797013083	1	12624
+369	47	1541	0	128676	title	0	13886	11	12624	1797013083	1	13800
+369	47	1541	0	128677	title	0	13749	12	13800	1797013083	1	13886
+369	47	1541	0	128678	title	0	14243	13	13886	1797013083	1	13749
+369	47	1541	0	128679	title	0	12580	14	13749	1797013083	1	14243
+372	47	1541	0	128680	intro	0	14244	15	14243	1797013083	1	12580
+372	47	1541	0	128681	intro	0	12670	16	12580	1797013083	1	14244
+372	47	1541	0	128682	intro	0	14245	17	14244	1797013083	1	12670
+372	47	1541	0	128683	intro	0	12580	18	12670	1797013083	1	14245
+372	47	1541	0	128684	intro	0	14241	19	14245	1797013083	1	12580
+372	47	1541	0	128685	intro	0	13015	20	12580	1797013083	1	14241
+372	47	1541	0	128686	intro	0	12726	21	14241	1797013083	1	13015
+372	47	1541	0	128687	intro	0	13308	22	13015	1797013083	1	12726
+372	47	1541	0	128688	intro	0	12624	23	12726	1797013083	1	13308
+372	47	1541	0	128689	intro	0	12568	24	13308	1797013083	1	12624
+372	47	1541	0	128690	intro	0	14246	25	12624	1797013083	1	12568
+372	47	1541	0	128691	intro	0	13760	26	12568	1797013083	1	14246
+372	47	1541	0	128692	intro	0	14247	27	14246	1797013083	1	13760
+372	47	1541	0	128693	intro	0	12592	28	13760	1797013083	1	14247
+372	47	1541	0	128694	intro	0	14001	29	14247	1797013083	1	12592
+372	47	1541	0	128695	intro	0	13749	30	12592	1797013083	1	14001
+372	47	1541	0	128696	intro	0	12768	31	14001	1797013083	1	13749
+372	47	1541	0	128697	intro	0	13131	32	13749	1797013083	1	12768
+372	47	1541	0	128698	intro	0	12567	33	12768	1797013083	1	13131
+372	47	1541	0	128699	intro	0	13905	34	13131	1797013083	1	12567
+372	47	1541	0	128700	intro	0	14248	35	12567	1797013083	1	13905
+372	47	1541	0	128701	intro	0	12592	36	13905	1797013083	1	14248
+372	47	1541	0	128702	intro	0	14249	37	14248	1797013083	1	12592
+372	47	1541	0	128703	intro	0	13438	38	12592	1797013083	1	14249
+372	47	1541	0	128704	intro	0	14241	39	14249	1797013083	1	13438
+379	47	1541	0	128705	tags	0	12769	40	13438	1797013083	1	14241
+379	47	1541	0	128706	tags	0	12768	41	14241	1797013083	1	12769
+379	47	1541	0	128707	tags	0	0	42	12769	1797013083	1	12768
+196	17	1542	0	128708	subject	0	12729	0	0	1797013083	1	13790
+196	17	1542	0	128709	subject	0	14228	1	13790	1797013083	1	12729
+197	17	1542	0	128710	author	0	14229	2	12729	1797013083	1	14228
+197	17	1542	0	128711	author	0	14250	3	14228	1797013083	1	14229
+198	17	1542	0	128712	message	0	12624	4	14229	1797013083	1	14250
+198	17	1542	0	128713	message	0	12580	5	14250	1797013083	1	12624
+198	17	1542	0	128714	message	0	14251	6	12624	1797013083	1	12580
+198	17	1542	0	128715	message	0	12628	7	12580	1797013083	1	14251
+198	17	1542	0	128716	message	0	12707	8	14251	1797013083	1	12628
+198	17	1542	0	128717	message	0	14252	9	12628	1797013083	1	12707
+198	17	1542	0	128718	message	0	12606	10	12707	1797013083	1	14252
+198	17	1542	0	128719	message	0	12646	11	14252	1797013083	1	12606
+198	17	1542	0	128720	message	0	12580	12	12606	1797013083	1	12646
+198	17	1542	0	128721	message	0	13474	13	12646	1797013083	1	12580
+198	17	1542	0	128722	message	0	12568	14	12580	1797013083	1	13474
+198	17	1542	0	128723	message	0	14249	15	13474	1797013083	1	12568
+198	17	1542	0	128724	message	0	12797	16	12568	1797013083	1	14249
+198	17	1542	0	128725	message	0	12680	17	14249	1797013083	1	12797
+198	17	1542	0	128726	message	0	12744	18	12797	1797013083	1	12680
+198	17	1542	0	128727	message	0	13086	19	12680	1797013083	1	12744
+198	17	1542	0	128728	message	0	0	20	12744	1797013083	1	13086
+196	17	1543	0	128729	subject	0	14237	0	0	1797013084	1	13606
+197	17	1543	0	128730	author	0	14238	1	13606	1797013084	1	14237
+197	17	1543	0	128731	author	0	13512	2	14237	1797013084	1	14238
+198	17	1543	0	128732	message	0	14240	3	14238	1797013084	1	13512
+198	17	1543	0	128733	message	0	12718	4	13512	1797013084	1	14240
+198	17	1543	0	128734	message	0	14253	5	14240	1797013084	1	12718
+198	17	1543	0	128735	message	0	13199	6	12718	1797013084	1	14253
+198	17	1543	0	128736	message	0	14254	7	14253	1797013084	1	13199
+198	17	1543	0	128737	message	0	12598	8	13199	1797013084	1	14254
+198	17	1543	0	128738	message	0	12596	9	14254	1797013084	1	12598
+198	17	1543	0	128739	message	0	13803	10	12598	1797013084	1	12596
+198	17	1543	0	128740	message	0	12590	11	12596	1797013084	1	13803
+198	17	1543	0	128741	message	0	12791	12	13803	1797013084	1	12590
+198	17	1543	0	128742	message	0	12688	13	12590	1797013084	1	12791
+198	17	1543	0	128743	message	0	0	14	12791	1797013084	1	12688
+369	47	1544	0	128744	title	0	14220	0	0	1797013084	1	12682
+369	47	1544	0	128745	title	0	12649	1	12682	1797013084	1	14220
+369	47	1544	0	128746	title	0	13169	2	14220	1797013084	1	12649
+369	47	1544	0	128747	title	0	12714	3	12649	1797013084	1	13169
+369	47	1544	0	128748	title	0	13366	4	13169	1797013084	1	12714
+369	47	1544	0	128749	title	0	12580	5	12714	1797013084	1	13366
+369	47	1544	0	128750	title	0	13800	6	13366	1797013084	1	12580
+369	47	1544	0	128751	title	0	13886	7	12580	1797013084	1	13800
+369	47	1544	0	128752	title	0	13749	8	13800	1797013084	1	13886
+369	47	1544	0	128753	title	0	14255	9	13886	1797013084	1	13749
+369	47	1544	0	128754	title	0	14256	10	13749	1797013084	1	14255
+369	47	1544	0	128755	title	0	13199	11	14255	1797013084	1	14256
+372	47	1544	0	128756	intro	0	14257	12	14256	1797013084	1	13199
+372	47	1544	0	128757	intro	0	12580	13	13199	1797013084	1	14257
+372	47	1544	0	128758	intro	0	12670	14	14257	1797013084	1	12580
+372	47	1544	0	128759	intro	0	13218	15	12580	1797013084	1	12670
+372	47	1544	0	128760	intro	0	13336	16	12670	1797013084	1	13218
+372	47	1544	0	128761	intro	0	13716	17	13218	1797013084	1	13336
+372	47	1544	0	128762	intro	0	12641	18	13336	1797013084	1	13716
+372	47	1544	0	128763	intro	0	12675	19	13716	1797013084	1	12641
+372	47	1544	0	128764	intro	0	14258	20	12641	1797013084	1	12675
+372	47	1544	0	128765	intro	0	12598	21	12675	1797013084	1	14258
+372	47	1544	0	128766	intro	0	14259	22	14258	1797013084	1	12598
+372	47	1544	0	128767	intro	0	13366	23	12598	1797013084	1	14259
+372	47	1544	0	128768	intro	0	12729	24	14259	1797013084	1	13366
+372	47	1544	0	128769	intro	0	14260	25	13366	1797013084	1	12729
+372	47	1544	0	128770	intro	0	12567	26	12729	1797013084	1	14260
+372	47	1544	0	128771	intro	0	14030	27	14260	1797013084	1	12567
+372	47	1544	0	128772	intro	0	12682	28	12567	1797013084	1	14030
+379	47	1544	0	128773	tags	0	14261	29	14030	1797013084	1	12682
+379	47	1544	0	128774	tags	0	12629	30	12682	1797013084	1	14261
+379	47	1544	0	128775	tags	0	0	31	14261	1797013084	1	12629
+196	17	1545	0	128776	subject	0	14262	0	0	1797013084	1	13142
+196	17	1545	0	128777	subject	0	14226	1	13142	1797013084	1	14262
+197	17	1545	0	128778	author	0	12886	2	14262	1797013084	1	14226
+197	17	1545	0	128779	author	0	13142	3	14226	1797013084	1	12886
+198	17	1545	0	128780	message	0	14262	4	12886	1797013084	1	13142
+198	17	1545	0	128781	message	0	12663	5	13142	1797013084	1	14262
+198	17	1545	0	128782	message	0	13954	6	14262	1797013084	1	12663
+198	17	1545	0	128783	message	0	12726	7	12663	1797013084	1	13954
+198	17	1545	0	128784	message	0	13567	8	13954	1797013084	1	12726
+198	17	1545	0	128785	message	0	12635	9	12726	1797013084	1	13567
+198	17	1545	0	128786	message	0	12568	10	13567	1797013084	1	12635
+198	17	1545	0	128787	message	0	13957	11	12635	1797013084	1	12568
+198	17	1545	0	128788	message	0	13004	12	12568	1797013084	1	13957
+198	17	1545	0	128789	message	0	12568	13	13957	1797013084	1	13004
+198	17	1545	0	128790	message	0	13624	14	13004	1797013084	1	12568
+198	17	1545	0	128791	message	0	0	15	12568	1797013084	1	13624
+196	17	1546	0	128792	subject	0	12749	0	0	1797013085	1	14263
+196	17	1546	0	128793	subject	0	13054	1	14263	1797013085	1	12749
+197	17	1546	0	128794	author	0	13722	2	12749	1797013085	1	13054
+197	17	1546	0	128795	author	0	13141	3	13054	1797013085	1	13722
+198	17	1546	0	128796	message	0	12580	4	13722	1797013085	1	13141
+198	17	1546	0	128797	message	0	13746	5	13141	1797013085	1	12580
+198	17	1546	0	128798	message	0	13018	6	12580	1797013085	1	13746
+198	17	1546	0	128799	message	0	13084	7	13746	1797013085	1	13018
+198	17	1546	0	128800	message	0	13576	8	13018	1797013085	1	13084
+198	17	1546	0	128801	message	0	12714	9	13084	1797013085	1	13576
+198	17	1546	0	128802	message	0	12680	10	13576	1797013085	1	12714
+198	17	1546	0	128803	message	0	14264	11	12714	1797013085	1	12680
+198	17	1546	0	128804	message	0	12641	12	12680	1797013085	1	14264
+198	17	1546	0	128805	message	0	13357	13	14264	1797013085	1	12641
+198	17	1546	0	128806	message	0	12580	14	12641	1797013085	1	13357
+198	17	1546	0	128807	message	0	13886	15	13357	1797013085	1	12580
+198	17	1546	0	128808	message	0	12714	16	12580	1797013085	1	13886
+198	17	1546	0	128809	message	0	12680	17	13886	1797013085	1	12714
+198	17	1546	0	128810	message	0	14264	18	12714	1797013085	1	12680
+198	17	1546	0	128811	message	0	12641	19	12680	1797013085	1	14264
+198	17	1546	0	128812	message	0	13908	20	14264	1797013085	1	12641
+198	17	1546	0	128813	message	0	13172	21	12641	1797013085	1	13908
+198	17	1546	0	128814	message	0	0	22	13908	1797013085	1	13172
+196	17	1547	0	128815	subject	0	12674	0	0	1797013085	1	14265
+196	17	1547	0	128816	subject	0	14231	1	14265	1797013085	1	12674
+197	17	1547	0	128817	author	0	14232	2	12674	1797013085	1	14231
+197	17	1547	0	128818	author	0	14266	3	14231	1797013085	1	14232
+198	17	1547	0	128819	message	0	14267	4	14232	1797013085	1	14266
+198	17	1547	0	128820	message	0	12674	5	14266	1797013085	1	14267
+198	17	1547	0	128821	message	0	12718	6	14267	1797013085	1	12674
+198	17	1547	0	128822	message	0	12568	7	12674	1797013085	1	12718
+198	17	1547	0	128823	message	0	13914	8	12718	1797013085	1	12568
+198	17	1547	0	128824	message	0	14268	9	12568	1797013085	1	13914
+198	17	1547	0	128825	message	0	14269	10	13914	1797013085	1	14268
+198	17	1547	0	128826	message	0	13086	11	14268	1797013085	1	14269
+198	17	1547	0	128827	message	0	12718	12	14269	1797013085	1	13086
+198	17	1547	0	128828	message	0	0	13	13086	1797013085	1	12718
+369	47	1548	0	128829	title	0	12967	0	0	1797013085	1	14270
+369	47	1548	0	128830	title	0	12580	1	14270	1797013085	1	12967
+369	47	1548	0	128831	title	0	13999	2	12967	1797013085	1	12580
+369	47	1548	0	128832	title	0	13834	3	12580	1797013085	1	13999
+369	47	1548	0	128833	title	0	14271	4	13999	1797013085	1	13834
+369	47	1548	0	128834	title	0	12628	5	13834	1797013085	1	14271
+369	47	1548	0	128835	title	0	14272	6	14271	1797013085	1	12628
+369	47	1548	0	128836	title	0	13689	7	12628	1797013085	1	14272
+369	47	1548	0	128837	title	0	13899	8	14272	1797013085	1	13689
+369	47	1548	0	128838	title	0	12580	9	13689	1797013085	1	13899
+372	47	1548	0	128839	intro	0	14273	10	13899	1797013085	1	12580
+372	47	1548	0	128840	intro	0	13388	11	12580	1797013085	1	14273
+372	47	1548	0	128841	intro	0	14274	12	14273	1797013085	1	13388
+372	47	1548	0	128842	intro	0	13749	13	13388	1797013085	1	14274
+372	47	1548	0	128843	intro	0	13689	14	14274	1797013085	1	13749
+372	47	1548	0	128844	intro	0	14275	15	13749	1797013085	1	13689
+372	47	1548	0	128845	intro	0	12924	16	13689	1797013085	1	14275
+372	47	1548	0	128846	intro	0	13885	17	14275	1797013085	1	12924
+372	47	1548	0	128847	intro	0	13999	18	12924	1797013085	1	13885
+372	47	1548	0	128848	intro	0	14276	19	13885	1797013085	1	13999
+372	47	1548	0	128849	intro	0	12592	20	13999	1797013085	1	14276
+372	47	1548	0	128850	intro	0	13828	21	14276	1797013085	1	12592
+372	47	1548	0	128851	intro	0	12568	22	12592	1797013085	1	13828
+372	47	1548	0	128852	intro	0	14277	23	13828	1797013085	1	12568
+372	47	1548	0	128853	intro	0	12643	24	12568	1797013085	1	14277
+372	47	1548	0	128854	intro	0	12665	25	14277	1797013085	1	12643
+372	47	1548	0	128855	intro	0	12863	26	12643	1797013085	1	12665
+372	47	1548	0	128856	intro	0	12665	27	12665	1797013085	1	12863
+379	47	1548	0	128857	tags	0	12863	28	12863	1797013085	1	12665
+379	47	1548	0	128858	tags	0	12942	29	12665	1797013085	1	12863
+379	47	1548	0	128859	tags	0	12774	30	12863	1797013085	1	12942
+379	47	1548	0	128860	tags	0	0	31	12942	1797013085	1	12774
+196	17	1549	0	128861	subject	0	12863	0	0	1797013086	1	12665
+196	17	1549	0	128862	subject	0	13729	1	12665	1797013086	1	12863
+197	17	1549	0	128863	author	0	13730	2	12863	1797013086	1	13729
+197	17	1549	0	128864	author	0	13165	3	13729	1797013086	1	13730
+198	17	1549	0	128865	message	0	12590	4	13730	1797013086	1	13165
+198	17	1549	0	128866	message	0	12656	5	13165	1797013086	1	12590
+198	17	1549	0	128867	message	0	12568	6	12590	1797013086	1	12656
+198	17	1549	0	128868	message	0	12863	7	12656	1797013086	1	12568
+198	17	1549	0	128869	message	0	13391	8	12568	1797013086	1	12863
+198	17	1549	0	128870	message	0	12646	9	12863	1797013086	1	13391
+198	17	1549	0	128871	message	0	12601	10	13391	1797013086	1	12646
+198	17	1549	0	128872	message	0	12665	11	12646	1797013086	1	12601
+198	17	1549	0	128873	message	0	13155	12	12601	1797013086	1	12665
+198	17	1549	0	128874	message	0	0	13	12665	1797013086	1	13155
+369	47	1550	0	128875	title	0	14037	0	0	1797013086	1	13106
+369	47	1550	0	128876	title	0	12580	1	13106	1797013086	1	14037
+369	47	1550	0	128877	title	0	13766	2	14037	1797013086	1	12580
+369	47	1550	0	128878	title	0	12860	3	12580	1797013086	1	13766
+369	47	1550	0	128879	title	0	13571	4	13766	1797013086	1	12860
+369	47	1550	0	128880	title	0	12567	5	12860	1797013086	1	13571
+369	47	1550	0	128881	title	0	14278	6	13571	1797013086	1	12567
+369	47	1550	0	128882	title	0	12580	7	12567	1797013086	1	14278
+372	47	1550	0	128883	intro	0	13034	8	14278	1797013086	1	12580
+372	47	1550	0	128884	intro	0	13571	9	12580	1797013086	1	13034
+372	47	1550	0	128885	intro	0	12726	10	13034	1797013086	1	13571
+372	47	1550	0	128886	intro	0	13168	11	13571	1797013086	1	12726
+372	47	1550	0	128887	intro	0	13106	12	12726	1797013086	1	13168
+372	47	1550	0	128888	intro	0	14037	13	13168	1797013086	1	13106
+372	47	1550	0	128889	intro	0	14248	14	13106	1797013086	1	14037
+372	47	1550	0	128890	intro	0	14279	15	14037	1797013086	1	14248
+372	47	1550	0	128891	intro	0	12592	16	14248	1797013086	1	14279
+372	47	1550	0	128892	intro	0	13109	17	14279	1797013086	1	12592
+372	47	1550	0	128893	intro	0	13110	18	12592	1797013086	1	13109
+372	47	1550	0	128894	intro	0	13105	19	13109	1797013086	1	13110
+372	47	1550	0	128895	intro	0	12606	20	13110	1797013086	1	13105
+372	47	1550	0	128896	intro	0	13690	21	13105	1797013086	1	12606
+372	47	1550	0	128897	intro	0	13986	22	12606	1797013086	1	13690
+372	47	1550	0	128898	intro	0	14280	23	13690	1797013086	1	13986
+379	47	1550	0	128899	tags	0	13571	24	13986	1797013086	1	14280
+379	47	1550	0	128900	tags	0	12776	25	14280	1797013086	1	13571
+379	47	1550	0	128901	tags	0	0	26	13571	1797013086	1	12776
+196	17	1551	0	128902	subject	0	12590	0	0	1797013086	1	13459
+196	17	1551	0	128903	subject	0	12707	1	13459	1797013086	1	12590
+196	17	1551	0	128904	subject	0	14281	2	12590	1797013086	1	12707
+196	17	1551	0	128905	subject	0	14234	3	12707	1797013086	1	14281
+197	17	1551	0	128906	author	0	14235	4	14281	1797013086	1	14234
+197	17	1551	0	128907	author	0	14282	5	14234	1797013086	1	14235
+198	17	1551	0	128908	message	0	12568	6	14235	1797013086	1	14282
+198	17	1551	0	128909	message	0	13608	7	14282	1797013086	1	12568
+198	17	1551	0	128910	message	0	12641	8	12568	1797013086	1	13608
+198	17	1551	0	128911	message	0	14283	9	13608	1797013086	1	12641
+198	17	1551	0	128912	message	0	12596	10	12641	1797013086	1	14283
+198	17	1551	0	128913	message	0	14284	11	14283	1797013086	1	12596
+198	17	1551	0	128914	message	0	0	12	12596	1797013086	1	14284
+196	17	1552	0	128915	subject	0	14279	0	0	1797013087	1	14248
+196	17	1552	0	128916	subject	0	13738	1	14248	1797013087	1	14279
+197	17	1552	0	128917	author	0	13739	2	14279	1797013087	1	13738
+197	17	1552	0	128918	author	0	12568	3	13738	1797013087	1	13739
+198	17	1552	0	128919	message	0	14285	4	13739	1797013087	1	12568
+198	17	1552	0	128920	message	0	12624	5	12568	1797013087	1	14285
+198	17	1552	0	128921	message	0	14286	6	14285	1797013087	1	12624
+198	17	1552	0	128922	message	0	14248	7	12624	1797013087	1	14286
+198	17	1552	0	128923	message	0	14279	8	14286	1797013087	1	14248
+198	17	1552	0	128924	message	0	12718	9	14248	1797013087	1	14279
+198	17	1552	0	128925	message	0	12568	10	14279	1797013087	1	12718
+198	17	1552	0	128926	message	0	13174	11	12718	1797013087	1	12568
+198	17	1552	0	128927	message	0	12788	12	12568	1797013087	1	13174
+198	17	1552	0	128928	message	0	14287	13	13174	1797013087	1	12788
+198	17	1552	0	128929	message	0	13408	14	12788	1797013087	1	14287
+198	17	1552	0	128930	message	0	0	15	14287	1797013087	1	13408
+369	47	1553	0	128931	title	0	14220	0	0	1797013087	1	12612
+369	47	1553	0	128932	title	0	12580	1	12612	1797013087	1	14220
+369	47	1553	0	128933	title	0	13285	2	14220	1797013087	1	12580
+369	47	1553	0	128934	title	0	14288	3	12580	1797013087	1	13285
+369	47	1553	0	128935	title	0	13435	4	13285	1797013087	1	14288
+369	47	1553	0	128936	title	0	12658	5	14288	1797013087	1	13435
+369	47	1553	0	128937	title	0	14289	6	13435	1797013087	1	12658
+369	47	1553	0	128938	title	0	13199	7	12658	1797013087	1	14289
+372	47	1553	0	128939	intro	0	13203	8	14289	1797013087	1	13199
+372	47	1553	0	128940	intro	0	12580	9	13199	1797013087	1	13203
+372	47	1553	0	128941	intro	0	13435	10	13203	1797013087	1	12580
+372	47	1553	0	128942	intro	0	12658	11	12580	1797013087	1	13435
+372	47	1553	0	128943	intro	0	14289	12	13435	1797013087	1	12658
+372	47	1553	0	128944	intro	0	12726	13	12658	1797013087	1	14289
+372	47	1553	0	128945	intro	0	13352	14	14289	1797013087	1	12726
+372	47	1553	0	128946	intro	0	12580	15	12726	1797013087	1	13352
+372	47	1553	0	128947	intro	0	12617	16	13352	1797013087	1	12580
+372	47	1553	0	128948	intro	0	12641	17	12580	1797013087	1	12617
+372	47	1553	0	128949	intro	0	13438	18	12617	1797013087	1	12641
+372	47	1553	0	128950	intro	0	12592	19	12641	1797013087	1	13438
+372	47	1553	0	128951	intro	0	14290	20	13438	1797013087	1	12592
+372	47	1553	0	128952	intro	0	12747	21	12592	1797013087	1	14290
+372	47	1553	0	128953	intro	0	14291	22	14290	1797013087	1	12747
+372	47	1553	0	128954	intro	0	13905	23	12747	1797013087	1	14291
+372	47	1553	0	128955	intro	0	13460	24	14291	1797013087	1	13905
+372	47	1553	0	128956	intro	0	13603	25	13905	1797013087	1	13460
+372	47	1553	0	128957	intro	0	13460	26	13460	1797013087	1	13603
+372	47	1553	0	128958	intro	0	14292	27	13603	1797013087	1	13460
+372	47	1553	0	128959	intro	0	12612	28	13460	1797013087	1	14292
+379	47	1553	0	128960	tags	0	14293	29	14292	1797013087	1	12612
+379	47	1553	0	128961	tags	0	12665	30	12612	1797013087	1	14293
+379	47	1553	0	128962	tags	0	12666	31	14293	1797013087	1	12665
+379	47	1553	0	128963	tags	0	0	32	12665	1797013087	1	12666
+196	17	1554	0	128964	subject	0	14224	0	0	1797013087	1	13151
+197	17	1554	0	128965	author	0	13376	1	13151	1797013087	1	14224
+197	17	1554	0	128966	author	0	12747	2	14224	1797013087	1	13376
+198	17	1554	0	128967	message	0	14291	3	13376	1797013087	1	12747
+198	17	1554	0	128968	message	0	13905	4	12747	1797013087	1	14291
+198	17	1554	0	128969	message	0	12718	5	14291	1797013087	1	13905
+198	17	1554	0	128970	message	0	12568	6	13905	1797013087	1	12718
+198	17	1554	0	128971	message	0	12609	7	12718	1797013087	1	12568
+198	17	1554	0	128972	message	0	13373	8	12568	1797013087	1	12609
+198	17	1554	0	128973	message	0	12567	9	12609	1797013087	1	13373
+198	17	1554	0	128974	message	0	12580	10	13373	1797013087	1	12567
+198	17	1554	0	128975	message	0	13435	11	12567	1797013087	1	12580
+198	17	1554	0	128976	message	0	12658	12	12580	1797013087	1	13435
+198	17	1554	0	128977	message	0	12729	13	13435	1797013087	1	12658
+198	17	1554	0	128978	message	0	13075	14	12658	1797013087	1	12729
+198	17	1554	0	128979	message	0	12662	15	12729	1797013087	1	13075
+198	17	1554	0	128980	message	0	12608	16	13075	1797013087	1	12662
+198	17	1554	0	128981	message	0	13331	17	12662	1797013087	1	12608
+198	17	1554	0	128982	message	0	13332	18	12608	1797013087	1	13331
+198	17	1554	0	128983	message	0	12718	19	13331	1797013087	1	13332
+198	17	1554	0	128984	message	0	13252	20	13332	1797013087	1	12718
+198	17	1554	0	128985	message	0	0	21	12718	1797013087	1	13252
+369	47	1555	0	128986	title	0	14295	0	0	1797013087	1	14294
+369	47	1555	0	128987	title	0	12702	1	14294	1797013087	1	14295
+369	47	1555	0	128988	title	0	13000	2	14295	1797013087	1	12702
+369	47	1555	0	128989	title	0	14243	3	12702	1797013087	1	13000
+369	47	1555	0	128990	title	0	14296	4	13000	1797013087	1	14243
+369	47	1555	0	128991	title	0	13336	5	14243	1797013087	1	14296
+369	47	1555	0	128992	title	0	13609	6	14296	1797013087	1	13336
+369	47	1555	0	128993	title	0	12567	7	13336	1797013087	1	13609
+369	47	1555	0	128994	title	0	12568	8	13609	1797013087	1	12567
+369	47	1555	0	128995	title	0	12749	9	12567	1797013087	1	12568
+369	47	1555	0	128996	title	0	12690	10	12568	1797013087	1	12749
+369	47	1555	0	128997	title	0	12580	11	12749	1797013087	1	12690
+372	47	1555	0	128998	intro	0	14297	12	12690	1797013087	1	12580
+372	47	1555	0	128999	intro	0	14294	13	12580	1797013087	1	14297
+372	47	1555	0	129000	intro	0	14295	14	14297	1797013087	1	14294
+372	47	1555	0	129001	intro	0	13254	15	14294	1797013087	1	14295
+372	47	1555	0	129002	intro	0	12675	16	14295	1797013087	1	13254
+372	47	1555	0	129003	intro	0	14298	17	13254	1797013087	1	12675
+372	47	1555	0	129004	intro	0	12567	18	12675	1797013087	1	14298
+372	47	1555	0	129005	intro	0	12568	19	14298	1797013087	1	12567
+372	47	1555	0	129006	intro	0	13886	20	12567	1797013087	1	12568
+372	47	1555	0	129007	intro	0	14018	21	12568	1797013087	1	13886
+372	47	1555	0	129008	intro	0	14299	22	13886	1797013087	1	14018
+372	47	1555	0	129009	intro	0	12592	23	14018	1797013087	1	14299
+372	47	1555	0	129010	intro	0	14300	24	14299	1797013087	1	12592
+372	47	1555	0	129011	intro	0	12591	25	12592	1797013087	1	14300
+372	47	1555	0	129012	intro	0	12568	26	14300	1797013087	1	12591
+372	47	1555	0	129013	intro	0	12617	27	12591	1797013087	1	12568
+372	47	1555	0	129014	intro	0	14294	28	12568	1797013087	1	12617
+379	47	1555	0	129015	tags	0	12609	29	12617	1797013087	1	14294
+379	47	1555	0	129016	tags	0	12590	30	14294	1797013087	1	12609
+379	47	1555	0	129017	tags	0	14294	31	12609	1797013087	1	12590
+379	47	1555	0	129018	tags	0	12768	32	12590	1797013087	1	14294
+379	47	1555	0	129019	tags	0	0	33	14294	1797013087	1	12768
+196	17	1556	0	129020	subject	0	13055	0	0	1797013088	1	14299
+197	17	1556	0	129021	author	0	13724	1	14299	1797013088	1	13055
+197	17	1556	0	129022	author	0	14299	2	13055	1797013088	1	13724
+198	17	1556	0	129023	message	0	12680	3	13724	1797013088	1	14299
+198	17	1556	0	129024	message	0	13328	4	14299	1797013088	1	12680
+198	17	1556	0	129025	message	0	12568	5	12680	1797013088	1	13328
+198	17	1556	0	129026	message	0	12749	6	13328	1797013088	1	12568
+198	17	1556	0	129027	message	0	13183	7	12568	1797013088	1	12749
+198	17	1556	0	129028	message	0	12590	8	12749	1797013088	1	13183
+198	17	1556	0	129029	message	0	13006	9	13183	1797013088	1	12590
+198	17	1556	0	129030	message	0	12624	10	12590	1797013088	1	13006
+198	17	1556	0	129031	message	0	12707	11	13006	1797013088	1	12624
+198	17	1556	0	129032	message	0	14243	12	12624	1797013088	1	12707
+198	17	1556	0	129033	message	0	13137	13	12707	1797013088	1	14243
+198	17	1556	0	129034	message	0	0	14	14243	1797013088	1	13137
+369	47	1557	0	129035	title	0	14302	0	0	1797013088	1	14301
+369	47	1557	0	129036	title	0	12690	1	14301	1797013088	1	14302
+369	47	1557	0	129037	title	0	12580	2	14302	1797013088	1	12690
+369	47	1557	0	129038	title	0	14303	3	12690	1797013088	1	12580
+369	47	1557	0	129039	title	0	13295	4	12580	1797013088	1	14303
+369	47	1557	0	129040	title	0	12590	5	14303	1797013088	1	13295
+369	47	1557	0	129041	title	0	12568	6	13295	1797013088	1	12590
+369	47	1557	0	129042	title	0	14304	7	12590	1797013088	1	12568
+369	47	1557	0	129043	title	0	12663	8	12568	1797013088	1	14304
+369	47	1557	0	129044	title	0	14305	9	14304	1797013088	1	12663
+369	47	1557	0	129045	title	0	14306	10	12663	1797013088	1	14305
+369	47	1557	0	129046	title	0	12580	11	14305	1797013088	1	14306
+372	47	1557	0	129047	intro	0	13288	12	14306	1797013088	1	12580
+372	47	1557	0	129048	intro	0	12641	13	12580	1797013088	1	13288
+372	47	1557	0	129049	intro	0	14305	14	13288	1797013088	1	12641
+372	47	1557	0	129050	intro	0	14307	15	12641	1797013088	1	14305
+372	47	1557	0	129051	intro	0	14308	16	14305	1797013088	1	14307
+372	47	1557	0	129052	intro	0	12760	17	14307	1797013088	1	14308
+372	47	1557	0	129053	intro	0	14309	18	14308	1797013088	1	12760
+372	47	1557	0	129054	intro	0	12592	19	12760	1797013088	1	14309
+372	47	1557	0	129055	intro	0	14310	20	14309	1797013088	1	12592
+372	47	1557	0	129056	intro	0	12580	21	12592	1797013088	1	14310
+372	47	1557	0	129057	intro	0	14303	22	14310	1797013088	1	12580
+372	47	1557	0	129058	intro	0	13295	23	12580	1797013088	1	14303
+372	47	1557	0	129059	intro	0	13000	24	14303	1797013088	1	13295
+372	47	1557	0	129060	intro	0	14311	25	13295	1797013088	1	13000
+372	47	1557	0	129061	intro	0	13336	26	13000	1797013088	1	14311
+372	47	1557	0	129062	intro	0	14312	27	14311	1797013088	1	13336
+372	47	1557	0	129063	intro	0	14305	28	13336	1797013088	1	14312
+379	47	1557	0	129064	tags	0	12847	29	14312	1797013088	1	14305
+379	47	1557	0	129065	tags	0	12848	30	14305	1797013088	1	12847
+379	47	1557	0	129066	tags	0	0	31	12847	1797013088	1	12848
+369	47	1558	0	129067	title	0	12602	0	0	1797013088	1	13637
+369	47	1558	0	129068	title	0	14313	1	13637	1797013088	1	12602
+369	47	1558	0	129069	title	0	13396	2	12602	1797013088	1	14313
+369	47	1558	0	129070	title	0	12592	3	14313	1797013088	1	13396
+369	47	1558	0	129071	title	0	13075	4	13396	1797013088	1	12592
+369	47	1558	0	129072	title	0	12619	5	12592	1797013088	1	13075
+369	47	1558	0	129073	title	0	12606	6	13075	1797013088	1	12619
+369	47	1558	0	129074	title	0	12646	7	12619	1797013088	1	12606
+369	47	1558	0	129075	title	0	12580	8	12606	1797013088	1	12646
+369	47	1558	0	129076	title	0	14314	9	12646	1797013088	1	12580
+369	47	1558	0	129077	title	0	12641	10	12580	1797013088	1	14314
+369	47	1558	0	129078	title	0	12580	11	14314	1797013088	1	12641
+369	47	1558	0	129079	title	0	13060	12	12641	1797013088	1	12580
+369	47	1558	0	129080	title	0	12568	13	12580	1797013088	1	13060
+372	47	1558	0	129081	intro	0	14315	14	13060	1797013088	1	12568
+372	47	1558	0	129082	intro	0	12641	15	12568	1797013088	1	14315
+372	47	1558	0	129083	intro	0	12580	16	14315	1797013088	1	12641
+372	47	1558	0	129084	intro	0	13142	17	12641	1797013088	1	12580
+372	47	1558	0	129085	intro	0	13637	18	12580	1797013088	1	13142
+372	47	1558	0	129086	intro	0	12602	19	13142	1797013088	1	13637
+372	47	1558	0	129087	intro	0	13741	20	13637	1797013088	1	12602
+372	47	1558	0	129088	intro	0	13131	21	12602	1797013088	1	13741
+372	47	1558	0	129089	intro	0	12614	22	13741	1797013088	1	13131
+372	47	1558	0	129090	intro	0	13396	23	13131	1797013088	1	12614
+372	47	1558	0	129091	intro	0	14019	24	12614	1797013088	1	13396
+372	47	1558	0	129092	intro	0	12641	25	13396	1797013088	1	14019
+372	47	1558	0	129093	intro	0	13820	26	14019	1797013088	1	12641
+372	47	1558	0	129094	intro	0	12592	27	12641	1797013088	1	13820
+372	47	1558	0	129095	intro	0	12568	28	13820	1797013088	1	12592
+372	47	1558	0	129096	intro	0	13201	29	12592	1797013088	1	12568
+372	47	1558	0	129097	intro	0	12726	30	12568	1797013088	1	13201
+372	47	1558	0	129098	intro	0	13653	31	13201	1797013088	1	12726
+372	47	1558	0	129099	intro	0	12729	32	12726	1797013088	1	13653
+372	47	1558	0	129100	intro	0	13471	33	13653	1797013088	1	12729
+372	47	1558	0	129101	intro	0	12645	34	12729	1797013088	1	13471
+379	47	1558	0	129102	tags	0	12564	35	13471	1797013088	1	12645
+379	47	1558	0	129103	tags	0	13957	36	12645	1797013088	1	12564
+379	47	1558	0	129104	tags	0	0	37	12564	1797013088	1	13957
+196	17	1559	0	129105	subject	0	13201	0	0	1797013089	1	12568
+196	17	1559	0	129106	subject	0	14228	1	12568	1797013089	1	13201
+197	17	1559	0	129107	author	0	14229	2	13201	1797013089	1	14228
+197	17	1559	0	129108	author	0	13460	3	14228	1797013089	1	14229
+198	17	1559	0	129109	message	0	14316	4	14229	1797013089	1	13460
+198	17	1559	0	129110	message	0	12726	5	13460	1797013089	1	14316
+198	17	1559	0	129111	message	0	14317	6	14316	1797013089	1	12726
+198	17	1559	0	129112	message	0	12568	7	12726	1797013089	1	14317
+198	17	1559	0	129113	message	0	13410	8	14317	1797013089	1	12568
+198	17	1559	0	129114	message	0	13159	9	12568	1797013089	1	13410
+198	17	1559	0	129115	message	0	13201	10	13410	1797013089	1	13159
+198	17	1559	0	129116	message	0	14318	11	13159	1797013089	1	13201
+198	17	1559	0	129117	message	0	12590	12	13201	1797013089	1	14318
+198	17	1559	0	129118	message	0	13366	13	14318	1797013089	1	12590
+198	17	1559	0	129119	message	0	12567	14	12590	1797013089	1	13366
+198	17	1559	0	129120	message	0	13396	15	13366	1797013089	1	12567
+198	17	1559	0	129121	message	0	14019	16	12567	1797013089	1	13396
+198	17	1559	0	129122	message	0	0	17	13396	1797013089	1	14019
+369	47	1560	0	129123	title	0	14220	0	0	1797013089	1	12682
+369	47	1560	0	129124	title	0	12598	1	12682	1797013089	1	14220
+369	47	1560	0	129125	title	0	13194	2	14220	1797013089	1	12598
+369	47	1560	0	129126	title	0	12630	3	12598	1797013089	1	13194
+369	47	1560	0	129127	title	0	12749	4	13194	1797013089	1	12630
+369	47	1560	0	129128	title	0	13327	5	12630	1797013089	1	12749
+369	47	1560	0	129129	title	0	14319	6	12749	1797013089	1	13327
+372	47	1560	0	129130	intro	0	14320	7	13327	1797013089	1	14319
+372	47	1560	0	129131	intro	0	12707	8	14319	1797013089	1	14320
+372	47	1560	0	129132	intro	0	13189	9	14320	1797013089	1	12707
+372	47	1560	0	129133	intro	0	14321	10	12707	1797013089	1	13189
+372	47	1560	0	129134	intro	0	13569	11	13189	1797013089	1	14321
+372	47	1560	0	129135	intro	0	12568	12	14321	1797013089	1	13569
+372	47	1560	0	129136	intro	0	14322	13	13569	1797013089	1	12568
+372	47	1560	0	129137	intro	0	14323	14	12568	1797013089	1	14322
+372	47	1560	0	129138	intro	0	12568	15	14322	1797013089	1	14323
+372	47	1560	0	129139	intro	0	14324	16	14323	1797013089	1	12568
+372	47	1560	0	129140	intro	0	12598	17	12568	1797013089	1	14324
+372	47	1560	0	129141	intro	0	13194	18	14324	1797013089	1	12598
+372	47	1560	0	129142	intro	0	14325	19	12598	1797013089	1	13194
+372	47	1560	0	129143	intro	0	14326	20	13194	1797013089	1	14325
+379	47	1560	0	129144	tags	0	12682	21	14325	1797013089	1	14326
+379	47	1560	0	129145	tags	0	12629	22	14326	1797013089	1	12682
+379	47	1560	0	129146	tags	0	0	23	12682	1797013089	1	12629
+196	17	1561	0	129147	subject	0	14234	0	0	1797013090	1	13091
+197	17	1561	0	129148	author	0	14235	1	13091	1797013090	1	14234
+197	17	1561	0	129149	author	0	12580	2	14234	1797013090	1	14235
+198	17	1561	0	129150	message	0	14327	3	14235	1797013090	1	12580
+198	17	1561	0	129151	message	0	12726	4	12580	1797013090	1	14327
+198	17	1561	0	129152	message	0	14320	5	14327	1797013090	1	12726
+198	17	1561	0	129153	message	0	12707	6	12726	1797013090	1	14320
+198	17	1561	0	129154	message	0	13189	7	14320	1797013090	1	12707
+198	17	1561	0	129155	message	0	14328	8	12707	1797013090	1	13189
+198	17	1561	0	129156	message	0	12679	9	13189	1797013090	1	14328
+198	17	1561	0	129157	message	0	12744	10	14328	1797013090	1	12679
+198	17	1561	0	129158	message	0	14329	11	12679	1797013090	1	12744
+198	17	1561	0	129159	message	0	13086	12	12744	1797013090	1	14329
+198	17	1561	0	129160	message	0	0	13	14329	1797013090	1	13086
+196	17	1562	0	129161	subject	0	14330	0	0	1797013090	1	12580
+196	17	1562	0	129162	subject	0	14237	1	12580	1797013090	1	14330
+197	17	1562	0	129163	author	0	14238	2	14330	1797013090	1	14237
+197	17	1562	0	129164	author	0	12580	3	14237	1797013090	1	14238
+198	17	1562	0	129165	message	0	14330	4	14238	1797013090	1	12580
+198	17	1562	0	129166	message	0	12726	5	12580	1797013090	1	14330
+198	17	1562	0	129167	message	0	14331	6	14330	1797013090	1	12726
+198	17	1562	0	129168	message	0	12762	7	12726	1797013090	1	14331
+198	17	1562	0	129169	message	0	13047	8	14331	1797013090	1	12762
+198	17	1562	0	129170	message	0	14332	9	12762	1797013090	1	13047
+198	17	1562	0	129171	message	0	14035	10	13047	1797013090	1	14332
+198	17	1562	0	129172	message	0	12580	11	14332	1797013090	1	14035
+198	17	1562	0	129173	message	0	13574	12	14035	1797013090	1	12580
+198	17	1562	0	129174	message	0	13147	13	12580	1797013090	1	13574
+198	17	1562	0	129175	message	0	0	14	13574	1797013090	1	13147
+369	47	1563	0	129176	title	0	13210	0	0	1797013090	1	13294
+369	47	1563	0	129177	title	0	12580	1	13294	1797013090	1	13210
+369	47	1563	0	129178	title	0	13014	2	13210	1797013090	1	12580
+369	47	1563	0	129179	title	0	14333	3	12580	1797013090	1	13014
+369	47	1563	0	129180	title	0	12567	4	13014	1797013090	1	14333
+369	47	1563	0	129181	title	0	12644	5	14333	1797013090	1	12567
+369	47	1563	0	129182	title	0	12645	6	12567	1797013090	1	12644
+369	47	1563	0	129183	title	0	14334	7	12644	1797013090	1	12645
+369	47	1563	0	129184	title	0	12580	8	12645	1797013090	1	14334
+372	47	1563	0	129185	intro	0	14335	9	14334	1797013090	1	12580
+372	47	1563	0	129186	intro	0	13294	10	12580	1797013090	1	14335
+372	47	1563	0	129187	intro	0	13267	11	14335	1797013090	1	13294
+372	47	1563	0	129188	intro	0	14336	12	13294	1797013090	1	13267
+372	47	1563	0	129189	intro	0	12580	13	13267	1797013090	1	14336
+372	47	1563	0	129190	intro	0	13575	14	14336	1797013090	1	12580
+372	47	1563	0	129191	intro	0	14333	15	12580	1797013090	1	13575
+372	47	1563	0	129192	intro	0	12567	16	13575	1797013090	1	14333
+372	47	1563	0	129193	intro	0	13751	17	14333	1797013090	1	12567
+372	47	1563	0	129194	intro	0	12644	18	12567	1797013090	1	13751
+372	47	1563	0	129195	intro	0	12645	19	13751	1797013090	1	12644
+372	47	1563	0	129196	intro	0	12822	20	12644	1797013090	1	12645
+372	47	1563	0	129197	intro	0	12592	21	12645	1797013090	1	12822
+372	47	1563	0	129198	intro	0	13612	22	12822	1797013090	1	12592
+372	47	1563	0	129199	intro	0	12675	23	12592	1797013090	1	13612
+372	47	1563	0	129200	intro	0	14337	24	13612	1797013090	1	12675
+372	47	1563	0	129201	intro	0	12590	25	12675	1797013090	1	14337
+372	47	1563	0	129202	intro	0	13000	26	14337	1797013090	1	12590
+372	47	1563	0	129203	intro	0	12804	27	12590	1797013090	1	13000
+379	47	1563	0	129204	tags	0	14338	28	13000	1797013090	1	12804
+379	47	1563	0	129205	tags	0	14339	29	12804	1797013090	1	14338
+379	47	1563	0	129206	tags	0	0	30	14338	1797013090	1	14339
+369	47	1564	0	129207	title	0	14069	0	0	1797013091	1	14340
+369	47	1564	0	129208	title	0	14341	1	14340	1797013091	1	14069
+369	47	1564	0	129209	title	0	14342	2	14069	1797013091	1	14341
+369	47	1564	0	129210	title	0	12590	3	14341	1797013091	1	14342
+369	47	1564	0	129211	title	0	13149	4	14342	1797013091	1	12590
+369	47	1564	0	129212	title	0	12760	5	12590	1797013091	1	13149
+369	47	1564	0	129213	title	0	12757	6	13149	1797013091	1	12760
+369	47	1564	0	129214	title	0	13688	7	12760	1797013091	1	12757
+369	47	1564	0	129215	title	0	13599	8	12757	1797013091	1	13688
+369	47	1564	0	129216	title	0	14343	9	13688	1797013091	1	13599
+372	47	1564	0	129217	intro	0	13997	10	13599	1797013091	1	14343
+372	47	1564	0	129218	intro	0	12747	11	14343	1797013091	1	13997
+372	47	1564	0	129219	intro	0	13142	12	13997	1797013091	1	12747
+372	47	1564	0	129220	intro	0	12880	13	12747	1797013091	1	13142
+372	47	1564	0	129221	intro	0	13259	14	13142	1797013091	1	12880
+372	47	1564	0	129222	intro	0	12592	15	12880	1797013091	1	13259
+372	47	1564	0	129223	intro	0	12614	16	13259	1797013091	1	12592
+372	47	1564	0	129224	intro	0	12568	17	12592	1797013091	1	12614
+372	47	1564	0	129225	intro	0	14344	18	12614	1797013091	1	12568
+372	47	1564	0	129226	intro	0	13084	19	12568	1797013091	1	14344
+372	47	1564	0	129227	intro	0	14345	20	14344	1797013091	1	13084
+372	47	1564	0	129228	intro	0	14336	21	13084	1797013091	1	14345
+372	47	1564	0	129229	intro	0	12760	22	14345	1797013091	1	14336
+372	47	1564	0	129230	intro	0	12757	23	14336	1797013091	1	12760
+372	47	1564	0	129231	intro	0	14003	24	12760	1797013091	1	12757
+372	47	1564	0	129232	intro	0	12592	25	12757	1797013091	1	14003
+372	47	1564	0	129233	intro	0	14346	26	14003	1797013091	1	12592
+372	47	1564	0	129234	intro	0	13704	27	12592	1797013091	1	14346
+379	47	1564	0	129235	tags	0	14050	28	14346	1797013091	1	13704
+379	47	1564	0	129236	tags	0	12942	29	13704	1797013091	1	14050
+379	47	1564	0	129237	tags	0	0	30	14050	1797013091	1	12942
+196	17	1565	0	129238	subject	0	13256	0	0	1797013091	1	13565
+196	17	1565	0	129239	subject	0	14226	1	13565	1797013091	1	13256
+197	17	1565	0	129240	author	0	12886	2	13256	1797013091	1	14226
+197	17	1565	0	129241	author	0	13704	3	14226	1797013091	1	12886
+198	17	1565	0	129242	message	0	14050	4	12886	1797013091	1	13704
+198	17	1565	0	129243	message	0	12718	5	13704	1797013091	1	14050
+198	17	1565	0	129244	message	0	13005	6	14050	1797013091	1	12718
+198	17	1565	0	129245	message	0	12590	7	12718	1797013091	1	13005
+198	17	1565	0	129246	message	0	13166	8	13005	1797013091	1	12590
+198	17	1565	0	129247	message	0	12606	9	12590	1797013091	1	13166
+198	17	1565	0	129248	message	0	12580	10	13166	1797013091	1	12606
+198	17	1565	0	129249	message	0	13051	11	12606	1797013091	1	12580
+198	17	1565	0	129250	message	0	13167	12	12580	1797013091	1	13051
+198	17	1565	0	129251	message	0	13336	13	13051	1797013091	1	13167
+198	17	1565	0	129252	message	0	12628	14	13167	1797013091	1	13336
+198	17	1565	0	129253	message	0	14347	15	13336	1797013091	1	12628
+198	17	1565	0	129254	message	0	14348	16	12628	1797013091	1	14347
+198	17	1565	0	129255	message	0	0	17	14347	1797013091	1	14348
+369	47	1566	0	129256	title	0	14220	0	0	1797013091	1	12612
+369	47	1566	0	129257	title	0	12580	1	12612	1797013091	1	14220
+369	47	1566	0	129258	title	0	14349	2	14220	1797013091	1	12580
+369	47	1566	0	129259	title	0	13983	3	12580	1797013091	1	14349
+369	47	1566	0	129260	title	0	14064	4	14349	1797013091	1	13983
+369	47	1566	0	129261	title	0	12726	5	13983	1797013091	1	14064
+369	47	1566	0	129262	title	0	13168	6	14064	1797013091	1	12726
+369	47	1566	0	129263	title	0	14350	7	12726	1797013091	1	13168
+369	47	1566	0	129264	title	0	13161	8	13168	1797013091	1	14350
+369	47	1566	0	129265	title	0	12606	9	14350	1797013091	1	13161
+369	47	1566	0	129266	title	0	13766	10	13161	1797013091	1	12606
+369	47	1566	0	129267	title	0	13202	11	12606	1797013091	1	13766
+369	47	1566	0	129268	title	0	14351	12	13766	1797013091	1	13202
+372	47	1566	0	129269	intro	0	12580	13	13202	1797013091	1	14351
+372	47	1566	0	129270	intro	0	14350	14	14351	1797013091	1	12580
+372	47	1566	0	129271	intro	0	13983	15	12580	1797013091	1	14350
+372	47	1566	0	129272	intro	0	12673	16	14350	1797013091	1	13983
+372	47	1566	0	129273	intro	0	12580	17	13983	1797013091	1	12673
+372	47	1566	0	129274	intro	0	13536	18	12673	1797013091	1	12580
+372	47	1566	0	129275	intro	0	13131	19	12580	1797013091	1	13536
+372	47	1566	0	129276	intro	0	12729	20	13536	1797013091	1	13131
+372	47	1566	0	129277	intro	0	13087	21	13131	1797013091	1	12729
+372	47	1566	0	129278	intro	0	14352	22	12729	1797013091	1	13087
+372	47	1566	0	129279	intro	0	12578	23	13087	1797013091	1	14352
+372	47	1566	0	129280	intro	0	12568	24	14352	1797013091	1	12578
+372	47	1566	0	129281	intro	0	13925	25	12578	1797013091	1	12568
+372	47	1566	0	129282	intro	0	14057	26	12568	1797013091	1	13925
+372	47	1566	0	129283	intro	0	12641	27	13925	1797013091	1	14057
+372	47	1566	0	129284	intro	0	14353	28	14057	1797013091	1	12641
+372	47	1566	0	129285	intro	0	12592	29	12641	1797013091	1	14353
+372	47	1566	0	129286	intro	0	14057	30	14353	1797013091	1	12592
+372	47	1566	0	129287	intro	0	12641	31	12592	1797013091	1	14057
+372	47	1566	0	129288	intro	0	13574	32	14057	1797013091	1	12641
+372	47	1566	0	129289	intro	0	14354	33	12641	1797013091	1	13574
+372	47	1566	0	129290	intro	0	14350	34	13574	1797013091	1	14354
+379	47	1566	0	129291	tags	0	12612	35	14354	1797013091	1	14350
+379	47	1566	0	129292	tags	0	12797	36	14350	1797013091	1	12612
+379	47	1566	0	129293	tags	0	0	37	12612	1797013091	1	12797
+196	17	1567	0	129294	subject	0	14354	0	0	1797013092	1	12568
+196	17	1567	0	129295	subject	0	14231	1	12568	1797013092	1	14354
+197	17	1567	0	129296	author	0	14232	2	14354	1797013092	1	14231
+197	17	1567	0	129297	author	0	13199	3	14231	1797013092	1	14232
+198	17	1567	0	129298	message	0	14173	4	14232	1797013092	1	13199
+198	17	1567	0	129299	message	0	12924	5	13199	1797013092	1	14173
+198	17	1567	0	129300	message	0	12568	6	14173	1797013092	1	12924
+198	17	1567	0	129301	message	0	14057	7	12924	1797013092	1	12568
+198	17	1567	0	129302	message	0	12641	8	12568	1797013092	1	14057
+198	17	1567	0	129303	message	0	13574	9	14057	1797013092	1	12641
+198	17	1567	0	129304	message	0	14354	10	12641	1797013092	1	13574
+198	17	1567	0	129305	message	0	13363	11	13574	1797013092	1	14354
+198	17	1567	0	129306	message	0	14353	12	14354	1797013092	1	13363
+198	17	1567	0	129307	message	0	14355	13	13363	1797013092	1	14353
+198	17	1567	0	129308	message	0	13199	14	14353	1797013092	1	14355
+198	17	1567	0	129309	message	0	13803	15	14355	1797013092	1	13199
+198	17	1567	0	129310	message	0	12667	16	13199	1797013092	1	13803
+198	17	1567	0	129311	message	0	12752	17	13803	1797013092	1	12667
+198	17	1567	0	129312	message	0	0	18	12667	1797013092	1	12752
+369	47	1568	0	129313	title	0	14356	0	0	1797013092	1	12863
+369	47	1568	0	129314	title	0	14357	1	12863	1797013092	1	14356
+369	47	1568	0	129315	title	0	12580	2	14356	1797013092	1	14357
+369	47	1568	0	129316	title	0	14358	3	14357	1797013092	1	12580
+369	47	1568	0	129317	title	0	14359	4	12580	1797013092	1	14358
+369	47	1568	0	129318	title	0	12663	5	14358	1797013092	1	14359
+369	47	1568	0	129319	title	0	12675	6	14359	1797013092	1	12663
+369	47	1568	0	129320	title	0	14360	7	12663	1797013092	1	12675
+369	47	1568	0	129321	title	0	13984	8	12675	1797013092	1	14360
+369	47	1568	0	129322	title	0	12580	9	14360	1797013092	1	13984
+372	47	1568	0	129323	intro	0	13142	10	13984	1797013092	1	12580
+372	47	1568	0	129324	intro	0	12863	11	12580	1797013092	1	13142
+372	47	1568	0	129325	intro	0	14356	12	13142	1797013092	1	12863
+372	47	1568	0	129326	intro	0	14361	13	12863	1797013092	1	14356
+372	47	1568	0	129327	intro	0	12675	14	14356	1797013092	1	14361
+372	47	1568	0	129328	intro	0	14360	15	14361	1797013092	1	12675
+372	47	1568	0	129329	intro	0	13984	16	12675	1797013092	1	14360
+372	47	1568	0	129330	intro	0	12590	17	14360	1797013092	1	13984
+372	47	1568	0	129331	intro	0	12568	18	13984	1797013092	1	12590
+372	47	1568	0	129332	intro	0	13014	19	12590	1797013092	1	12568
+372	47	1568	0	129333	intro	0	14359	20	12568	1797013092	1	13014
+372	47	1568	0	129334	intro	0	13231	21	13014	1797013092	1	14359
+372	47	1568	0	129335	intro	0	14362	22	14359	1797013092	1	13231
+372	47	1568	0	129336	intro	0	12592	23	13231	1797013092	1	14362
+372	47	1568	0	129337	intro	0	13636	24	14362	1797013092	1	12592
+372	47	1568	0	129338	intro	0	12788	25	12592	1797013092	1	13636
+372	47	1568	0	129339	intro	0	12641	26	13636	1797013092	1	12788
+372	47	1568	0	129340	intro	0	12675	27	12788	1797013092	1	12641
+372	47	1568	0	129341	intro	0	14363	28	12641	1797013092	1	12675
+372	47	1568	0	129342	intro	0	12863	29	12675	1797013092	1	14363
+379	47	1568	0	129343	tags	0	14364	30	14363	1797013092	1	12863
+379	47	1568	0	129344	tags	0	13984	31	12863	1797013092	1	14364
+379	47	1568	0	129345	tags	0	12938	32	14364	1797013092	1	13984
+379	47	1568	0	129346	tags	0	0	33	13984	1797013092	1	12938
+369	47	1569	0	129347	title	0	14366	0	0	1797013092	1	14365
+369	47	1569	0	129348	title	0	12580	1	14365	1797013092	1	14366
+369	47	1569	0	129349	title	0	14367	2	14366	1797013092	1	12580
+369	47	1569	0	129350	title	0	14368	3	12580	1797013092	1	14367
+369	47	1569	0	129351	title	0	12984	4	14367	1797013092	1	14368
+369	47	1569	0	129352	title	0	12590	5	14368	1797013092	1	12984
+369	47	1569	0	129353	title	0	13149	6	12984	1797013092	1	12590
+369	47	1569	0	129354	title	0	12624	7	12590	1797013092	1	13149
+369	47	1569	0	129355	title	0	14369	8	13149	1797013092	1	12624
+369	47	1569	0	129356	title	0	12870	9	12624	1797013092	1	14369
+369	47	1569	0	129357	title	0	12580	10	14369	1797013092	1	12870
+372	47	1569	0	129358	intro	0	12557	11	12870	1797013092	1	12580
+372	47	1569	0	129359	intro	0	12641	12	12580	1797013092	1	12557
+372	47	1569	0	129360	intro	0	14365	13	12557	1797013092	1	12641
+372	47	1569	0	129361	intro	0	14370	14	12641	1797013092	1	14365
+372	47	1569	0	129362	intro	0	12568	15	14365	1797013092	1	14370
+372	47	1569	0	129363	intro	0	12984	16	14370	1797013092	1	12568
+372	47	1569	0	129364	intro	0	12991	17	12568	1797013092	1	12984
+372	47	1569	0	129365	intro	0	12798	18	12984	1797013092	1	12991
+372	47	1569	0	129366	intro	0	12628	19	12991	1797013092	1	12798
+372	47	1569	0	129367	intro	0	14371	20	12798	1797013092	1	12628
+372	47	1569	0	129368	intro	0	12636	21	12628	1797013092	1	14371
+372	47	1569	0	129369	intro	0	12568	22	14371	1797013092	1	12636
+372	47	1569	0	129370	intro	0	12642	23	12636	1797013092	1	12568
+372	47	1569	0	129371	intro	0	12863	24	12568	1797013092	1	12642
+372	47	1569	0	129372	intro	0	12571	25	12642	1797013092	1	12863
+372	47	1569	0	129373	intro	0	13149	26	12863	1797013092	1	12571
+372	47	1569	0	129374	intro	0	13059	27	12571	1797013092	1	13149
+372	47	1569	0	129375	intro	0	12767	28	13149	1797013092	1	13059
+379	47	1569	0	129376	tags	0	14372	29	13059	1797013092	1	12767
+379	47	1569	0	129377	tags	0	0	30	12767	1797013092	1	14372
+196	17	1570	0	129378	subject	0	14234	0	0	1797013092	1	14372
+197	17	1570	0	129379	author	0	14235	1	14372	1797013092	1	14234
+197	17	1570	0	129380	author	0	12798	2	14234	1797013092	1	14235
+198	17	1570	0	129381	message	0	14373	3	14235	1797013092	1	12798
+198	17	1570	0	129382	message	0	12680	4	12798	1797013092	1	14373
+198	17	1570	0	129383	message	0	12568	5	14373	1797013092	1	12680
+198	17	1570	0	129384	message	0	12762	6	12680	1797013092	1	12568
+198	17	1570	0	129385	message	0	13092	7	12568	1797013092	1	12762
+198	17	1570	0	129386	message	0	13265	8	12762	1797013092	1	13092
+198	17	1570	0	129387	message	0	12641	9	13092	1797013092	1	13265
+198	17	1570	0	129388	message	0	13279	10	13265	1797013092	1	12641
+198	17	1570	0	129389	message	0	12910	11	12641	1797013092	1	13279
+198	17	1570	0	129390	message	0	13773	12	13279	1797013092	1	12910
+198	17	1570	0	129391	message	0	0	13	12910	1797013092	1	13773
+369	47	1571	0	129392	title	0	14375	0	0	1797013093	1	14374
+369	47	1571	0	129393	title	0	13828	1	14374	1797013093	1	14375
+369	47	1571	0	129394	title	0	12675	2	14375	1797013093	1	13828
+369	47	1571	0	129395	title	0	12749	3	13828	1797013093	1	12675
+369	47	1571	0	129396	title	0	13766	4	12675	1797013093	1	12749
+369	47	1571	0	129397	title	0	12860	5	12749	1797013093	1	13766
+369	47	1571	0	129398	title	0	12863	6	13766	1797013093	1	12860
+369	47	1571	0	129399	title	0	12864	7	12860	1797013093	1	12863
+369	47	1571	0	129400	title	0	14376	8	12863	1797013093	1	12864
+369	47	1571	0	129401	title	0	12747	9	12864	1797013093	1	14376
+372	47	1571	0	129402	intro	0	12658	10	14376	1797013093	1	12747
+372	47	1571	0	129403	intro	0	13034	11	12747	1797013093	1	12658
+372	47	1571	0	129404	intro	0	14075	12	12658	1797013093	1	13034
+372	47	1571	0	129405	intro	0	13084	13	13034	1797013093	1	14075
+372	47	1571	0	129406	intro	0	12863	14	14075	1797013093	1	13084
+372	47	1571	0	129407	intro	0	14377	15	13084	1797013093	1	12863
+372	47	1571	0	129408	intro	0	13118	16	12863	1797013093	1	14377
+372	47	1571	0	129409	intro	0	12663	17	14377	1797013093	1	13118
+372	47	1571	0	129410	intro	0	12675	18	13118	1797013093	1	12663
+372	47	1571	0	129411	intro	0	14378	19	12663	1797013093	1	12675
+372	47	1571	0	129412	intro	0	12592	20	12675	1797013093	1	14378
+372	47	1571	0	129413	intro	0	12649	21	14378	1797013093	1	12592
+372	47	1571	0	129414	intro	0	13355	22	12592	1797013093	1	12649
+372	47	1571	0	129415	intro	0	12729	23	12649	1797013093	1	13355
+372	47	1571	0	129416	intro	0	12718	24	13355	1797013093	1	12729
+372	47	1571	0	129417	intro	0	13653	25	12729	1797013093	1	12718
+372	47	1571	0	129418	intro	0	12907	26	12718	1797013093	1	13653
+379	47	1571	0	129419	tags	0	12861	27	13653	1797013093	1	12907
+379	47	1571	0	129420	tags	0	0	28	12907	1797013093	1	12861
+369	47	1572	0	129421	title	0	14220	0	0	1797013093	1	12682
+369	47	1572	0	129422	title	0	13200	1	12682	1797013093	1	14220
+369	47	1572	0	129423	title	0	12774	2	14220	1797013093	1	13200
+369	47	1572	0	129424	title	0	14379	3	13200	1797013093	1	12774
+369	47	1572	0	129425	title	0	13128	4	12774	1797013093	1	14379
+369	47	1572	0	129426	title	0	12649	5	14379	1797013093	1	13128
+369	47	1572	0	129427	title	0	12714	6	13128	1797013093	1	12649
+369	47	1572	0	129428	title	0	13258	7	12649	1797013093	1	12714
+369	47	1572	0	129429	title	0	12578	8	12714	1797013093	1	13258
+369	47	1572	0	129430	title	0	13964	9	13258	1797013093	1	12578
+369	47	1572	0	129431	title	0	13853	10	12578	1797013093	1	13964
+372	47	1572	0	129432	intro	0	12567	11	13964	1797013093	1	13853
+372	47	1572	0	129433	intro	0	13320	12	13853	1797013093	1	12567
+372	47	1572	0	129434	intro	0	12567	13	12567	1797013093	1	13320
+372	47	1572	0	129435	intro	0	12568	14	13320	1797013093	1	12567
+372	47	1572	0	129436	intro	0	14380	15	12567	1797013093	1	12568
+372	47	1572	0	129437	intro	0	14381	16	12568	1797013093	1	14380
+372	47	1572	0	129438	intro	0	13424	17	14380	1797013093	1	14381
+372	47	1572	0	129439	intro	0	12567	18	14381	1797013093	1	13424
+372	47	1572	0	129440	intro	0	12971	19	13424	1797013093	1	12567
+372	47	1572	0	129441	intro	0	12726	20	12567	1797013093	1	12971
+372	47	1572	0	129442	intro	0	12680	21	12971	1797013093	1	12726
+372	47	1572	0	129443	intro	0	12600	22	12726	1797013093	1	12680
+372	47	1572	0	129444	intro	0	12578	23	12680	1797013093	1	12600
+372	47	1572	0	129445	intro	0	13964	24	12600	1797013093	1	12578
+372	47	1572	0	129446	intro	0	12614	25	12578	1797013093	1	13964
+372	47	1572	0	129447	intro	0	12744	26	13964	1797013093	1	12614
+372	47	1572	0	129448	intro	0	12682	27	12614	1797013093	1	12744
+379	47	1572	0	129449	tags	0	12971	28	12744	1797013093	1	12682
+379	47	1572	0	129450	tags	0	12774	29	12682	1797013093	1	12971
+379	47	1572	0	129451	tags	0	0	30	12971	1797013093	1	12774
+196	17	1573	0	129452	subject	0	14228	0	0	1797013093	1	13781
+197	17	1573	0	129453	author	0	14229	1	13781	1797013093	1	14228
+197	17	1573	0	129454	author	0	12580	2	14228	1797013093	1	14229
+198	17	1573	0	129455	message	0	13781	3	14229	1797013093	1	12580
+198	17	1573	0	129456	message	0	14382	4	12580	1797013093	1	13781
+198	17	1573	0	129457	message	0	14383	5	13781	1797013093	1	14382
+198	17	1573	0	129458	message	0	13776	6	14382	1797013093	1	14383
+198	17	1573	0	129459	message	0	14384	7	14383	1797013093	1	13776
+198	17	1573	0	129460	message	0	13826	8	13776	1797013093	1	14384
+198	17	1573	0	129461	message	0	13336	9	14384	1797013093	1	13826
+198	17	1573	0	129462	message	0	12788	10	13826	1797013093	1	13336
+198	17	1573	0	129463	message	0	12641	11	13336	1797013093	1	12788
+198	17	1573	0	129464	message	0	12707	12	12788	1797013093	1	12641
+198	17	1573	0	129465	message	0	12645	13	12641	1797013093	1	12707
+198	17	1573	0	129466	message	0	0	14	12707	1797013093	1	12645
+369	47	1574	0	129467	title	0	13787	0	0	1797013093	1	14385
+369	47	1574	0	129468	title	0	14386	1	14385	1797013093	1	13787
+369	47	1574	0	129469	title	0	14387	2	13787	1797013093	1	14386
+369	47	1574	0	129470	title	0	14388	3	14386	1797013093	1	14387
+369	47	1574	0	129471	title	0	12663	4	14387	1797013093	1	14388
+369	47	1574	0	129472	title	0	13748	5	14388	1797013093	1	12663
+369	47	1574	0	129473	title	0	14389	6	12663	1797013093	1	13748
+369	47	1574	0	129474	title	0	14390	7	13748	1797013093	1	14389
+369	47	1574	0	129475	title	0	14391	8	14389	1797013093	1	14390
+369	47	1574	0	129476	title	0	12568	9	14390	1797013093	1	14391
+372	47	1574	0	129477	intro	0	14391	10	14391	1797013093	1	12568
+372	47	1574	0	129478	intro	0	13797	11	12568	1797013093	1	14391
+372	47	1574	0	129479	intro	0	13230	12	14391	1797013093	1	13797
+372	47	1574	0	129480	intro	0	12568	13	13797	1797013093	1	13230
+372	47	1574	0	129481	intro	0	12875	14	13230	1797013093	1	12568
+372	47	1574	0	129482	intro	0	14271	15	12568	1797013093	1	12875
+372	47	1574	0	129483	intro	0	12592	16	12875	1797013093	1	14271
+372	47	1574	0	129484	intro	0	13149	17	14271	1797013093	1	12592
+372	47	1574	0	129485	intro	0	12744	18	12592	1797013093	1	13149
+372	47	1574	0	129486	intro	0	13886	19	13149	1797013093	1	12744
+372	47	1574	0	129487	intro	0	12624	20	12744	1797013093	1	13886
+372	47	1574	0	129488	intro	0	12580	21	13886	1797013093	1	12624
+372	47	1574	0	129489	intro	0	14392	22	12624	1797013093	1	12580
+372	47	1574	0	129490	intro	0	14393	23	12580	1797013093	1	14392
+372	47	1574	0	129491	intro	0	13748	24	14392	1797013093	1	14393
+372	47	1574	0	129492	intro	0	14394	25	14393	1797013093	1	13748
+372	47	1574	0	129493	intro	0	12777	26	13748	1797013093	1	14394
+379	47	1574	0	129494	tags	0	14389	27	14394	1797013093	1	12777
+379	47	1574	0	129495	tags	0	14390	28	12777	1797013093	1	14389
+379	47	1574	0	129496	tags	0	14395	29	14389	1797013093	1	14390
+379	47	1574	0	129497	tags	0	0	30	14390	1797013093	1	14395
+196	17	1575	0	129498	subject	0	14224	0	0	1797013094	1	14256
+197	17	1575	0	129499	author	0	13376	1	14256	1797013094	1	14224
+197	17	1575	0	129500	author	0	14389	2	14224	1797013094	1	13376
+198	17	1575	0	129501	message	0	14390	3	13376	1797013094	1	14389
+198	17	1575	0	129502	message	0	12718	4	14389	1797013094	1	14390
+198	17	1575	0	129503	message	0	12568	5	14390	1797013094	1	12718
+198	17	1575	0	129504	message	0	12762	6	12718	1797013094	1	12568
+198	17	1575	0	129505	message	0	14396	7	12568	1797013094	1	12762
+198	17	1575	0	129506	message	0	13199	8	12762	1797013094	1	14396
+198	17	1575	0	129507	message	0	12764	9	14396	1797013094	1	13199
+198	17	1575	0	129508	message	0	12660	10	13199	1797013094	1	12764
+198	17	1575	0	129509	message	0	12606	11	12764	1797013094	1	12660
+198	17	1575	0	129510	message	0	12659	12	12660	1797013094	1	12606
+198	17	1575	0	129511	message	0	14397	13	12606	1797013094	1	12659
+198	17	1575	0	129512	message	0	0	14	12659	1797013094	1	14397
+369	47	1576	0	129513	title	0	14220	0	0	1797013094	1	12612
+369	47	1576	0	129514	title	0	12707	1	12612	1797013094	1	14220
+369	47	1576	0	129515	title	0	14398	2	14220	1797013094	1	12707
+369	47	1576	0	129516	title	0	14399	3	12707	1797013094	1	14398
+369	47	1576	0	129517	title	0	12726	4	14398	1797013094	1	14399
+369	47	1576	0	129518	title	0	12708	5	14399	1797013094	1	12726
+369	47	1576	0	129519	title	0	12568	6	12726	1797013094	1	12708
+369	47	1576	0	129520	title	0	12967	7	12708	1797013094	1	12568
+369	47	1576	0	129521	title	0	13435	8	12568	1797013094	1	12967
+369	47	1576	0	129522	title	0	12641	9	12967	1797013094	1	13435
+369	47	1576	0	129523	title	0	12568	10	13435	1797013094	1	12641
+369	47	1576	0	129524	title	0	14369	11	12641	1797013094	1	12568
+369	47	1576	0	129525	title	0	14400	12	12568	1797013094	1	14369
+369	47	1576	0	129526	title	0	12580	13	14369	1797013094	1	14400
+372	47	1576	0	129527	intro	0	13160	14	14400	1797013094	1	12580
+372	47	1576	0	129528	intro	0	13161	15	12580	1797013094	1	13160
+372	47	1576	0	129529	intro	0	12641	16	13160	1797013094	1	13161
+372	47	1576	0	129530	intro	0	14398	17	13161	1797013094	1	12641
+372	47	1576	0	129531	intro	0	12726	18	12641	1797013094	1	14398
+372	47	1576	0	129532	intro	0	13068	19	14398	1797013094	1	12726
+372	47	1576	0	129533	intro	0	12580	20	12726	1797013094	1	13068
+372	47	1576	0	129534	intro	0	14401	21	13068	1797013094	1	12580
+372	47	1576	0	129535	intro	0	12780	22	12580	1797013094	1	14401
+372	47	1576	0	129536	intro	0	13992	23	14401	1797013094	1	12780
+372	47	1576	0	129537	intro	0	14402	24	12780	1797013094	1	13992
+372	47	1576	0	129538	intro	0	12606	25	13992	1797013094	1	14402
+372	47	1576	0	129539	intro	0	12568	26	14402	1797013094	1	12606
+372	47	1576	0	129540	intro	0	14399	27	12606	1797013094	1	12568
+372	47	1576	0	129541	intro	0	12660	28	12568	1797013094	1	14399
+372	47	1576	0	129542	intro	0	12628	29	14399	1797013094	1	12660
+372	47	1576	0	129543	intro	0	12580	30	12660	1797013094	1	12628
+372	47	1576	0	129544	intro	0	14403	31	12628	1797013094	1	12580
+372	47	1576	0	129545	intro	0	13905	32	12580	1797013094	1	14403
+372	47	1576	0	129546	intro	0	12636	33	14403	1797013094	1	13905
+372	47	1576	0	129547	intro	0	12568	34	13905	1797013094	1	12636
+372	47	1576	0	129548	intro	0	14399	35	12636	1797013094	1	12568
+372	47	1576	0	129549	intro	0	13220	36	12568	1797013094	1	14399
+372	47	1576	0	129550	intro	0	13471	37	14399	1797013094	1	13220
+372	47	1576	0	129551	intro	0	14398	38	13220	1797013094	1	13471
+379	47	1576	0	129552	tags	0	12612	39	13471	1797013094	1	14398
+379	47	1576	0	129553	tags	0	12769	40	14398	1797013094	1	12612
+379	47	1576	0	129554	tags	0	0	41	12612	1797013094	1	12769
+369	47	1577	0	129555	title	0	13864	0	0	1797013094	1	14404
+369	47	1577	0	129556	title	0	13084	1	14404	1797013094	1	13864
+369	47	1577	0	129557	title	0	13014	2	13864	1797013094	1	13084
+369	47	1577	0	129558	title	0	14405	3	13084	1797013094	1	13014
+369	47	1577	0	129559	title	0	14406	4	13014	1797013094	1	14405
+369	47	1577	0	129560	title	0	12606	5	14405	1797013094	1	14406
+369	47	1577	0	129561	title	0	12580	6	14406	1797013094	1	12606
+369	47	1577	0	129562	title	0	14407	7	12606	1797013094	1	12580
+369	47	1577	0	129563	title	0	14335	8	12580	1797013094	1	14407
+369	47	1577	0	129564	title	0	13230	9	14407	1797013094	1	14335
+372	47	1577	0	129565	intro	0	12747	10	14335	1797013094	1	13230
+372	47	1577	0	129566	intro	0	14408	11	13230	1797013094	1	12747
+372	47	1577	0	129567	intro	0	14404	12	12747	1797013094	1	14408
+372	47	1577	0	129568	intro	0	14409	13	14408	1797013094	1	14404
+372	47	1577	0	129569	intro	0	12592	14	14404	1797013094	1	14409
+372	47	1577	0	129570	intro	0	14410	15	14409	1797013094	1	12592
+372	47	1577	0	129571	intro	0	13000	16	12592	1797013094	1	14410
+372	47	1577	0	129572	intro	0	13336	17	14410	1797013094	1	13000
+372	47	1577	0	129573	intro	0	13109	18	13000	1797013094	1	13336
+372	47	1577	0	129574	intro	0	14197	19	13336	1797013094	1	13109
+372	47	1577	0	129575	intro	0	14411	20	13109	1797013094	1	14197
+372	47	1577	0	129576	intro	0	12592	21	14197	1797013094	1	14411
+372	47	1577	0	129577	intro	0	12568	22	14411	1797013094	1	12592
+372	47	1577	0	129578	intro	0	13864	23	12592	1797013094	1	12568
+372	47	1577	0	129579	intro	0	12718	24	12568	1797013094	1	13864
+372	47	1577	0	129580	intro	0	12665	25	13864	1797013094	1	12718
+372	47	1577	0	129581	intro	0	12567	26	12718	1797013094	1	12665
+372	47	1577	0	129582	intro	0	13237	27	12665	1797013094	1	12567
+372	47	1577	0	129583	intro	0	12590	28	12567	1797013094	1	13237
+372	47	1577	0	129584	intro	0	12699	29	13237	1797013094	1	12590
+372	47	1577	0	129585	intro	0	13860	30	12590	1797013094	1	12699
+379	47	1577	0	129586	tags	0	14404	31	12699	1797013094	1	13860
+379	47	1577	0	129587	tags	0	12665	32	13860	1797013094	1	14404
+379	47	1577	0	129588	tags	0	12863	33	14404	1797013094	1	12665
+379	47	1577	0	129589	tags	0	0	34	12665	1797013094	1	12863
+196	17	1578	0	129590	subject	0	14237	0	0	1797013095	1	14408
+197	17	1578	0	129591	author	0	14238	1	14408	1797013095	1	14237
+197	17	1578	0	129592	author	0	13568	2	14237	1797013095	1	14238
+198	17	1578	0	129593	message	0	12606	3	14238	1797013095	1	13568
+198	17	1578	0	129594	message	0	12580	4	13568	1797013095	1	12606
+198	17	1578	0	129595	message	0	13984	5	12606	1797013095	1	12580
+198	17	1578	0	129596	message	0	14412	6	12580	1797013095	1	13984
+198	17	1578	0	129597	message	0	13165	7	13984	1797013095	1	14412
+198	17	1578	0	129598	message	0	13188	8	14412	1797013095	1	13165
+198	17	1578	0	129599	message	0	0	9	13165	1797013095	1	13188
+369	47	1579	0	129600	title	0	14220	0	0	1797013095	1	12682
+369	47	1579	0	129601	title	0	12649	1	12682	1797013095	1	14220
+369	47	1579	0	129602	title	0	13169	2	14220	1797013095	1	12649
+369	47	1579	0	129603	title	0	12714	3	12649	1797013095	1	13169
+369	47	1579	0	129604	title	0	13746	4	13169	1797013095	1	12714
+369	47	1579	0	129605	title	0	12580	5	12714	1797013095	1	13746
+369	47	1579	0	129606	title	0	13951	6	13746	1797013095	1	12580
+369	47	1579	0	129607	title	0	12679	7	12580	1797013095	1	13951
+372	47	1579	0	129608	intro	0	13131	8	13951	1797013095	1	12679
+372	47	1579	0	129609	intro	0	12613	9	12679	1797013095	1	13131
+372	47	1579	0	129610	intro	0	13084	10	13131	1797013095	1	12613
+372	47	1579	0	129611	intro	0	13837	11	12613	1797013095	1	13084
+372	47	1579	0	129612	intro	0	12560	12	13084	1797013095	1	13837
+372	47	1579	0	129613	intro	0	13139	13	13837	1797013095	1	12560
+372	47	1579	0	129614	intro	0	14099	14	12560	1797013095	1	13139
+372	47	1579	0	129615	intro	0	14413	15	13139	1797013095	1	14099
+372	47	1579	0	129616	intro	0	12747	16	14099	1797013095	1	14413
+372	47	1579	0	129617	intro	0	12649	17	14413	1797013095	1	12747
+372	47	1579	0	129618	intro	0	13975	18	12747	1797013095	1	12649
+372	47	1579	0	129619	intro	0	13169	19	12649	1797013095	1	13975
+372	47	1579	0	129620	intro	0	12714	20	13975	1797013095	1	13169
+372	47	1579	0	129621	intro	0	13746	21	13169	1797013095	1	12714
+372	47	1579	0	129622	intro	0	12592	22	12714	1797013095	1	13746
+372	47	1579	0	129623	intro	0	12649	23	13746	1797013095	1	12592
+372	47	1579	0	129624	intro	0	13811	24	12592	1797013095	1	12649
+379	47	1579	0	129625	tags	0	14414	25	12649	1797013095	1	13811
+379	47	1579	0	129626	tags	0	12682	26	13811	1797013095	1	14414
+379	47	1579	0	129627	tags	0	0	27	14414	1797013095	1	12682
+196	17	1580	0	129628	subject	0	14226	0	0	1797013095	1	14065
+197	17	1580	0	129629	author	0	12886	1	14065	1797013095	1	14226
+197	17	1580	0	129630	author	0	14366	2	14226	1797013095	1	12886
+198	17	1580	0	129631	message	0	12590	3	12886	1797013095	1	14366
+198	17	1580	0	129632	message	0	12580	4	14366	1797013095	1	12590
+198	17	1580	0	129633	message	0	13898	5	12590	1797013095	1	12580
+198	17	1580	0	129634	message	0	12975	6	12580	1797013095	1	13898
+198	17	1580	0	129635	message	0	12615	7	13898	1797013095	1	12975
+198	17	1580	0	129636	message	0	12580	8	12975	1797013095	1	12615
+198	17	1580	0	129637	message	0	14353	9	12615	1797013095	1	12580
+198	17	1580	0	129638	message	0	12592	10	12580	1797013095	1	14353
+198	17	1580	0	129639	message	0	12665	11	14353	1797013095	1	12592
+198	17	1580	0	129640	message	0	12580	12	12592	1797013095	1	12665
+198	17	1580	0	129641	message	0	13160	13	12665	1797013095	1	12580
+198	17	1580	0	129642	message	0	12571	14	12580	1797013095	1	13160
+198	17	1580	0	129643	message	0	13079	15	13160	1797013095	1	12571
+198	17	1580	0	129644	message	0	12729	16	12571	1797013095	1	13079
+198	17	1580	0	129645	message	0	14415	17	13079	1797013095	1	12729
+198	17	1580	0	129646	message	0	13169	18	12729	1797013095	1	14415
+198	17	1580	0	129647	message	0	12729	19	14415	1797013095	1	13169
+198	17	1580	0	129648	message	0	13000	20	13169	1797013095	1	12729
+198	17	1580	0	129649	message	0	13975	21	12729	1797013095	1	13000
+198	17	1580	0	129650	message	0	0	22	13000	1797013095	1	13975
+196	17	1581	0	129651	subject	0	14234	0	0	1797013095	1	14416
+197	17	1581	0	129652	author	0	14235	1	14416	1797013095	1	14234
+197	17	1581	0	129653	author	0	14416	2	14234	1797013095	1	14235
+198	17	1581	0	129654	message	0	12568	3	14235	1797013095	1	14416
+198	17	1581	0	129655	message	0	14366	4	14416	1797013095	1	12568
+198	17	1581	0	129656	message	0	12592	5	12568	1797013095	1	14366
+198	17	1581	0	129657	message	0	13111	6	14366	1797013095	1	12592
+198	17	1581	0	129658	message	0	12580	7	12592	1797013095	1	13111
+198	17	1581	0	129659	message	0	14417	8	13111	1797013095	1	12580
+198	17	1581	0	129660	message	0	13905	9	12580	1797013095	1	14417
+198	17	1581	0	129661	message	0	12991	10	14417	1797013095	1	13905
+198	17	1581	0	129662	message	0	14418	11	13905	1797013095	1	12991
+198	17	1581	0	129663	message	0	13084	12	12991	1797013095	1	14418
+198	17	1581	0	129664	message	0	13837	13	14418	1797013095	1	13084
+198	17	1581	0	129665	message	0	0	14	13084	1797013095	1	13837
+437	52	1582	0	129666	name	0	13165	0	0	1797013095	1	12580
+437	52	1582	0	129667	name	0	14419	1	12580	1797013095	1	13165
+437	52	1582	0	129668	name	0	13433	2	13165	1797013095	1	14419
+437	52	1582	0	129669	name	0	12718	3	14419	1797013095	1	13433
+437	52	1582	0	129670	name	0	12580	4	13433	1797013095	1	12718
+437	52	1582	0	129671	name	0	14420	5	12718	1797013095	1	12580
+437	52	1582	0	129672	name	0	12590	6	12580	1797013095	1	14420
+437	52	1582	0	129673	name	0	12568	7	14420	1797013095	1	12590
+437	52	1582	0	129674	name	0	12911	8	12590	1797013095	1	12568
+437	52	1582	0	129675	name	0	12595	9	12568	1797013095	1	12911
+437	52	1582	0	129676	name	0	14298	10	12911	1797013095	1	12595
+437	52	1582	0	129677	name	0	12630	11	12595	1797013095	1	14298
+437	52	1582	0	129678	name	0	12701	12	14298	1797013095	1	12630
+437	52	1582	0	129679	name	0	13231	13	12630	1797013095	1	12701
+437	52	1582	0	129680	name	0	13886	14	12701	1797013095	1	13231
+437	52	1582	0	129681	name	0	0	15	13231	1797013095	1	13886
+437	52	1583	0	129682	name	0	12588	0	0	1797013096	1	12568
+437	52	1583	0	129683	name	0	12690	1	12568	1797013096	1	12588
+437	52	1583	0	129684	name	0	12590	2	12588	1797013096	1	12690
+437	52	1583	0	129685	name	0	13141	3	12690	1797013096	1	12590
+437	52	1583	0	129686	name	0	12568	4	12590	1797013096	1	13141
+437	52	1583	0	129687	name	0	13746	5	13141	1797013096	1	12568
+437	52	1583	0	129688	name	0	13194	6	12568	1797013096	1	13746
+437	52	1583	0	129689	name	0	13018	7	13746	1797013096	1	13194
+437	52	1583	0	129690	name	0	12568	8	13194	1797013096	1	13018
+437	52	1583	0	129691	name	0	12701	9	13018	1797013096	1	12568
+437	52	1583	0	129692	name	0	12568	10	12568	1797013096	1	12701
+437	52	1583	0	129693	name	0	13060	11	12701	1797013096	1	12568
+437	52	1583	0	129694	name	0	12588	12	12568	1797013096	1	13060
+437	52	1583	0	129695	name	0	12690	13	13060	1797013096	1	12588
+437	52	1583	0	129696	name	0	12718	14	12588	1797013096	1	12690
+437	52	1583	0	129697	name	0	13267	15	12690	1797013096	1	12718
+437	52	1583	0	129698	name	0	0	16	12718	1797013096	1	13267
+437	52	1584	0	129699	name	0	14421	0	0	1797013096	1	13084
+437	52	1584	0	129700	name	0	12885	1	13084	1797013096	1	14421
+437	52	1584	0	129701	name	0	13194	2	14421	1797013096	1	12885
+437	52	1584	0	129702	name	0	14422	3	12885	1797013096	1	13194
+437	52	1584	0	129703	name	0	12991	4	13194	1797013096	1	14422
+437	52	1584	0	129704	name	0	14423	5	14422	1797013096	1	12991
+437	52	1584	0	129705	name	0	12611	6	12991	1797013096	1	14423
+437	52	1584	0	129706	name	0	13256	7	14423	1797013096	1	12611
+437	52	1584	0	129707	name	0	12615	8	12611	1797013096	1	13256
+437	52	1584	0	129708	name	0	0	9	13256	1797013096	1	12615
+437	52	1585	0	129709	name	0	12568	0	0	1797013096	1	12660
+437	52	1585	0	129710	name	0	13649	1	12660	1797013096	1	12568
+437	52	1585	0	129711	name	0	13018	2	12568	1797013096	1	13649
+437	52	1585	0	129712	name	0	12714	3	13649	1797013096	1	13018
+437	52	1585	0	129713	name	0	12660	4	13018	1797013096	1	12714
+437	52	1585	0	129714	name	0	12568	5	12714	1797013096	1	12660
+437	52	1585	0	129715	name	0	14424	6	12660	1797013096	1	12568
+437	52	1585	0	129716	name	0	0	7	12568	1797013096	1	14424
+437	52	1586	0	129717	name	0	13951	0	0	1797013096	1	12580
+437	52	1586	0	129718	name	0	12714	1	12580	1797013096	1	13951
+437	52	1586	0	129719	name	0	13089	2	13951	1797013096	1	12714
+437	52	1586	0	129720	name	0	13335	3	12714	1797013096	1	13089
+437	52	1586	0	129721	name	0	14413	4	13089	1797013096	1	13335
+437	52	1586	0	129722	name	0	12718	5	13335	1797013096	1	14413
+437	52	1586	0	129723	name	0	12762	6	14413	1797013096	1	12718
+437	52	1586	0	129724	name	0	12580	7	12718	1797013096	1	12762
+437	52	1586	0	129725	name	0	14425	8	12762	1797013096	1	12580
+437	52	1586	0	129726	name	0	12663	9	12580	1797013096	1	14425
+437	52	1586	0	129727	name	0	12580	10	14425	1797013096	1	12663
+437	52	1586	0	129728	name	0	13905	11	12663	1797013096	1	12580
+437	52	1586	0	129729	name	0	13189	12	12580	1797013096	1	13905
+437	52	1586	0	129730	name	0	0	13	13905	1797013096	1	13189
+437	52	1587	0	129731	name	0	14426	0	0	1797013096	1	12568
+437	52	1587	0	129732	name	0	13599	1	12568	1797013096	1	14426
+437	52	1587	0	129733	name	0	12590	2	14426	1797013096	1	13599
+437	52	1587	0	129734	name	0	14427	3	13599	1797013096	1	12590
+437	52	1587	0	129735	name	0	12718	4	12590	1797013096	1	14427
+437	52	1587	0	129736	name	0	12568	5	14427	1797013096	1	12718
+437	52	1587	0	129737	name	0	12747	6	12718	1797013096	1	12568
+437	52	1587	0	129738	name	0	12714	7	12568	1797013096	1	12747
+437	52	1587	0	129739	name	0	14428	8	12747	1797013096	1	12714
+437	52	1587	0	129740	name	0	12900	9	12714	1797013096	1	14428
+437	52	1587	0	129741	name	0	12624	10	14428	1797013096	1	12900
+437	52	1587	0	129742	name	0	14378	11	12900	1797013096	1	12624
+437	52	1587	0	129743	name	0	0	12	12624	1797013096	1	14378
 \.
 
 
@@ -23753,140 +26099,140 @@ COPY public.ezsearch_search_phrase (id, phrase, phrase_count, result_count) FROM
 COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12555	7	users
 12556	3	main
-12557	2	group
+12557	3	group
 12558	2	anonymous
 12559	7	user
-12560	2	nobody
-12561	11	example.invalid
-12562	17	members
+12560	3	nobody
+12561	17	example.invalid
+12562	19	members
 12563	3	administrator
-12564	1	editors
+12564	2	editors
 12565	2	admin
 12566	3	media
-12567	60	for
-12568	108	the
+12567	69	for
+12568	142	the
 12569	1	setup
 12570	4	images
-12571	2	files
+12571	4	files
 12572	1	multimedia
 12573	1	common
 12574	1	ini
 12575	4	settings
 12576	6	design
 12577	1	banners
-12578	10	about
+12578	12	about
 12579	11	diggclone
-12580	74	a
-12581	11	community
+12580	104	a
+12581	12	community
 12582	20	news
-12583	17	site
+12583	19	site
 12584	11	where
 12585	10	submit
-12586	17	stories
+12586	18	stories
 12587	13	digg
-12588	6	best
+12588	7	best
 12589	4	ones
-12590	35	to
-12591	6	top
-12592	79	and
+12590	54	to
+12591	7	top
+12592	98	and
 12593	4	talk
 12594	9	them
-12595	13	who
-12596	12	they
+12595	14	who
+12596	14	they
 12597	7	decide
-12598	21	what
+12598	24	what
 12599	3	rises
-12600	15	not
-12601	12	an
-12602	3	editor
+12600	16	not
+12601	13	an
+12602	4	editor
 12603	3	join
 12604	7	links
 12605	6	vote
-12606	24	in
-12607	14	comments
-12608	6	when
-12609	6	right
+12606	33	in
+12607	15	comments
+12608	7	when
+12609	8	right
 12610	5	away
-12611	15	new
-12612	4	show
-12613	21	up
-12614	9	at
-12615	5	once
+12611	16	new
+12612	8	show
+12613	22	up
+12614	12	at
+12615	7	once
 12616	7	upcoming
-12617	9	list
+12617	14	list
 12618	8	voting
-12619	6	starts
+12619	7	starts
 12620	2	watch
 12621	11	diggs
 12622	4	happen
 12623	4	live
-12624	35	on
+12624	45	on
 12625	4	spy
-12626	22	here
+12626	24	here
 12627	6	categories
-12628	14	from
-12629	7	programming
-12630	25	your
+12628	19	from
+12629	9	programming
+12630	27	your
 12631	5	feed
 12632	12	reader
 12633	6	through
 12634	4	atom
-12635	12	why
-12636	6	so
+12635	13	why
+12636	8	so
 12637	1	decides
 12638	2	matters
 12639	3	stands
 12640	3	shoulders
-12641	53	of
-12642	5	original
-12643	31	as
-12644	11	free
-12645	12	software
-12646	7	under
+12641	69	of
+12642	6	original
+12643	32	as
+12644	13	free
+12645	16	software
+12646	10	under
 12647	7	gnu
 12648	6	gpl
-12649	29	how
+12649	33	how
 12650	6	pick
 12651	12	category
-12652	24	story
+12652	27	story
 12653	4	comment
 12654	3	bots
 12655	4	welcome
-12656	8	see
+12656	9	see
 12657	6	api
-12658	17	page
-12659	2	full
-12660	23	read
+12658	21	page
+12659	3	full
+12660	26	read
 12661	3	introductions
-12662	7	works
-12663	40	with
+12662	8	works
+12663	48	with
 12664	3	pictures
-12665	12	open
-12666	11	source
-12667	76	this
-12668	8	runs
+12665	17	open
+12666	12	source
+12667	79	this
+12668	9	runs
 12669	5	behind
-12670	4	project
+12670	6	project
 12671	4	try
 12672	1	demo
-12673	3	get
-12674	6	code
-12675	10	its
+12673	4	get
+12674	7	code
+12675	15	its
 12676	1	portal
 12677	4	clone.digg.one
 12678	7	contact
-12679	5	we
-12680	33	are
+12679	7	we
+12680	38	are
 12681	2	feel
-12682	3	ask
-12683	6	questions
+12682	8	ask
+12683	7	questions
 12684	3	via
 12685	3	form
 12686	12	please
 12687	4	reach
-12688	4	out
+12688	5	out
 12689	5	any
-12690	8	time
+12690	11	time
 12691	4	following
 12692	1	methods
 12693	4	email
@@ -23895,38 +26241,31 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12696	1	info
 12697	5	general
 12698	3	feedback
-12699	12	use
+12699	14	use
 12700	2	our
-12701	3	bug
-12702	1	reports
+12701	5	bug
+12702	2	reports
 12703	5	report
 12704	9	0
 12705	1	newsletter
 12706	1	subscribe
-12707	10	my
-12708	6	shows
+12707	17	my
+12708	7	shows
 12709	4	other
 12710	1	relevent
 12711	3	information
 12712	1	subscription
 12713	2	thank
-12714	17	you
+12714	24	you
 12715	3	social
-12716	1	networking
 12717	4	website
-12718	57	is
+12718	69	is
 12719	5	submitted
-12720	1	moderated
-12721	1	might
 12722	3	remember
-12723	1	implementation
 12724	2	v1
-12725	1	v2
-12726	25	that
-12727	1	empowered
+12726	36	that
 12728	3	makes
-12729	72	it
-12730	1	homepage
+12729	81	it
 12731	4	moderation
 12732	1	articles
 12733	1	artwork
@@ -23940,43 +26279,43 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12741	3	signup
 12742	1	sitemap
 12743	1	search
-12744	8	all
+12744	12	all
 12745	4	c
 12746	2	choose
-12747	12	one
+12747	20	one
 12748	3	publish
-12749	11	first
+12749	16	first
 12750	1	instructions
 12751	2	simply
-12752	8	then
+12752	9	then
 12753	1	navigate
 12754	1	sub
 12755	8	be
 12756	1	able
-12757	13	own
+12757	14	own
 12758	1	unique
 12759	1	others
-12760	10	their
+12760	12	their
 12761	2	note
-12762	6	only
+12762	10	only
 12763	1	crew
-12764	13	can
+12764	14	can
 12765	6	apple
 12766	2	deals
-12767	3	gaming
-12768	3	hardware
-12769	6	linux
+12767	4	gaming
+12768	5	hardware
+12769	8	linux
 12770	2	unix
 12771	2	mods
 12772	2	movies
 12773	3	music
-12774	9	science
+12774	11	science
 12775	4	robots
-12776	5	security
-12777	11	technology
+12776	6	security
+12777	12	technology
 12778	11	like
 12779	10	share
-12780	8	or
+12780	9	or
 12781	4	development
 12782	2	taking
 12783	1	care
@@ -23984,23 +26323,23 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12785	15	interesting
 12786	1	paginated
 12787	1	activity
-12788	9	most
+12788	12	most
 12789	6	dugg
 12790	4	websites
-12791	1	leave
+12791	2	leave
 12792	1	specific
 12793	1	did
 12794	1	experience
 12795	3	problem
 12796	2	describe
-12797	5	tools
-12798	2	engine
+12797	7	tools
+12798	4	engine
 12799	1	commenting
 12800	2	publishing
 12801	2	style
 12802	3	sites
 12803	1	bookmarking
-12804	4	internet
+12804	5	internet
 12805	8	content
 12806	1	jobs
 12807	2	job
@@ -24018,7 +26357,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12819	4	os
 12820	1	wikipedia
 12821	1	wikimedia
-12822	2	projects
+12822	3	projects
 12823	1	virtualization
 12824	2	virtual
 12825	1	machines
@@ -24031,7 +26370,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12832	1	kingdom
 12833	1	uk
 12834	1	ubuntu
-12835	1	distribution
+12835	2	distribution
 12836	1	transportation
 12837	2	television
 12838	4	tv
@@ -24043,8 +26382,8 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12844	1	star
 12845	1	wars
 12846	1	franchise
-12847	5	space
-12848	2	astronomy
+12847	6	space
+12848	3	astronomy
 12849	2	platforms
 12850	1	sci
 12851	1	fi
@@ -24056,35 +26395,35 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12857	1	republican
 12858	3	party
 12859	3	python
-12860	3	language
-12861	7	privacy
+12860	5	language
+12861	9	privacy
 12862	4	digital
-12863	6	data
-12864	1	protection
+12863	12	data
+12864	2	protection
 12865	1	piracy
 12866	3	copyright
 12867	1	oracle
 12868	2	corporation
 12869	4	operating
-12870	3	systems
+12870	4	systems
 12871	1	architecture
 12872	1	foss
 12873	1	nasa
 12874	2	exploration
-12875	4	mobile
+12875	5	mobile
 12876	1	smartphones
 12877	1	military
 12878	1	defense
 12879	1	mathematics
-12880	4	computer
+12880	5	computer
 12881	1	theory
 12882	1	mars
 12883	1	research
 12884	1	macos
-12885	6	system
-12886	2	kernel
+12885	7	system
+12886	6	kernel
 12887	1	distributions
-12888	3	legal
+12888	4	legal
 12889	3	law
 12890	1	court
 12891	1	cases
@@ -24096,18 +26435,18 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12897	2	infrastructure
 12898	1	culture
 12899	1	idle
-12900	8	off
+12900	9	off
 12901	14	topic
 12902	1	miscellaneous
 12903	2	humor
 12904	1	satire
 12905	2	graphics
 12906	1	gpus
-12907	1	government
+12907	2	government
 12908	2	google
 12909	1	fps
-12910	2	games
-12911	3	person
+12910	3	games
+12911	4	person
 12912	1	shooter
 12913	1	food
 12914	1	recipes
@@ -24120,7 +26459,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12921	1	around
 12922	1	clock
 12923	1	advance
-12924	3	into
+12924	5	into
 12925	1	future
 12926	1	firefox
 12927	1	mozilla
@@ -24134,11 +26473,11 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12935	1	union
 12936	1	eu
 12937	1	regulation
-12938	4	energy
+12938	5	energy
 12939	2	power
 12940	1	encryption
 12941	2	cryptography
-12942	1	education
+12942	3	education
 12943	1	edtech
 12944	4	learning
 12945	1	earth
@@ -24163,15 +26502,15 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12964	1	canadian
 12965	2	business
 12966	1	startups
-12967	5	build
+12967	7	build
 12968	1	devops
 12969	2	bugs
 12970	1	debugging
-12971	3	books
+12971	4	books
 12972	1	artificial
 12973	1	intelligence
 12974	2	ai
-12975	1	machine
+12975	2	machine
 12976	1	neural
 12977	2	android
 12978	2	ecosystem
@@ -24180,14 +26519,14 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12981	3	events
 12982	3	worldnews
 12983	4	exponential
-12984	1	game
+12984	2	game
 12985	1	changer
 12986	1	those
 12987	4	know
 12988	2	using
 12989	2	stable
 12990	1	available
-12991	13	s
+12991	16	s
 12992	1	gui
 12993	1	app
 12994	1	earn
@@ -24196,13 +26535,13 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 12997	1	setting
 12998	1	individual
 12999	1	driven
-13000	12	more
+13000	17	more
 13001	1	ambitious
 13002	1	goals
 13003	1	direction
-13004	1	becomes
-13005	1	easier
-13006	4	go
+13004	2	becomes
+13005	2	easier
+13006	5	go
 13007	2	along
 13008	1	passion
 13009	1	deliver
@@ -24210,11 +26549,11 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13011	2	customers
 13012	4	management
 13013	1	promoting
-13014	5	public
-13015	3	image
+13014	8	public
+13015	4	image
 13016	1	uploads
 13017	1	upload
-13018	21	before
+13018	24	before
 13019	1	will
 13020	2	select
 13021	2	already
@@ -24230,7 +26569,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13031	3	rights
 13032	3	online
 13033	2	yro
-13034	13	short
+13034	15	short
 13035	1	classified
 13036	2	advertisements
 13037	2	classifieds
@@ -24243,20 +26582,20 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13044	4	lives
 13045	3	feeds
 13046	3	journey
-13047	5	add
+13047	6	add
 13048	5	popular
 13049	5	while
 13050	3	liked
-13051	3	room
+13051	4	room
 13052	4	newer
 13053	11	ada
-13054	17	ben
-13055	11	cleo
+13054	18	ben
+13055	12	cleo
 13056	5	3
 13057	4	undiggs
 13058	7	2
-13059	6	again
-13060	2	second
+13059	7	again
+13060	4	second
 13061	3	click
 13062	7	changes
 13063	3	nothing
@@ -24264,31 +26603,31 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13065	2	sorting
 13066	3	four
 13067	4	made
-13068	3	put
+13068	4	put
 13069	3	order
 13070	2	sorts
-13071	14	by
+13071	15	by
 13072	5	instead
 13073	2	shelf
 13074	3	enough
-13075	8	still
+13075	10	still
 13076	1	fairly
 13077	3	means
 13078	5	front
-13079	5	if
+13079	6	if
 13080	1	developers
 13081	3	bot
 13082	3	rules
-13083	2	credits
-13084	11	every
+13083	3	credits
+13084	20	every
 13085	2	belongs
-13086	3	there
-13087	5	also
-13088	4	newest
-13089	16	have
+13086	6	there
+13087	6	also
+13088	5	newest
+13089	17	have
 13090	2	been
-13091	7	same
-13092	3	way
+13091	8	same
+13092	4	way
 13093	2	sorted
 13094	1	reviewed
 13095	2	appear
@@ -24301,20 +26640,20 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13102	15	link
 13103	8	account
 13104	2	create
-13105	5	sign
-13106	3	password
+13105	6	sign
+13106	4	password
 13107	2	passkey
 13108	2	turn
-13109	5	two
-13110	4	step
-13111	2	check
+13109	7	two
+13110	5	step
+13111	3	check
 13112	2	stay
 13113	1	signed
 13114	1	device
 13115	2	profile
-13116	6	lists
+13116	7	lists
 13117	4	everyone
-13118	1	listed
+13118	2	listed
 13119	2	votes
 13120	2	menu
 13121	7	post
@@ -24324,53 +26663,53 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13125	3	submitting
 13126	2	duplicate
 13127	4	undigg
-13128	3	changed
+13128	4	changed
 13129	1	mind
 13130	4	take
-13131	5	back
+13131	9	back
 13132	1	thoughts
 13133	5	below
 13134	3	button
 13135	2	gives
 13136	2	profiles
-13137	2	too
+13137	3	too
 13138	1	latest
-13139	7	has
+13139	8	has
 13140	5	keys
-13141	3	write
-13142	8	small
+13141	5	write
+13142	13	small
 13143	2	programs
 13144	6	steps
 13145	4	examples
 13146	4	version
-13147	11	later
+13147	12	later
 13148	2	contribute
-13149	5	run
+13149	8	run
 13150	7	copy
-13151	1	nice
-13152	4	terms
+13151	2	nice
+13152	5	terms
 13153	4	service
 13154	11	shared
-13155	5	license
+13155	6	license
 13156	2	found
 13157	2	travels
 13158	6	explained
-13159	15	simple
-13160	4	few
-13161	2	lines
+13159	16	simple
+13160	6	few
+13161	4	lines
 13162	1	algorithm
 13163	1	watching
 13164	1	being
-13165	30	good
-13166	2	learn
-13167	1	together
-13168	13	explains
-13169	7	do
+13165	33	good
+13166	3	learn
+13167	2	together
+13168	15	explains
+13169	10	do
 13170	3	need
 13171	2	count
-13172	2	things
+13172	4	things
 13173	15	follow
-13174	17	part
+13174	18	part
 13175	2	pip
 13176	1	zara
 13177	1	milo
@@ -24379,34 +26718,34 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13180	1	programmers
 13181	1	set
 13182	2	object
-13183	4	thing
+13183	5	thing
 13184	1	properties
 13185	1	actions
 13186	4	done
 13187	1	handful
-13188	4	work
-13189	3	name
+13188	5	work
+13189	6	name
 13190	1	another
 13191	2	breaks
-13192	2	title
+13192	4	title
 13193	2	description
-13194	5	was
+13194	8	was
 13195	2	kinds
 13196	10	article
 13197	5	such
 13198	1	saying
-13199	69	i
-13200	4	which
-13201	2	rule
-13202	4	words
-13203	2	wrote
+13199	74	i
+13200	5	which
+13201	4	rule
+13202	5	words
+13203	3	wrote
 13204	5	make
 13205	14	anything
 13206	1	carry
 13207	1	takes
 13208	1	trip
 13209	3	five
-13210	1	opens
+13210	2	opens
 13211	3	uses
 13212	1	adds
 13213	1	joins
@@ -24414,9 +26753,9 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13215	2	making
 13216	4	goes
 13217	1	arrive
-13218	2	older
+13218	3	older
 13219	2	lost
-13220	1	stays
+13220	2	stays
 13221	1	submitter
 13222	16	worked
 13223	2	example
@@ -24426,14 +26765,14 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13227	1	learns
 13228	2	fetch
 13229	1	because
-13230	2	over
-13231	2	next
-13232	4	days
+13230	4	over
+13231	4	next
+13232	5	days
 13233	1	climbs
 13234	1	onto
 13235	1	lots
 13236	1	arrived
-13237	14	anyone
+13237	15	anyone
 13238	13	find
 13239	1	simplest
 13240	12	kind
@@ -24448,22 +26787,22 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13249	1	clicks
 13250	3	1
 13251	1	taken
-13252	1	down
+13252	2	down
 13253	2	tries
-13254	1	counted
+13254	2	counted
 13255	4	number
-13256	17	idea
+13256	19	idea
 13257	6	people
-13258	2	think
-13259	5	each
+13258	3	think
+13259	6	each
 13260	2	having
 13261	1	basket
 13262	2	someone
 13263	1	card
 13264	2	hold
-13265	6	many
+13265	7	many
 13266	1	cards
-13267	4	now
+13267	6	now
 13268	1	her
 13269	1	clicking
 13270	1	times
@@ -24475,23 +26814,23 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13276	2	called
 13277	1	chooses
 13278	1	sort
-13279	2	these
+13279	3	these
 13280	2	counts
 13281	1	moon
 13282	1	garden
 13283	2	7
 13284	1	12
-13285	2	tiny
+13285	3	tiny
 13286	1	volcano
 13287	1	kite
-13288	1	club
+13288	2	club
 13289	1	9
 13290	1	biggest
 13291	1	repeat
 13292	2	left
 13293	1	loved
-13294	1	library
-13295	2	pass
+13294	2	library
+13295	3	pass
 13296	1	lose
 13297	1	move
 13298	1	shelves
@@ -24504,7 +26843,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13305	1	commenters
 13306	1	fewest
 13307	2	5
-13308	3	fits
+13308	4	fits
 13309	1	press
 13310	1	followed
 13311	1	buttons
@@ -24516,23 +26855,23 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13317	1	picture
 13318	1	everybody
 13319	1	fun
-13320	4	reading
+13320	5	reading
 13321	2	really
 13322	3	worth
 13323	1	readers
 13324	2	reason
 13325	1	moderators
 13326	1	play
-13327	4	program
-13328	1	always
+13327	5	program
+13328	2	always
 13329	1	acts
 13330	1	permissions
-13331	3	everything
-13332	4	else
+13331	4	everything
+13332	5	else
 13333	1	rest
 13334	2	agent
-13335	3	never
-13336	15	than
+13335	4	never
+13336	21	than
 13337	2	yourself
 13338	5	key
 13339	1	secret
@@ -24548,31 +26887,31 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13349	5	may
 13350	2	tick
 13351	2	needs
-13352	1	reads
+13352	2	reads
 13353	2	posts
 13354	1	6
-13355	6	long
+13355	7	long
 13356	1	90
-13357	2	after
+13357	3	after
 13358	2	stops
 13359	1	working
 13360	2	8
 13361	1	expk_
 13362	1	10
-13363	17	last
+13363	18	last
 13364	2	used
 13365	1	ends
-13366	5	keep
+13366	7	keep
 13367	1	variable
 13368	1	digg_api_key
 13369	1	export
 13370	1	expk_your_key
 13371	1	stop
 13372	2	revoke
-13373	1	answer
+13373	2	answer
 13374	1	401
 13375	1	leaks
-13376	1	terminal
+13376	4	terminal
 13377	1	curl
 13378	1	h
 13379	1	authorization
@@ -24584,15 +26923,15 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13385	1	12345
 13386	1	nodeid
 13387	1	23456
-13388	1	class
+13388	2	class
 13389	1	example.org
 13390	1	url
-13391	3	published
+13391	4	published
 13392	2	2026
 13393	1	11
 13394	1	29t06
 13395	1	16
-13396	1	25
+13396	3	25
 13397	1	08
 13398	1	00
 13399	1	limit
@@ -24604,9 +26943,9 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13405	1	echo
 13406	1	answers
 13407	1	debug
-13408	1	skip
+13408	2	skip
 13409	1	calls
-13410	3	start
+13410	6	start
 13411	1	header
 13412	1	json
 13413	3	send
@@ -24620,7 +26959,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13421	1	normally
 13422	1	20
 13423	1	stories.category
-13424	3	points
+13424	4	points
 13425	1	255
 13426	1	letters
 13427	1	http
@@ -24629,12 +26968,12 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13430	1	d
 13431	1	.
 13432	1	matters.
-13433	1	message
+13433	2	message
 13434	1	created
-13435	1	status
+13435	4	status
 13436	1	pending
 13437	1	201
-13438	2	checks
+13438	4	checks
 13439	1	something
 13440	1	missing
 13441	1	400
@@ -24655,8 +26994,8 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13456	1	object_id
 13457	2	digging
 13458	1	diggs.digg
-13459	1	sent
-13460	5	no
+13459	2	sent
+13460	7	no
 13461	1	says
 13462	1	invalid_token
 13463	1	insufficient_scope
@@ -24667,10 +27006,10 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13468	1	405
 13469	1	method
 13470	1	429
-13471	3	fast
+13471	5	fast
 13472	1	challenge
 13473	1	wait
-13474	1	minute
+13474	2	minute
 13475	1	slowly
 13476	1	complete
 13477	1	bash
@@ -24708,7 +27047,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13509	1	range
 13510	1	s.request
 13511	1	timeout
-13512	1	30
+13512	3	30
 13513	1	r.status_code
 13514	1	r.raise_for_status
 13515	1	return
@@ -24724,7 +27063,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13525	1	f
 13526	1	node.js
 13527	1	18
-13528	1	built
+13528	2	built
 13529	1	node
 13530	1	submit.mjs
 13531	1	const
@@ -24732,7 +27071,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13533	1	headers
 13534	1	process.env.digg_api_key
 13535	1	json.stringify
-13536	1	sentence
+13536	2	sentence
 13537	1	two.
 13538	1	answer.json
 13539	1	answer.status
@@ -24761,18 +27100,18 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13562	1	foreach
 13563	1	cat
 13564	1	slow
-13565	16	great
+13565	17	great
 13566	1	120
-13567	3	say
-13568	10	useful
-13569	3	until
+13567	4	say
+13568	11	useful
+13569	4	until
 13570	1	approved
-13571	4	guide
+13571	5	guide
 13572	1	doc
 13573	1	agent.md
-13574	1	week
-13575	2	download
-13576	5	change
+13574	4	week
+13575	3	download
+13576	6	change
 13577	2	running
 13578	2	6.0.15
 13579	1	maintained
@@ -24795,20 +27134,20 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13596	1	request
 13597	2	cms
 13598	1	litespeed
-13599	3	server
+13599	5	server
 13600	1	cache
 13601	1	8.3
 13602	1	mariadb
-13603	1	database
+13603	2	database
 13604	1	layout
 13605	1	screen
-13606	1	size
+13606	2	size
 13607	1	zoom
-13608	1	level
-13609	1	phones
+13608	2	level
+13609	2	phones
 13610	2	wide
 13611	2	desktop
-13612	1	offers
+13612	2	offers
 13613	1	option
 13614	1	moved
 13615	1	suggest
@@ -24820,7 +27159,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13621	1	pull
 13622	1	repositories
 13623	1	contributions
-13624	1	documentation
+13624	2	documentation
 13625	1	doc.exponential.earth
 13626	1	reporting
 13627	1	issue
@@ -24832,8 +27171,8 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13633	2	replace
 13634	2	outline
 13635	2	usually
-13636	3	covers
-13637	5	text
+13636	4	covers
+13637	6	text
 13638	2	should
 13639	2	cover
 13640	1	age
@@ -24845,11 +27184,11 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13646	1	give
 13647	2	recorded
 13648	1	automatically
-13649	2	logs
+13649	3	logs
 13650	1	cookies
 13651	2	third
 13652	1	loads
-13653	2	kept
+13653	4	kept
 13654	1	choices
 13655	1	children
 13656	1	flagged
@@ -24884,9 +27223,9 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13685	1	relevant
 13686	1	discussion
 13687	1	respect
-13688	9	home
-13689	4	phone
-13690	4	without
+13688	10	home
+13689	5	phone
+13690	5	without
 13691	1	permission
 13692	1	illegal
 13693	1	infringement
@@ -24900,7 +27239,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13701	1	material
 13702	1	violence
 13703	1	encourages
-13704	3	self
+13704	5	self
 13705	1	harm
 13706	1	misinformation
 13707	1	false
@@ -24912,21 +27251,21 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13713	1	serious
 13714	1	violations
 13715	1	limited
-13716	1	some
+13716	2	some
 13717	1	appeals
 13718	1	removed
 13719	2	mistake
 13720	3	today
 13721	1	ada_reader
-13722	15	tinker
+13722	16	tinker
 13723	1	ben_tinker
-13724	9	byte
+13724	10	byte
 13725	1	cleo_byte
 13726	12	dev
 13727	12	nightly
 13728	1	dev_nightly
-13729	15	eli
-13730	15	orbit
+13729	16	eli
+13730	16	orbit
 13731	1	eli_orbit
 13732	8	fay
 13733	8	lantern
@@ -24934,72 +27273,72 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13735	10	gus
 13736	10	pixel
 13737	1	gus_pixel
-13738	14	ivy
-13739	14	signal
+13738	15	ivy
+13739	15	signal
 13740	1	ivy_signal
-13741	4	look
+13741	5	look
 13742	1	voted
 13743	2	honest
 13744	1	coastal
 13745	1	towns
-13746	1	test
+13746	4	test
 13747	1	floating
-13748	1	solar
-13749	5	old
+13748	2	solar
+13749	8	old
 13750	1	harbors
-13751	1	several
+13751	2	several
 13752	1	harbor
 13753	2	trying
 13754	1	panels
 13755	2	water
 13756	1	longer
-13757	1	ships
+13757	2	ships
 13758	2	world
 13759	1	humble
-13760	1	usb
+13760	2	usb
 13761	1	cable
 13762	2	hidden
 13763	1	differences
 13764	1	charges
 13765	1	carries
-13766	3	plain
+13766	6	plain
 13767	1	markings
 13768	13	bookmarked
 13769	14	disagree
 13770	7	saving
 13771	1	tardigrades
 13772	1	animals
-13773	2	survive
+13773	3	survive
 13774	2	almost
 13775	1	bears
-13776	1	handle
+13776	2	handle
 13777	1	freezing
 13778	1	drying
 13779	1	even
 13780	2	encyclopedia
-13781	1	biology
+13781	2	biology
 13782	1	named
 13783	1	arguments
 13784	1	match
 13785	1	expressions
 13786	1	nullsafe
-13787	1	operator
+13787	2	operator
 13788	1	straight
 13789	3	release
-13790	22	tried
+13790	23	tried
 13791	15	weekend
 13792	1	friendly
 13793	1	checklist
 13794	1	securing
 13795	1	router
 13796	1	default
-13797	1	update
+13797	2	update
 13798	1	firmware
 13799	1	remote
-13800	1	ten
+13800	3	ten
 13801	1	howto
 13802	10	reminder
-13803	10	had
+13803	12	had
 13804	10	forgotten
 13805	10	basics
 13806	1	moment
@@ -25007,7 +27346,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13808	1	folder
 13809	2	beat
 13810	1	speed
-13811	2	backups
+13811	3	backups
 13812	1	lasting
 13813	2	decades
 13814	1	productivity
@@ -25016,24 +27355,24 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13817	1	beginning
 13818	1	browse
 13819	2	official
-13820	1	releases
+13820	2	releases
 13821	1	term
 13822	1	branches
 13823	11	question
 13824	23	thanks
 13825	12	posting
-13826	12	better
+13826	13	better
 13827	1	looks
-13828	1	publishes
+13828	3	publishes
 13829	1	log
 13830	1	upgrade
 13831	14	sharing
 13832	1	spot
 13833	2	international
-13834	1	station
+13834	2	station
 13835	1	backyard
 13836	1	brightest
-13837	1	night
+13837	3	night
 13838	2	sky
 13839	1	telescope
 13840	1	voyager
@@ -25049,18 +27388,18 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13850	1	packages
 13851	1	tutorial
 13852	2	minutes
-13853	1	looking
+13853	2	looking
 13854	1	walk
 13855	1	location
 13856	1	background
 13857	8	clear
 13858	7	team
 13859	1	vacuum
-13860	1	maps
+13860	2	maps
 13861	2	getting
 13862	1	surprisingly
 13863	1	vacuums
-13864	1	map
+13864	2	map
 13865	1	mapping
 13866	1	stores
 13867	2	actually
@@ -25081,8 +27420,8 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13882	1	puzzles
 13883	1	speedrunners
 13884	1	shortcut
-13885	1	twenty
-13886	1	year
+13885	2	twenty
+13886	7	year
 13887	1	platformer
 13888	2	frame
 13889	2	perfect
@@ -25094,23 +27433,23 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13895	1	speedrun
 13896	1	building
 13897	1	quiet
-13898	1	spare
-13899	1	parts
+13898	2	spare
+13899	2	parts
 13900	1	couple
 13901	1	drives
 13902	1	fan
 13903	1	curve
 13904	1	silent
-13905	1	file
+13905	7	file
 13906	1	diy
 13907	1	forms
-13908	1	fewer
+13908	2	fewer
 13909	1	field
 13910	1	raises
 13911	1	finish
 13912	1	ux
 13913	1	musicians
-13914	1	cheapest
+13914	2	cheapest
 13915	1	gear
 13916	1	sounds
 13917	1	thread
@@ -25121,7 +27460,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13922	1	studio
 13923	1	practical
 13924	1	effects
-13925	1	classic
+13925	2	classic
 13926	1	films
 13927	1	miniatures
 13928	1	matte
@@ -25147,20 +27486,20 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13948	1	copies
 13949	2	storage
 13950	1	accidents
-13951	1	backup
+13951	3	backup
 13952	1	locks
 13953	1	unlocks
-13954	2	messages
+13954	3	messages
 13955	1	private
 13956	1	birthplace
-13957	2	history
+13957	4	history
 13958	1	extensions
 13959	1	cleaner
 13960	1	ons
 13961	1	installed
 13962	1	tab
 13963	1	recommend
-13964	2	computers
+13964	3	computers
 13965	1	logic
 13966	1	gates
 13967	1	prior
@@ -25171,7 +27510,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13972	1	steam
 13973	1	hot
 13974	1	oven
-13975	2	often
+13975	4	often
 13976	1	flat
 13977	1	baking
 13978	1	courses
@@ -25179,27 +27518,27 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 13980	1	zero
 13981	2	collected
 13982	1	paced
-13983	1	line
-13984	2	heat
+13983	2	line
+13984	4	heat
 13985	1	pumps
-13986	1	jargon
+13986	2	jargon
 13987	1	moving
 13988	1	beats
 13989	1	installing
 13990	1	blue
 13991	1	sunsets
-13992	1	red
+13992	2	red
 13993	1	wavelength
 13994	1	light
 13995	1	scatters
 13996	1	orange
-13997	1	evenings
+13997	2	evenings
 13998	1	physics
-13999	1	weather
+13999	2	weather
 14000	1	shops
-14001	1	brings
+14001	2	brings
 14002	1	newsletters
-14003	1	photos
+14003	2	photos
 14004	1	replies
 14005	1	expensive
 14006	1	dozen
@@ -25214,8 +27553,8 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14015	1	overnight
 14016	1	fine
 14017	1	enemy
-14018	1	batteries
-14019	1	years
+14018	2	batteries
+14019	3	years
 14020	1	lighter
 14021	1	launcher
 14022	1	turning
@@ -25226,14 +27565,14 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14027	1	confusing
 14028	1	met
 14029	1	oldest
-14030	1	newcomers
+14030	2	newcomers
 14031	1	dancing
 14032	1	babies
 14033	1	base
 14034	1	classics
-14035	2	came
+14035	3	came
 14036	1	hiring
-14037	1	managers
+14037	2	managers
 14038	1	developer
 14039	1	writing
 14040	1	curiosity
@@ -25246,32 +27585,32 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14047	1	sound
 14048	1	chip
 14049	1	retro
-14050	1	hosting
+14050	3	hosting
 14051	1	rss
 14052	1	algorithms
 14053	1	selfhosting
 14054	1	desk
 14055	1	stretches
 14056	1	sit
-14057	1	day
+14057	4	day
 14058	1	hour
 14059	1	neck
 14060	1	happier
 14061	1	illustrated
 14062	1	local
 14063	1	meetups
-14064	1	tool
-14065	1	monthly
+14064	2	tool
+14065	2	monthly
 14066	1	meetup
 14067	1	helped
 14068	1	faster
-14069	1	course
+14069	2	course
 14070	2	well
 14071	1	timers
 14072	1	converters
 14073	1	calculators
 14074	1	ups
-14075	1	sentences
+14075	2	sentences
 14076	1	ledger
 14077	1	copied
 14078	1	block
@@ -25295,7 +27634,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14096	1	reliability
 14097	1	ease
 14098	1	giants
-14099	1	ever
+14099	2	ever
 14100	1	cc
 14101	1	sa
 14102	1	4.0
@@ -25325,7 +27664,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14170	1	quotes
 14171	1	said
 14172	1	strokes
-14173	1	fell
+14173	2	fell
 14174	1	oaks
 14175	1	persistence
 14176	1	conquer
@@ -25349,7 +27688,7 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14194	1	divine
 14195	1	francis
 14196	1	bacon
-14197	1	thousand
+14197	2	thousand
 14198	1	miles
 14199	1	single
 14200	1	lao
@@ -25364,6 +27703,223 @@ COPY public.ezsearch_word (id, object_count, word) FROM stdin;
 14209	1	mountain
 14210	1	carrying
 14211	1	stones
+14212	1	slash
+14213	1	networking
+14214	1	moderated
+14215	1	might
+14216	1	implementation
+14217	1	v2
+14218	1	empowered
+14219	1	homepage
+14220	9	slashnews
+14221	1	want
+14222	1	past
+14223	1	earlier
+14224	3	kai
+14225	1	kai_terminal
+14226	4	mira
+14227	1	mira_kernel
+14228	4	otto
+14229	4	patch
+14230	1	otto_patch
+14231	3	pia
+14232	3	uplink
+14233	1	pia_uplink
+14234	5	rex
+14235	5	compiler
+14236	1	rex_compiler
+14237	4	suki
+14238	4	bitflip
+14239	1	suki_bitflip
+14240	2	mb
+14241	1	rescue
+14242	1	boots
+14243	3	laptops
+14244	1	volunteer
+14245	1	released
+14246	1	smallest
+14247	1	stick
+14248	3	recovery
+14249	2	disk
+14250	1	booted
+14251	1	laptop
+14252	1	drawer
+14253	1	impressive
+14254	1	wonder
+14255	1	codebase
+14256	2	readable
+14257	1	maintain
+14258	1	contributors
+14259	1	habits
+14260	1	understandable
+14261	1	maintenance
+14262	1	commits
+14263	1	tests
+14264	1	afraid
+14265	1	delete
+14266	1	removing
+14267	1	dead
+14268	1	readability
+14269	1	win
+14270	1	students
+14271	2	network
+14272	1	recycled
+14273	1	school
+14274	1	turned
+14275	1	sensors
+14276	1	stations
+14277	1	readings
+14278	1	families
+14279	2	codes
+14280	1	passwords
+14281	1	parents
+14282	1	exactly
+14283	1	detail
+14284	1	needed
+14285	1	section
+14286	1	printing
+14287	1	guides
+14288	1	static
+14289	1	generator
+14290	1	writes
+14291	2	html
+14292	1	daemon
+14293	1	monitoring
+14294	1	repair
+14295	1	cafe
+14296	1	fixed
+14297	1	neighborhood
+14298	2	fixes
+14299	2	hinges
+14300	1	keyboards
+14301	1	amateur
+14302	1	astronomers
+14303	1	satellite
+14304	1	millisecond
+14305	1	radio
+14306	1	receivers
+14307	1	amateurs
+14308	1	compared
+14309	1	recordings
+14310	1	measured
+14311	1	precisely
+14312	1	expected
+14313	1	turns
+14314	1	tenth
+14315	1	maintainers
+14316	1	feature
+14317	1	slows
+14318	1	hard
+14319	1	mine
+14320	2	printed
+14321	1	forever
+14322	1	teacher
+14323	1	pulled
+14324	1	plug
+14325	1	yours
+14326	1	nostalgia
+14327	1	loop
+14328	1	apparently
+14329	1	started
+14330	1	calculator
+14331	1	could
+14332	1	subtraction
+14333	1	mirror
+14334	1	downloads
+14335	2	city
+14336	2	hosts
+14337	1	bandwidth
+14338	1	mirrors
+14339	1	libraries
+14340	1	evening
+14341	1	teaches
+14342	1	retirees
+14343	1	twelve
+14344	1	end
+14345	1	participant
+14346	1	calendar
+14347	1	forum
+14348	1	threads
+14349	1	command
+14350	1	cron
+14351	1	paste
+14352	1	warns
+14353	3	month
+14354	2	trap
+14355	1	wish
+14356	1	center
+14357	1	heats
+14358	1	swimming
+14359	1	pool
+14360	1	waste
+14361	1	pipes
+14362	1	door
+14363	1	heating
+14364	1	centers
+14365	1	fans
+14366	3	restore
+14367	1	1990s
+14368	1	strategy
+14369	2	current
+14370	1	rewrote
+14371	1	scratch
+14372	2	preservation
+14373	1	rewrites
+14374	1	town
+14375	1	council
+14376	1	notice
+14377	1	store
+14378	2	purpose
+14379	1	book
+14380	1	winter
+14381	1	bonus
+14382	1	textbook
+14383	1	cells
+14384	1	errors
+14385	1	train
+14386	1	replaces
+14387	1	paper
+14388	1	timetables
+14389	2	e
+14390	2	ink
+14391	1	signs
+14392	1	palm
+14393	1	sized
+14394	1	panel
+14395	1	transport
+14396	1	display
+14397	1	sun
+14398	1	shell
+14399	1	prompt
+14400	1	branch
+14401	1	green
+14402	1	dot
+14403	1	cached
+14404	1	volunteers
+14405	1	drinking
+14406	1	fountain
+14407	1	large
+14408	2	summer
+14409	1	checked
+14410	1	mapped
+14411	1	fountains
+14412	1	wave
+14413	2	restored
+14414	1	operations
+14415	1	hurts
+14416	1	automate
+14417	1	known
+14418	1	checksum
+14419	1	commit
+14420	1	letter
+14421	1	legacy
+14422	1	somebody
+14423	1	brilliant
+14424	1	forums
+14425	1	hope
+14426	1	quickest
+14427	1	secure
+14428	1	switched
 \.
 
 
@@ -25571,6 +28127,26 @@ COPY public.ezurl (created, id, is_valid, last_checked, modified, original_url_m
 1796970251	261	1	0	1796970251	9915837a3005d16ad6b077ebee7a5783	https://www.youtube.com/watch?v=eQNBcIPSROs
 1796970253	262	1	0	1796970253	87ec638d244b0071acec65ccf3053dab	https://creativecommons.org/licenses/by-sa/4.0/
 1796970284	263	1	0	1796970284	b9f296df1bbbb32a1eaf5a451848f7d3	/notification/settings
+1797013083	264	1	0	1797013083	f845ece06c2b67945361d4f185b7ea84	https://example.org/news/rescue-image
+1797013084	265	1	0	1797013084	3d523298c5230ef65d0340f65369e7c5	https://example.org/ask/old-codebase
+1797013085	266	1	0	1797013085	88f40def3f4281d4284a57f92540febc	https://example.org/science/weather-network
+1797013086	267	1	0	1797013086	6172aca65fc5f9f13dd5c879b808dd95	https://example.org/security/family-guide
+1797013087	268	1	0	1797013087	6fd640cec13e7698f78e96f2022be947	https://example.com/projects/status-page
+1797013087	269	1	0	1797013087	0033b04c14e4205702d095bddd8fd2c1	https://example.org/hardware/repair-cafe
+1797013088	270	1	0	1797013088	93dcc0e7ccfca15129aba0cde9425946	https://example.org/space/satellite-timing
+1797013088	271	1	0	1797013088	efcda8ea7d56c7ca67bef91421e7bca7	https://example.net/software/editor-25
+1797013089	272	1	0	1797013089	e0181393978dea6230e9a3b53630865f	https://example.org/ask/first-program
+1797013090	273	1	0	1797013090	fe0756627eb66dc9ee39dd74a8747816	https://example.org/internet/library-mirror
+1797013090	274	1	0	1797013090	a5dac90c77e34057234e3535d807591b	https://example.org/education/home-server
+1797013091	275	1	0	1797013091	2cb4e0b35cb6032ae1d99402a45fee85	https://example.com/projects/cron-explain
+1797013092	276	1	0	1797013092	75a91d67a600c771f98074b01740b2d2	https://example.org/energy/pool-heat
+1797013092	277	1	0	1797013092	b385890dcbe347087c3fce683ea72294	https://example.net/gaming/restoration
+1797013093	278	1	0	1797013093	3a1f939871e23ecc1c8a360bf82779c5	https://example.org/privacy/council-notice
+1797013093	279	1	0	1797013093	38cfeaec9db698e13f26002ab27e6519	https://example.org/ask/science-books
+1797013093	280	1	0	1797013093	9d58705c8a4cab8f83de9eca269988c1	https://example.org/technology/eink-signs
+1797013094	281	1	0	1797013094	7cfa2d6bc54a6dc06244b00c90d338aa	https://example.com/projects/prompt-status
+1797013094	282	1	0	1797013094	f979e67f889703fbe8e19d7349adc4a2	https://example.org/world/fountains
+1797013095	283	1	0	1797013095	09ed06025fe5b42aeb66c559efa3d1e4	https://example.org/ask/test-backup
 \.
 
 
@@ -25737,6 +28313,27 @@ COPY public.ezurl_object_link (contentobject_attribute_id, contentobject_attribu
 1771	8	129
 13122	2	263
 12138	4	181
+1617	15	118
+13353	1	264
+13373	1	265
+13396	1	266
+13413	1	267
+13433	1	268
+13450	1	269
+13467	1	270
+13481	1	271
+13498	1	272
+13518	1	273
+13532	1	274
+13549	1	275
+13566	1	276
+13580	1	277
+13597	1	278
+13611	1	279
+13628	1	280
+13645	1	281
+13659	1	282
+13676	1	283
 \.
 
 
@@ -25767,11 +28364,12 @@ COPY public.ezurlalias_ml (action, action_type, alias_redirects, id, is_alias, i
 nop:	nop	1	14	0	0	1	14	0	foo_bar_folder	0288b6883046492fa92e4a84eb67acc9
 eznode:708	eznode	1	713	0	0	3	833	0	topusers	16e21798d50a2904bb5f7dfaa83ec83c
 eznode:688	eznode	1	707	0	0	3	709	0	diggnews	18382746ea894b6c323b33fbb4b376b9
-eznode:2	eznode	1	1194	0	0	3	1	0	websites	1dd6473a75df4ac65f0911dbafee927f
+eznode:2	eznode	1	1294	0	0	3	1	0	websites	1dd6473a75df4ac65f0911dbafee927f
 eznode:277	eznode	1	438	0	0	3	717	0	digg-all	2c9aaec4883624c0933a8e66e0aff199
 eznode:94	eznode	1	73	0	0	3	724	0	contact	2f8a6bf31f3bd67bd2d9720c58b19c9a
+eznode:1156	eznode	1	1292	0	0	3	1231	0	legal	2fbd4ee396cdac223059952a7fe01e54
 eznode:58	eznode	1	25	0	1	3	25	0	design	31c13f47ad87dd7baa2d558a91e0fbb9
-eznode:710	eznode	1	715	0	1	3	715	0	digg	340c2df22a22533f75b6820566d02b97
+eznode:710	eznode	1	715	0	0	3	1295	0	digg	340c2df22a22533f75b6820566d02b97
 eznode:260	eznode	1	242	0	0	2	719	0	Login2	3b38c223cd0767c5e6f40a7fb86159b4
 eznode:709	eznode	1	714	0	0	3	834	0	topstories	467736a97006ea2b3832b8d1a9668dc3
 eznode:71	eznode	1	50	0	0	3	721	0	about	46b3931b9959c927df4fc65fdee94b07
@@ -25782,18 +28380,25 @@ eznode:688	eznode	1	679	0	0	3	709	0	news	508c75c8507a2ae5223dfd2faeb98122
 nop:	nop	1	17	0	0	1	17	0	media2	50e2736330de124f6edea9b008556fe6
 eznode:688	eznode	1	706	0	0	3	709	0	digg-news	52656a175b9a9d4ecf6b25ea7f172b01
 eznode:707	eznode	1	712	0	0	3	726	0	stories	5e0bfe3e3e1cf5f82a532eb269d93342
+eznode:1151	eznode	1	1287	0	0	3	1226	0	ask	5ed33f7008771c9d49e3716aeaeca581
 eznode:43	eznode	1	9	0	1	3	9	0	media	62933a2951ef01f4eafd9bdf4d3cd2f0
+eznode:1153	eznode	1	1289	0	0	3	1228	0	past	68e2d83709f317938b51e53f7552ed04
 eznode:277	eznode	1	263	0	0	3	717	0	diggall	6ad4f7e9ac64b2728a41088d7363882c
 nop:	nop	1	21	0	0	1	21	0	setup3	732cefcf28bf4547540609fb1a786a30
 eznode:260	eznode	1	241	0	0	2	719	0	signup	7d2abf2d0fa7c3a0c13236910f30bc43
 nop:	nop	1	3	0	0	1	3	0	users2	86425c35a33507d479f71ade53a669aa
+eznode:1157	eznode	1	1293	0	0	3	1232	0	credits	928735d6f2c63bee316dd511c8ccaf55
 eznode:5	eznode	1	2	0	1	3	2	0	users	9bc65c2abec141778ffaa729489f3e87
+eznode:710	eznode	1	1295	0	1	3	1295	0	slash	9fbbaa4cc515bc46e0c12e82a31df736
 eznode:277	eznode	1	1166	0	0	3	717	0	all	a181a603769c1f98ad927e7367c7aa51
+eznode:1154	eznode	1	1290	0	0	3	1229	0	comments	a5d491060952aa8ad5fdee071be752de
+eznode:1152	eznode	1	1288	0	0	3	1227	0	show	a7dd12b1dab17d25467b0b0a4c8d4a92
 eznode:265	eznode	1	247	0	0	2	832	0	search2	aced3469f664cc3e744e75c031e4e420
 eznode:2	eznode	1	1	0	1	3	1	0		d41d8cd98f00b204e9800998ecf8427e
 eznode:259	eznode	1	240	0	0	2	718	0	login	d56b699830e77ba53855679cb1d252da
 eznode:263	eznode	1	245	0	0	2	835	0	sitemap	e1da49db34b0bdfdddaba2ad6552f848
-eznode:710	eznode	1	1165	0	0	3	715	1		d41d8cd98f00b204e9800998ecf8427e
+eznode:1155	eznode	1	1291	0	0	3	1230	0	lists	e6dbca21d4865b265ca2780205b19305
+eznode:710	eznode	1	1165	0	0	3	1295	1		d41d8cd98f00b204e9800998ecf8427e
 eznode:258	eznode	1	238	0	1	3	238	2	partners	7896f8fa69398c56d86a65357615c41f
 eznode:14	eznode	1	6	0	1	3	6	2	editors	a147e136bfa717592f2bd70bd4b53b17
 eznode:44	eznode	1	10	0	1	3	10	2	anonymous-users	c2803c3fa1b0b5423237b4e018cae755
@@ -25806,14 +28411,20 @@ eznode:14	eznode	1	29	0	0	1	6	3	editors	a147e136bfa717592f2bd70bd4b53b17
 nop:	nop	1	7	0	0	1	7	3	administrator_users2	a7da338c20bf65f9f789c87296379c2a
 eznode:13	eznode	1	27	0	0	1	5	3	administrator_users	aeb8609aa933b0899aa012c71139c58c
 eznode:44	eznode	1	30	0	0	1	10	3	anonymous_users	e9e5ad0c05ee1a43715572e5cc545926
+eznode:1159	eznode	1	1234	0	1	3	1234	4	mira-kernel	03d1fce57231e37e21f153640ab89866
 eznode:997	eznode	1	1032	0	1	3	1032	4	fay-lantern	087d695e9c6e1c25ca4b9ad5b6e0de74
+eznode:1163	eznode	1	1238	0	1	3	1238	4	suki-bitflip	156e0d5d7ebee3f187b1c1e9a45ce406
 eznode:998	eznode	1	1033	0	1	3	1033	4	gus-pixel	206e8c673011a1774716af358b0309ae
 eznode:994	eznode	1	1029	0	1	3	1029	4	cleo-byte	3b6c646f40263b20d7379dea36b90d47
 eznode:995	eznode	1	1030	0	1	3	1030	4	dev-nightly	59b3e32b6f9969aa81469093717752a9
+eznode:1162	eznode	1	1237	0	1	3	1237	4	rex-compiler	86508ba242853625f02037d9922ca151
+eznode:1158	eznode	1	1233	0	1	3	1233	4	kai-terminal	892b1ed666b72f32c5c778f51d7746a2
 eznode:992	eznode	1	1027	0	1	3	1027	4	ada-reader	94b0dd52d560789412100515f28a48a6
 eznode:993	eznode	1	1028	0	1	3	1028	4	ben-tinker	a17ce3da77b4d4a1744079e03898ecc2
 eznode:999	eznode	1	1034	0	1	3	1034	4	ivy-signal	b8ca62e60767b14b23be1ed3dfa1c7bd
 eznode:996	eznode	1	1031	0	1	3	1031	4	eli-orbit	cb81a8544168b5c2ca4348a618271386
+eznode:1160	eznode	1	1235	0	1	3	1235	4	otto-patch	cf9c42e2ba784e68f2ee97bf99439fc0
+eznode:1161	eznode	1	1236	0	1	3	1236	4	pia-uplink	ec0482514ecd55da840946845ddc34d6
 eznode:15	eznode	1	8	0	1	3	8	5	administrator-user	5a9d7b0ec93173ef4fedee023209cb61
 eznode:15	eznode	1	28	0	0	0	8	7	administrator_user	a3cca2de936df1e2f805710399989971
 eznode:59	eznode	1	38	0	1	3	38	9	banners	009a93317a248d0fbcd664b6fa5e79e8
@@ -25856,30 +28467,29 @@ eznode:62	eznode	1	41	0	1	2	41	38	woman-products	e93019e7e0839625b0b6627ad50147e
 eznode:66	eznode	1	45	0	1	2	45	38	woman-solutions	f12b59c52ee7cd2e125cb5f66d15c0a3
 eznode:1056	eznode	1	1091	0	1	3	1091	683	why-good-forms-ask-fewer-questions	3357213328b1dfe23e09559725319132
 eznode:1053	eznode	1	1088	0	1	3	1088	684	speedrunners-find-a-new-shortcut-in-a-twenty-year-old-platformer	3d2bd4050494b7485bd85bf4a7cf961e
+eznode:1192	eznode	1	1267	0	1	3	1267	684	fans-restore-a-1990s-strategy-game-to-run-on-current-systems	747809f37c503bfff26307d0667fd21d
 eznode:1055	eznode	1	1090	0	1	3	1090	685	building-a-quiet-home-server-from-spare-parts	11227450551ec3f92f92dba833783430
+eznode:1178	eznode	1	1253	0	1	3	1253	685	repair-cafe-reports-more-laptops-fixed-than-phones-for-the-first-time	d9cab890de4319413e01904058744d2f
 eznode:1121	eznode	1	1156	0	1	3	1156	686	a-list-of-useful-simple-websites-that-do-one-thing-well	452bf0b44584b94425bb92b7fee95d56
+eznode:1164	eznode	1	1239	0	1	3	1239	687	small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops	1110aaa111e14f38392e12cc9b80aac6
 eznode:1013	eznode	1	1048	0	1	3	1048	687	the-linux-kernel-archives-every-release-since-the-beginning	73af7af99cd54712b468498d4d3776f2
+eznode:1199	eznode	1	1274	0	1	3	1274	687	show-slashnews-my-shell-prompt-that-shows-the-build-status-of-the-current-branch	8408a22fa2b5a89e005af691420e26c1
 eznode:1059	eznode	1	1094	0	1	3	1094	689	the-practical-effects-behind-classic-science-fiction-films	6a2d0382ae5890a7463c6749c749ba3d
 eznode:1058	eznode	1	1093	0	1	3	1093	690	musicians-share-the-cheapest-gear-that-sounds-great	b27e280cff2cd8eb066648e706148112
 eznode:1008	eznode	1	1043	0	1	3	1043	691	php-8-features-you-can-start-using-today	5e5f136dd685fbd02112867d00ed09c8
+eznode:1183	eznode	1	1258	0	1	3	1258	691	ask-slashnews-what-was-your-first-program	ca0e2812b730e48d6efbd23c2d1d072e
+eznode:1167	eznode	1	1242	0	1	3	1242	691	ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable	e6aaf014a84ed0e2ebc97aa24106a2c9
+eznode:1195	eznode	1	1270	0	1	3	1270	692	ask-slashnews-which-science-book-changed-how-you-think-about-computers	87d872d3988f3cd431098029391f7a4e
 eznode:1007	eznode	1	1042	0	1	3	1042	692	tardigrades-the-tiny-animals-that-survive-almost-anything	f29dbeac5d05837d8c1590fa326df70c
+eznode:1171	eznode	1	1246	0	1	3	1246	692	students-build-a-weather-station-network-from-recycled-phone-parts	fc522cb633387f926624c155f381efb0
+eznode:1173	eznode	1	1248	0	1	3	1248	694	password-managers-a-plain-language-guide-for-families	5043c2c8f5b1cd031fc8b1aa09426086
 eznode:1010	eznode	1	1045	0	1	3	1045	694	a-friendly-checklist-for-securing-your-home-router	e456073c36a9cc8f69edfb8bdb4a6bab
 eznode:1012	eznode	1	1047	0	1	3	1047	695	plain-text-note-taking-is-having-a-moment	68faf94a530437139994ab6e05eb67c1
+eznode:1202	eznode	1	1277	0	1	3	1277	695	ask-slashnews-how-do-you-test-a-backup	8353cf9564bb93871a2c890283f7996f
+eznode:1181	eznode	1	1256	0	1	3	1256	695	text-editor-turns-25-and-still-starts-in-under-a-tenth-of-a-second	8475950e612efdfb3669cec1020c4104
+eznode:1197	eznode	1	1272	0	1	3	1272	696	train-operator-replaces-paper-timetables-with-solar-e-ink-signs	7d48e4e269e768c0877c91a1561d8778
 eznode:1002	eznode	1	1037	0	1	3	1037	696	why-the-humble-usb-c-cable-has-so-many-hidden-differences	7f404426ffe92c172ea6a31834ec7a01
 eznode:1000	eznode	1	1035	0	1	3	1035	709	community-news-sites-are-back-and-members-pick-the-front-page	f63f9b9750d593afef28bb3cefd2c6bc
-eznode:265	eznode	1	723	0	0	2	832	715	search	06a943c59f33a34bb5924aaf72cd2995
-eznode:708	eznode	1	727	0	0	3	833	715	topusers	16e21798d50a2904bb5f7dfaa83ec83c
-eznode:94	eznode	1	724	0	1	3	724	715	contact	2f8a6bf31f3bd67bd2d9720c58b19c9a
-eznode:709	eznode	1	728	0	0	3	834	715	topstories	467736a97006ea2b3832b8d1a9668dc3
-eznode:71	eznode	1	721	0	1	3	721	715	about	46b3931b9959c927df4fc65fdee94b07
-eznode:687	eznode	1	720	0	1	3	720	715	c	4a8a08f09d37b73795649038408b5f33
-eznode:807	eznode	1	830	0	1	3	830	715	tools	4a931512ce65bdc9ca6808adf92d8783
-eznode:707	eznode	1	726	0	1	3	726	715	stories	5e0bfe3e3e1cf5f82a532eb269d93342
-eznode:277	eznode	1	822	0	0	3	717	715	diggall	6ad4f7e9ac64b2728a41088d7363882c
-eznode:260	eznode	1	719	0	1	2	719	715	signup	7d2abf2d0fa7c3a0c13236910f30bc43
-eznode:277	eznode	1	717	0	1	3	717	715	all	a181a603769c1f98ad927e7367c7aa51
-eznode:259	eznode	1	718	0	1	2	718	715	login	d56b699830e77ba53855679cb1d252da
-eznode:263	eznode	1	722	0	0	2	835	715	sitemap	e1da49db34b0bdfdddaba2ad6552f848
 eznode:959	eznode	1	1178	0	0	3	991	720	bugs_debugging	024f40b0e59034b0c3dcec19ef7be85d
 eznode:970	eznode	1	1003	0	1	3	1003	720	visuals	02b10f0f0001d0b1416845050dfcfe6a
 eznode:945	eznode	1	977	0	1	3	977	720	energy	05e7d19a6d002118deef70d21ff4226e
@@ -26025,20 +28635,27 @@ eznode:709	eznode	1	834	0	1	3	834	830	top-stories	f502218bbda546a7c0bb9614bfb2c8
 eznode:1016	eznode	1	1051	0	1	3	1051	925	diggclone-run-your-own-community-news-site	57077483473365ef1d8e3a5b0ba180b0
 eznode:1107	eznode	1	1142	0	1	3	1142	927	what-hiring-managers-look-for-in-a-first-developer-job	b6cbc4eb64e5ad853ca35c72dc6c283b
 eznode:1060	eznode	1	1095	0	1	3	1095	937	why-old-sitcoms-look-so-different-on-new-tvs	28d74b26f48ae502835590c1a21ed679
+eznode:1180	eznode	1	1255	0	1	3	1255	940	amateur-astronomers-time-a-satellite-pass-to-the-millisecond-with-radio-receivers	03c11b7d05910164933b78a998aea459
 eznode:1023	eznode	1	1058	0	1	3	1058	940	how-to-spot-the-international-space-station-from-your-backyard	d0f3de5de938de31f9026dbb8668f455
 eznode:1040	eznode	1	1075	0	1	3	1075	943	robot-vacuum-maps-are-getting-surprisingly-good	a399eb852fff760493f6bcf764445f2f
 eznode:1033	eznode	1	1068	0	1	3	1068	945	a-gentle-introduction-to-python-virtual-environments	f6a3f2e6a623660e3034d4c3a6b4f063
 eznode:1035	eznode	1	1070	0	1	3	1070	946	what-your-phone-shares-when-you-are-not-looking	5336c76544754fdb8956c90b17f8fc73
+eznode:1194	eznode	1	1269	0	1	3	1269	946	town-council-publishes-its-first-plain-language-data-protection-notice	f8cb57ed0eeec62051efb940af7364a8
+eznode:1189	eznode	1	1264	0	1	3	1264	950	show-slashnews-a-command-line-tool-that-explains-cron-lines-in-plain-words	0d5347b5740e9f13acfec1ea64042762
+eznode:1176	eznode	1	1251	0	1	3	1251	950	show-slashnews-a-tiny-static-status-page-generator	1d0f04e08665a458fa5cc65f0c48b6e6
 eznode:1047	eznode	1	1082	0	1	3	1082	950	what-the-gnu-general-public-license-actually-asks-of-you	40427f6506340268a7c0fc501d688f4a
 eznode:1030	eznode	1	1065	0	1	3	1065	951	the-voyager-probes-are-still-talking-to-us-after-decades	7306cbf300026941348e9484fc9d2ff8
 eznode:1098	eznode	1	1133	0	1	3	1133	952	battery-tips-that-really-work-and-myths-that-do-not	bde613eda2606a586050225fd0ee1f12
 eznode:1048	eznode	1	1083	0	1	3	1083	955	the-monty-hall-problem-still-fools-almost-everyone	c464495666fa3e83bbc36111b30d729c
 eznode:1077	eznode	1	1112	0	1	3	1112	964	where-the-first-web-page-still-lives	627c780da03f2560d6c74c6ba56708c8
+eznode:1186	eznode	1	1261	0	1	3	1261	964	library-opens-a-public-mirror-for-free-software-downloads	f9fa5df53414346d0b619c0453cb1576
 eznode:1102	eznode	1	1137	0	1	3	1137	966	error-messages-that-made-us-laugh	0831a8622e46d996c49c72b955cc1410
 eznode:1084	eznode	1	1119	0	1	3	1119	972	the-science-of-a-perfect-loaf-of-bread	e3244d9bea6a05776fead48e418c42dc
 eznode:1078	eznode	1	1113	0	1	3	1113	973	browser-extensions-worth-trying-for-a-cleaner-web	c72f803076fe45dce466263d6199a74d
 eznode:1087	eznode	1	1122	0	1	3	1122	977	heat-pumps-explained-without-the-jargon	6ab4c72133665787bdaf67ea453bc1d9
+eznode:1191	eznode	1	1266	0	1	3	1266	977	data-center-heats-a-swimming-pool-with-its-waste-heat	79a3d81ff6181b1c30022b5f6c42ddaf
 eznode:1072	eznode	1	1107	0	1	3	1107	978	public-key-cryptography-in-plain-words	76ac72101223f303628b7a96d91748e3
+eznode:1187	eznode	1	1262	0	1	3	1262	979	evening-course-teaches-retirees-to-run-their-own-home-server	b7316a3371c20c0b874bda55fe054b40
 eznode:1086	eznode	1	1121	0	1	3	1121	979	free-courses-that-teach-programming-from-zero	d15da2bc1eb2dbaa0a264e7c9b96e4a8
 eznode:1092	eznode	1	1127	0	1	3	1127	980	why-the-sky-is-blue-and-sunsets-are-red	aedadcf4be365e9403e3c21759fb6f86
 eznode:1128	eznode	1	1163	0	1	3	1163	983	what-a-blockchain-is-in-five-sentences	a3ffbffe3c7d707876400b72b773c542
@@ -26050,6 +28667,7 @@ eznode:1062	eznode	1	1097	0	1	3	1097	993	how-spam-filters-learned-to-read	412ecf
 eznode:1100	eznode	1	1135	0	1	3	1135	994	getting-more-years-out-of-an-older-android-phone	025fe453d4de9dd3e8a9ad00a41495ed
 eznode:1119	eznode	1	1154	0	1	3	1154	996	local-meetups-are-the-best-way-to-learn-a-new-tool	2ee7ed9e168e20d966f15cc998fc7f0e
 eznode:1001	eznode	1	1036	0	1	3	1036	997	coastal-towns-test-floating-solar-farms-on-old-harbors	17c102eae9ee96a7ef34b64640ff1ccc
+eznode:1200	eznode	1	1275	0	1	3	1275	997	volunteers-map-every-public-drinking-fountain-in-a-large-city	b240ecf5c2cab6a20cc6ea1876d5a3cb
 eznode:1015	eznode	1	1050	0	1	3	1050	999	exponential-6-0-15-what-a-content-management-system-release-looks-like	b2c57618258214c4fccf639b02d1fc8d
 eznode:1104	eznode	1	1139	0	1	3	1139	1001	the-oldest-internet-memes-explained-for-newcomers	b5e1dc7a07883d1c88b0caac12824d61
 eznode:1112	eznode	1	1147	0	1	3	1147	1005	self-hosting-your-own-rss-reader	9a4f4c2c5e4a809e93834399cf0c8747
@@ -26152,18 +28770,65 @@ eznode:1132	eznode	1	1198	0	0	2	1210	1195	your-new-key-is-shown-only-once-copy-i
 eznode:1130	eznode	1	1196	0	0	2	1208	1195	your-account-page-user-edit-with-the-api-keys-box	3f36f87144719cb12a97251f8c960cc1
 eznode:1131	eznode	1	1197	0	0	2	1209	1195	make-a-key-type-a-name-and-tick-the-boxes-your-bot-needs	73095eb108c8c675cf403782cc3b4c56
 eznode:1133	eznode	1	1199	0	0	2	1211	1195	revoke-a-key-every-program-that-uses-it-stops-at-once	a7f4079ba70be056ba711824f2c9f2ff
+eznode:1207	eznode	1	1282	0	1	3	1282	1213	every-legacy-system-was-somebody-s-brilliant-new-idea-once	088723b25447c472b81687cf548ddf83
+eznode:1205	eznode	1	1280	0	1	3	1280	1213	a-good-commit-message-is-a-letter-to-the-person-who-fixes-your-bug-next-year	0d368eb8780df4eaed6a8c35a9d9e0dc
+eznode:1206	eznode	1	1281	0	1	3	1281	1213	the-best-time-to-write-the-test-was-before-the-bug-the-second-best-time-is-now	33efac5648c3c455f9719e8003c59c99
 eznode:1143	eznode	1	1218	0	1	3	1218	1213	it-is-a-capital-mistake-to-theorize-before-one-has-data-arthur-conan-doyle-a-scandal-in-bohemia	3eb9e853b3a7b0f58a0fb3683d7690f0
 eznode:1148	eznode	1	1223	0	1	3	1223	1213	the-journey-of-a-thousand-miles-begins-with-a-single-step-lao-tzu-tao-te-ching	6150f75b5d71c2fe35628d67c41b6010
 eznode:1147	eznode	1	1222	0	1	3	1222	1213	knowledge-is-power-francis-bacon	644d2c3765fb10145281499075ae78bf
+eznode:1210	eznode	1	1285	0	1	3	1285	1213	the-quickest-server-to-secure-is-the-one-you-switched-off-on-purpose	6fdc58480eedcd6712d4ac6cb52ee620
 eznode:1149	eznode	1	1224	0	1	3	1224	1213	real-knowledge-is-to-know-the-extent-of-one-s-ignorance-confucius	76c09781d7caeaa2714620542872661d
 eznode:1140	eznode	1	1215	0	1	3	1215	1213	lost-time-is-never-found-again-benjamin-franklin-poor-richard-s-almanack	7bde2657140ef7cbad1c72f8ff6fd0b1
+eznode:1208	eznode	1	1283	0	1	3	1283	1213	read-the-logs-before-you-read-the-forums	7fe60d73380be63edd4f8147b667383b
 eznode:1139	eznode	1	1214	0	1	3	1214	1213	well-done-is-better-than-well-said-benjamin-franklin-poor-richard-s-almanack	b73a9efb0c5fa06cdf8f076842148bd0
 eznode:1145	eznode	1	1220	0	1	3	1220	1213	a-little-learning-is-a-dangerous-thing-alexander-pope-an-essay-on-criticism	cf659b165291f0723cfb84e170c5043a
 eznode:1150	eznode	1	1225	0	1	3	1225	1213	the-man-who-moves-a-mountain-begins-by-carrying-away-small-stones-confucius	d3f3717c7dd56abe211bb06b128a1c46
 eznode:1146	eznode	1	1221	0	1	3	1221	1213	to-err-is-human-to-forgive-divine-alexander-pope-an-essay-on-criticism	d728b6fef8b571166279feebc73bd4d8
 eznode:1144	eznode	1	1219	0	1	3	1219	1213	brevity-is-the-soul-of-wit-william-shakespeare-hamlet	d7cec8c8cfaab676c32444d00cf81124
+eznode:1209	eznode	1	1284	0	1	3	1284	1213	a-backup-you-have-never-restored-is-only-a-hope-with-a-file-name	da4eeb57c5fd49e331d77c815301c27b
 eznode:1142	eznode	1	1217	0	1	3	1217	1213	energy-and-persistence-conquer-all-things-benjamin-franklin	fd34d5c427580573b6541c4d54b32169
 eznode:1141	eznode	1	1216	0	1	3	1216	1213	little-strokes-fell-great-oaks-benjamin-franklin-poor-richard-s-almanack	ffc52c442d97e24f33261a0ca918e11c
+eznode:1165	eznode	1	1240	0	1	2	1240	1239	tried-it	d8dea3eaf2a3b7ed177b25409091b546
+eznode:1166	eznode	1	1241	0	1	2	1241	1239	size	f7bd60b75b29d79b660a2859395c1a24
+eznode:1168	eznode	1	1243	0	1	2	1243	1242	small-commits	4bb4b543579787fb67608f42a2ead154
+eznode:1170	eznode	1	1245	0	1	2	1245	1242	delete-code	756779b5aac0e538863e5435736d7240
+eznode:1169	eznode	1	1244	0	1	2	1244	1242	tests-first	7b27ae8d45cfb629b9f7c13fdee0c89e
+eznode:1172	eznode	1	1247	0	1	2	1247	1246	open-data	99f4db3d08b2c109a9a92d2a334d11ab
+eznode:1174	eznode	1	1249	0	1	2	1249	1248	sent-to-my-parents	128352dd52e5632c62dd739fdb3bc3aa
+eznode:1175	eznode	1	1250	0	1	2	1250	1248	recovery-codes	4c45795a41eca0d3862fbb133976eca6
+eznode:1177	eznode	1	1252	0	1	2	1252	1251	nice	7c6483ddcd99eb112c060ecbe0543e86
+eznode:1179	eznode	1	1254	0	1	2	1254	1253	hinges	169bdaef748037d3c605efb15b369808
+eznode:1182	eznode	1	1257	0	1	2	1257	1256	the-rule	0fabcae734f57b137605b2d5103fb5a8
+eznode:1184	eznode	1	1259	0	1	2	1259	1258	same	51037a4a37730f52c8732586d3aaa316
+eznode:1185	eznode	1	1260	0	1	2	1260	1258	a-calculator	db870dfd8fb4ed01a1ce9dcbbc23a0b4
+eznode:1188	eznode	1	1263	0	1	2	1263	1262	great-idea	b53d07c7e1f53094630d074aa5fb2bba
+eznode:1190	eznode	1	1265	0	1	2	1265	1264	the-trap	20f4c7989b6231ed0a48876d32d2a0a6
+eznode:1193	eznode	1	1268	0	1	2	1268	1267	preservation	d06d61becdaf07c6424d0c4a03e929c2
+eznode:1196	eznode	1	1271	0	1	2	1271	1270	biology	3c575fe4b6c023e33eb322f74890d090
+eznode:1198	eznode	1	1273	0	1	2	1273	1272	readable	500f1c435067a26384c6b38f464da461
+eznode:1201	eznode	1	1276	0	1	2	1276	1275	summer	6b1628b016dff46e6fa35684be6acc96
+eznode:1203	eznode	1	1278	0	1	2	1278	1277	monthly	708638881f3bac9d9c8c742c79502811
+eznode:1204	eznode	1	1279	0	1	2	1279	1277	automate	e7fdc80c0728d856260f92fde10af019
+eznode:265	eznode	1	723	0	0	2	832	1295	search	06a943c59f33a34bb5924aaf72cd2995
+eznode:708	eznode	1	727	0	0	3	833	1295	topusers	16e21798d50a2904bb5f7dfaa83ec83c
+eznode:94	eznode	1	724	0	1	3	724	1295	contact	2f8a6bf31f3bd67bd2d9720c58b19c9a
+eznode:1156	eznode	1	1231	0	1	3	1231	1295	legal	2fbd4ee396cdac223059952a7fe01e54
+eznode:709	eznode	1	728	0	0	3	834	1295	topstories	467736a97006ea2b3832b8d1a9668dc3
+eznode:71	eznode	1	721	0	1	3	721	1295	about	46b3931b9959c927df4fc65fdee94b07
+eznode:687	eznode	1	720	0	1	3	720	1295	c	4a8a08f09d37b73795649038408b5f33
+eznode:807	eznode	1	830	0	1	3	830	1295	tools	4a931512ce65bdc9ca6808adf92d8783
+eznode:707	eznode	1	726	0	1	3	726	1295	stories	5e0bfe3e3e1cf5f82a532eb269d93342
+eznode:1151	eznode	1	1226	0	1	3	1226	1295	ask	5ed33f7008771c9d49e3716aeaeca581
+eznode:1153	eznode	1	1228	0	1	3	1228	1295	past	68e2d83709f317938b51e53f7552ed04
+eznode:277	eznode	1	822	0	0	3	717	1295	diggall	6ad4f7e9ac64b2728a41088d7363882c
+eznode:260	eznode	1	719	0	1	2	719	1295	signup	7d2abf2d0fa7c3a0c13236910f30bc43
+eznode:1157	eznode	1	1232	0	1	3	1232	1295	credits	928735d6f2c63bee316dd511c8ccaf55
+eznode:277	eznode	1	717	0	1	3	717	1295	all	a181a603769c1f98ad927e7367c7aa51
+eznode:1154	eznode	1	1229	0	1	3	1229	1295	comments	a5d491060952aa8ad5fdee071be752de
+eznode:1152	eznode	1	1227	0	1	3	1227	1295	show	a7dd12b1dab17d25467b0b0a4c8d4a92
+eznode:259	eznode	1	718	0	1	2	718	1295	login	d56b699830e77ba53855679cb1d252da
+eznode:263	eznode	1	722	0	0	2	835	1295	sitemap	e1da49db34b0bdfdddaba2ad6552f848
+eznode:1155	eznode	1	1230	0	1	3	1230	1295	lists	e6dbca21d4865b265ca2780205b19305
 \.
 
 
@@ -27321,6 +29986,76 @@ COPY public.ezurlalias_ml_incr (id) FROM stdin;
 1223
 1224
 1225
+1226
+1227
+1228
+1229
+1230
+1231
+1232
+1233
+1234
+1235
+1236
+1237
+1238
+1239
+1240
+1241
+1242
+1243
+1244
+1245
+1246
+1247
+1248
+1249
+1250
+1251
+1252
+1253
+1254
+1255
+1256
+1257
+1258
+1259
+1260
+1261
+1262
+1263
+1264
+1265
+1266
+1267
+1268
+1269
+1270
+1271
+1272
+1273
+1274
+1275
+1276
+1277
+1278
+1279
+1280
+1281
+1282
+1283
+1284
+1285
+1286
+1287
+1288
+1289
+1290
+1291
+1292
+1293
+1294
+1295
 \.
 
 
@@ -27350,6 +30085,12 @@ COPY public.ezuser (contentobject_id, email, login, password_hash, password_hash
 1374	fay_lantern@example.invalid	fay_lantern		0
 1375	gus_pixel@example.invalid	gus_pixel		0
 1376	ivy_signal@example.invalid	ivy_signal		0
+1535	kai_terminal@example.invalid	kai_terminal		0
+1536	mira_kernel@example.invalid	mira_kernel		0
+1537	otto_patch@example.invalid	otto_patch		0
+1538	pia_uplink@example.invalid	pia_uplink		0
+1539	rex_compiler@example.invalid	rex_compiler		0
+1540	suki_bitflip@example.invalid	suki_bitflip		0
 \.
 
 
@@ -27404,6 +30145,12 @@ COPY public.ezuser_setting (is_enabled, max_login, user_id) FROM stdin;
 1	0	1374
 1	0	1375
 1	0	1376
+1	0	1535
+1	0	1536
+1	0	1537
+1	0	1538
+1	0	1539
+1	0	1540
 \.
 
 
@@ -27695,14 +30442,14 @@ SELECT pg_catalog.setval('public.digg_moderation_report_id_seq', 1, false);
 -- Name: digginfocollection_attribute_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.digginfocollection_attribute_id_seq', 471, true);
+SELECT pg_catalog.setval('public.digginfocollection_attribute_id_seq', 548, true);
 
 
 --
 -- Name: digginfocollection_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.digginfocollection_id_seq', 614, true);
+SELECT pg_catalog.setval('public.digginfocollection_id_seq', 691, true);
 
 
 --
@@ -28080,14 +30827,14 @@ SELECT pg_catalog.setval('public.ezcontentclassgroup_id_seq', 4, true);
 -- Name: ezcontentobject_attribute_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezcontentobject_attribute_id_seq', 13265, true);
+SELECT pg_catalog.setval('public.ezcontentobject_attribute_id_seq', 13753, true);
 
 
 --
 -- Name: ezcontentobject_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezcontentobject_id_seq', 1527, true);
+SELECT pg_catalog.setval('public.ezcontentobject_id_seq', 1587, true);
 
 
 --
@@ -28101,14 +30848,14 @@ SELECT pg_catalog.setval('public.ezcontentobject_link_id_seq', 332, true);
 -- Name: ezcontentobject_tree_node_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezcontentobject_tree_node_id_seq', 1150, true);
+SELECT pg_catalog.setval('public.ezcontentobject_tree_node_id_seq', 1210, true);
 
 
 --
 -- Name: ezcontentobject_version_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezcontentobject_version_id_seq', 2261, true);
+SELECT pg_catalog.setval('public.ezcontentobject_version_id_seq', 2322, true);
 
 
 --
@@ -28199,14 +30946,14 @@ SELECT pg_catalog.setval('public.ezisbn_registrant_range_id_seq', 926, true);
 -- Name: ezkeyword_attribute_link_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezkeyword_attribute_link_id_seq', 262, true);
+SELECT pg_catalog.setval('public.ezkeyword_attribute_link_id_seq', 319, true);
 
 
 --
 -- Name: ezkeyword_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezkeyword_id_seq', 162, true);
+SELECT pg_catalog.setval('public.ezkeyword_id_seq', 195, true);
 
 
 --
@@ -28234,7 +30981,7 @@ SELECT pg_catalog.setval('public.ezmultipricedata_id_seq', 1, false);
 -- Name: eznode_assignment_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.eznode_assignment_id_seq', 1823, true);
+SELECT pg_catalog.setval('public.eznode_assignment_id_seq', 1884, true);
 
 
 --
@@ -28444,7 +31191,7 @@ SELECT pg_catalog.setval('public.ezscheduled_script_id_seq', 1, false);
 -- Name: ezsearch_object_word_link_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezsearch_object_word_link_id_seq', 128516, true);
+SELECT pg_catalog.setval('public.ezsearch_object_word_link_id_seq', 129743, true);
 
 
 --
@@ -28458,7 +31205,7 @@ SELECT pg_catalog.setval('public.ezsearch_search_phrase_id_seq', 1, false);
 -- Name: ezsearch_word_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezsearch_word_id_seq', 14211, true);
+SELECT pg_catalog.setval('public.ezsearch_word_id_seq', 14428, true);
 
 
 --
@@ -28493,7 +31240,7 @@ SELECT pg_catalog.setval('public.eztrigger_id_seq', 1, true);
 -- Name: ezurl_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezurl_id_seq', 263, true);
+SELECT pg_catalog.setval('public.ezurl_id_seq', 283, true);
 
 
 --
@@ -28507,7 +31254,7 @@ SELECT pg_catalog.setval('public.ezurlalias_id_seq', 33, true);
 -- Name: ezurlalias_ml_incr_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.ezurlalias_ml_incr_id_seq', 1225, true);
+SELECT pg_catalog.setval('public.ezurlalias_ml_incr_id_seq', 1295, true);
 
 
 --
@@ -32442,5 +35189,5 @@ CREATE INDEX xrowextract_schedule_next ON public.xrowextract_schedule USING btre
 -- PostgreSQL database dump complete
 --
 
-\unrestrict tpVnUTFDKryrqINwT0r6Z5yPymUAQIQfyxhLXrh2d6YcSjS4bQ6oLFVocoNpTvH
+\unrestrict G4TqMRZOqq98wiQw2Yk2LWbToDxodvYzgRS6lsPy85AYtSHKcehkn1uTFKJDSyD
 
