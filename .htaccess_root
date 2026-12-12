@@ -3,6 +3,21 @@
 
 DirectoryIndex index.php
 
+# Browsers keep static files: fonts a year, the packed and versioned ezjscore bundles (var/<site>/cache/public)
+# a year without asking again, every other stylesheet, script and picture a day. Pages (index.php) are not
+# matched and keep the kernel's own headers.
+<IfModule mod_headers.c>
+<FilesMatch "\.(woff2?|ttf|otf|eot)$">
+Header set Cache-Control "public, max-age=31536000"
+</FilesMatch>
+<FilesMatch "\.(css|js|mjs|map|svg|png|jpe?g|gif|webp|avif|ico)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<If "%{REQUEST_URI} =~ m#^/var/([^/]+/)?cache/public/#">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</If>
+</IfModule>
+
 RewriteEngine On
 # LiteSpeed (Enterprise and OpenLiteSpeed) stops a PHP request when the client closes the connection, and
 # a client closes it as soon as it has the whole answer: a feed or a download sent with its length was
