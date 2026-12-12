@@ -11,8 +11,8 @@ moderation, feeds and the member features are shared with every site of the fami
 - The engine extension: [se7enxweb/sevenx_slash](https://github.com/se7enxweb/sevenx_slash)
 - The slashnews design: [se7enxweb/sevenx_themes_slash](https://github.com/se7enxweb/sevenx_themes_slash)
 
-> Version 0.0.1.0 is in preparation. Until the first release is tagged, install the main branch:
-> `composer create-project se7enxweb/slash /var/www/slash dev-main`.
+> Version 0.0.1.0 is the first release: `composer create-project se7enxweb/slash /var/www/slash`.
+> Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## What is in this repository
 
@@ -61,7 +61,7 @@ host name, `/var/www/slash` with your directory and `www-data` with the user you
 With Composer (recommended): this downloads the project and installs every package it requires.
 
 ```bash
-composer create-project se7enxweb/slash /var/www/slash dev-main
+composer create-project se7enxweb/slash /var/www/slash
 cd /var/www/slash
 ```
 
@@ -498,7 +498,7 @@ The administration shows what runs under Setup > Cronjobs, and `php runcronjobs.
 Meldungen ein, stimmen ab, diskutieren, stellen Fragen (Ask) und zeigen eigene Projekte (Show). slash läuft auf
 Exponential 6.0.15 und nutzt die diggClone-Engine (sevenx_digg, sevenx_diggclone) mit.
 
-- Installation: `composer create-project se7enxweb/slash /var/www/slash dev-main` (bis zur ersten Version 0.0.1.0),
+- Installation: `composer create-project se7enxweb/slash /var/www/slash` (Version 0.0.1.0),
   dann Datenbank anlegen, den passenden Dump aus `dba/` importieren (PostgreSQL empfohlen, MariaDB/MySQL oder SQLite),
   `settings/override/site.ini-dist` nach `settings/override/site.ini` kopieren und ausfüllen, die Hostnamen in
   `settings/override/site.ini.append.php` eintragen. Die Schritte im Einzelnen stehen oben unter "Installation".
