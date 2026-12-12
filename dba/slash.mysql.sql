@@ -8505,7 +8505,7 @@ CREATE TABLE `ezcontentobject_tree` (
   KEY `modified_subnode` (`modified_subnode`),
   KEY `idx_ezco_parent_cover` (`parent_node_id`,`depth`,`is_invisible`,`contentobject_id`,`contentobject_version`,`node_id`),
   KEY `idx_ezco_path_cover` (`path_string`(50),`depth`,`is_invisible`,`contentobject_id`,`contentobject_version`,`node_id`)
-) ENGINE=InnoDB AUTO_INCREMENT=1211 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=1231 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -8515,10 +8515,10 @@ CREATE TABLE `ezcontentobject_tree` (
 LOCK TABLES `ezcontentobject_tree` WRITE;
 /*!40000 ALTER TABLE `ezcontentobject_tree` DISABLE KEYS */;
 INSERT INTO `ezcontentobject_tree` VALUES
-(0,1,1,0,0,0,1,1797017097,1,1,'','/1/',0,'629709ba256fe317c3ddcee35453a96a',1,1),
+(0,1,1,0,0,0,1,1797052901,1,1,'','/1/',0,'629709ba256fe317c3ddcee35453a96a',1,1),
 (759,1,1,1,0,0,2,1797017097,2,1,'','/1/2/',0,'f3e90596361e31d496d4026eb624c983',8,0),
-(4,1,2,1,0,0,5,1797013083,5,1,'users','/1/5/',0,'3f6d92f8044aed134f32153517850f5a',1,1),
-(11,1,3,2,0,0,12,1797013083,12,5,'users/members','/1/5/12/',0,'602dcf84765e56b7f999eaafd3821dd3',1,1),
+(4,1,2,1,0,0,5,1797052901,5,1,'users','/1/5/',0,'3f6d92f8044aed134f32153517850f5a',1,1),
+(11,1,3,2,0,0,12,1797052901,12,5,'users/members','/1/5/12/',0,'602dcf84765e56b7f999eaafd3821dd3',1,1),
 (12,1,1,2,0,0,13,1796966822,13,5,'users/administrator-users','/1/5/13/',0,'769380b7aa94541679167eab817ca893',1,1),
 (13,1,1,2,0,0,14,1081860719,14,5,'users/editors','/1/5/14/',0,'f7dda2854fc68f7c8455d9cb14bd04a9',1,1),
 (14,1,9,3,0,0,15,1730791200,15,13,'users/administrator-users/administrator-user','/1/5/13/15/',0,'e5161a99f733200b9ed4e80f9c16187b',1,1),
@@ -8842,12 +8842,12 @@ INSERT INTO `ezcontentobject_tree` VALUES
 (1532,1,1,3,0,0,1155,1797013150,1155,710,'slash/lists','/1/2/710/1155/',104,'85d023a2273744131ef130cc3a03e474',1,1),
 (1533,1,1,3,0,0,1156,1797013150,1156,710,'slash/legal','/1/2/710/1156/',105,'dd848333f5c6dd4fc029afb2406aaa8b',1,1),
 (1534,1,1,3,0,0,1157,1797013150,1157,710,'slash/credits','/1/2/710/1157/',106,'fc48fa2f907cc8e7c037bf1d20dc2b91',1,1),
-(1535,1,1,3,0,0,1158,1797013081,1158,12,'users/members/kai-terminal','/1/5/12/1158/',0,'964a46d00ede218fde75fbca5d50dcce',1,1),
-(1536,1,1,3,0,0,1159,1797013081,1159,12,'users/members/mira-kernel','/1/5/12/1159/',0,'a893afef2a4a61e8c56c68d947463c11',1,1),
-(1537,1,1,3,0,0,1160,1797013081,1160,12,'users/members/otto-patch','/1/5/12/1160/',0,'7c810a2a3e72f3843aeaf7bfea20c673',1,1),
-(1538,1,1,3,0,0,1161,1797013082,1161,12,'users/members/pia-uplink','/1/5/12/1161/',0,'83d9d132e3ee1f09520997dbe53c0df3',1,1),
-(1539,1,1,3,0,0,1162,1797013082,1162,12,'users/members/rex-compiler','/1/5/12/1162/',0,'0a1f2889149787f760777f433baae8dd',1,1),
-(1540,1,1,3,0,0,1163,1797013083,1163,12,'users/members/suki-bitflip','/1/5/12/1163/',0,'1a5aaae3c85dafa4090669346031bf85',1,1),
+(1535,1,1,3,0,0,1158,1797052900,1158,12,'users/members/kai-terminal','/1/5/12/1158/',0,'964a46d00ede218fde75fbca5d50dcce',1,1),
+(1536,1,1,3,0,0,1159,1797052900,1159,12,'users/members/mira-kernel','/1/5/12/1159/',0,'a893afef2a4a61e8c56c68d947463c11',1,1),
+(1537,1,1,3,0,0,1160,1797052900,1160,12,'users/members/otto-patch','/1/5/12/1160/',0,'7c810a2a3e72f3843aeaf7bfea20c673',1,1),
+(1538,1,1,3,0,0,1161,1797052901,1161,12,'users/members/pia-uplink','/1/5/12/1161/',0,'83d9d132e3ee1f09520997dbe53c0df3',1,1),
+(1539,1,1,3,0,0,1162,1797052900,1162,12,'users/members/rex-compiler','/1/5/12/1162/',0,'0a1f2889149787f760777f433baae8dd',1,1),
+(1540,1,1,3,0,0,1163,1797052900,1163,12,'users/members/suki-bitflip','/1/5/12/1163/',0,'1a5aaae3c85dafa4090669346031bf85',1,1),
 (1541,1,1,5,0,0,1164,1797013084,1164,695,'slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops','/1/2/710/687/695/1164/',0,'a6e6c173dcf60ef6b022e9293c283897',4,1),
 (1542,1,1,6,0,0,1165,1797013083,1165,1164,'slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops/tried-it','/1/2/710/687/695/1164/1165/',0,'a09a1e6fd8f59ac9a609fedf30c0383a',1,1),
 (1543,1,1,6,0,0,1166,1797013084,1166,1164,'slash/c/linux-unix/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops/size','/1/2/710/687/695/1164/1166/',0,'998de2b295a4662835fdd273a90964b9',1,1),
@@ -8894,7 +8894,27 @@ INSERT INTO `ezcontentobject_tree` VALUES
 (1584,1,1,3,0,0,1207,1797013096,1207,1138,'media/footer-quotes/every-legacy-system-was-somebody-s-brilliant-new-idea-once','/1/43/1138/1207/',0,'3a831561de380c105081fb71668d93b8',1,1),
 (1585,1,1,3,0,0,1208,1797013096,1208,1138,'media/footer-quotes/read-the-logs-before-you-read-the-forums','/1/43/1138/1208/',0,'5457a02aabd7ccb88cbc91972f24f2b8',1,1),
 (1586,1,1,3,0,0,1209,1797013096,1209,1138,'media/footer-quotes/a-backup-you-have-never-restored-is-only-a-hope-with-a-file-name','/1/43/1138/1209/',0,'f925d0b78e5affc4db1a5a1aa3cb6658',1,1),
-(1587,1,1,3,0,0,1210,1797013096,1210,1138,'media/footer-quotes/the-quickest-server-to-secure-is-the-one-you-switched-off-on-purpose','/1/43/1138/1210/',0,'dddaafe06e97349c10a3ffa194da96b4',1,1);
+(1587,1,1,3,0,0,1210,1797013096,1210,1138,'media/footer-quotes/the-quickest-server-to-secure-is-the-one-you-switched-off-on-purpose','/1/43/1138/1210/',0,'dddaafe06e97349c10a3ffa194da96b4',1,1),
+(1541,1,1,4,0,0,1164,1797052899,1211,1158,'users/members/kai-terminal/small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops','/1/5/12/1158/1211/',0,'450fb0039d26be8a14e0f463cee81e54',4,1),
+(1563,1,1,4,0,0,1186,1797052899,1212,1162,'users/members/rex-compiler/library-opens-a-public-mirror-for-free-software-downloads','/1/5/12/1162/1212/',0,'fbc84f49a11c663a5cda83292e771360',4,1),
+(1564,1,1,4,0,0,1187,1797052899,1213,1163,'users/members/suki-bitflip/evening-course-teaches-retirees-to-run-their-own-home-server','/1/5/12/1163/1213/',0,'9821f292541b1033dbb6b249ccf66b52',4,1),
+(1566,1,1,4,0,0,1189,1797052900,1214,1160,'users/members/otto-patch/show-slashnews-a-command-line-tool-that-explains-cron-lines-in-plain-words','/1/5/12/1160/1214/',0,'604ea5a7c2e4127586c77462e7a93738',4,1),
+(1568,1,1,4,0,0,1191,1797052900,1215,1158,'users/members/kai-terminal/data-center-heats-a-swimming-pool-with-its-waste-heat','/1/5/12/1158/1215/',0,'92983ccc905c167f97dfc0e4e48e71c3',4,1),
+(1569,1,1,4,0,0,1192,1797052900,1216,1161,'users/members/pia-uplink/fans-restore-a-1990s-strategy-game-to-run-on-current-systems','/1/5/12/1161/1216/',0,'8bdc41d48c2d76466047033cc8cb61b9',4,1),
+(1571,1,1,4,0,0,1194,1797052900,1217,1159,'users/members/mira-kernel/town-council-publishes-its-first-plain-language-data-protection-notice','/1/5/12/1159/1217/',0,'ff27f24abd740eee5676127b8cfc5f3c',4,1),
+(1572,1,1,4,0,0,1195,1797052900,1218,1162,'users/members/rex-compiler/ask-slashnews-which-science-book-changed-how-you-think-about-computers','/1/5/12/1162/1218/',0,'2005582f6d381913c3047828276adc36',4,1),
+(1574,1,1,4,0,0,1197,1797052900,1219,1163,'users/members/suki-bitflip/train-operator-replaces-paper-timetables-with-solar-e-ink-signs','/1/5/12/1163/1219/',0,'90b70b2cfe5c6bb3d8cfd722b47d68d9',4,1),
+(1576,1,1,4,0,0,1199,1797052900,1220,1160,'users/members/otto-patch/show-slashnews-my-shell-prompt-that-shows-the-build-status-of-the-current-branch','/1/5/12/1160/1220/',0,'d1d5d690474209468bb59fe60185480b',4,1),
+(1577,1,1,4,0,0,1200,1797052900,1221,1161,'users/members/pia-uplink/volunteers-map-every-public-drinking-fountain-in-a-large-city','/1/5/12/1161/1221/',0,'5f2daf51b15148292f430d49fb653ec1',4,1),
+(1544,1,1,4,0,0,1167,1797052900,1222,1162,'users/members/rex-compiler/ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable','/1/5/12/1162/1222/',0,'800f9c541550800f075268eb06b5e81b',4,1),
+(1579,1,1,4,0,0,1202,1797052900,1223,1158,'users/members/kai-terminal/ask-slashnews-how-do-you-test-a-backup','/1/5/12/1158/1223/',0,'4e1e560096d36879a9c5efc7b1086613',4,1),
+(1548,1,1,4,0,0,1171,1797052900,1224,1161,'users/members/pia-uplink/students-build-a-weather-station-network-from-recycled-phone-parts','/1/5/12/1161/1224/',0,'cac300a162511a76b1e59e23512e1e22',4,1),
+(1550,1,1,4,0,0,1173,1797052900,1225,1159,'users/members/mira-kernel/password-managers-a-plain-language-guide-for-families','/1/5/12/1159/1225/',0,'5956e71686c222f651b2afc747996216',4,1),
+(1553,1,1,4,0,0,1176,1797052900,1226,1163,'users/members/suki-bitflip/show-slashnews-a-tiny-static-status-page-generator','/1/5/12/1163/1226/',0,'a3f9d83c52946a50c12d929a208c0d69',4,1),
+(1555,1,1,4,0,0,1178,1797052900,1227,1160,'users/members/otto-patch/repair-cafe-reports-more-laptops-fixed-than-phones-for-the-first-time','/1/5/12/1160/1227/',0,'4ac9c7bfaf1b3e925ee18c4be1ce3d65',4,1),
+(1557,1,1,4,0,0,1180,1797052900,1228,1158,'users/members/kai-terminal/amateur-astronomers-time-a-satellite-pass-to-the-millisecond-with-radio-receivers','/1/5/12/1158/1228/',0,'5a95120a6d53a5d768d0d6bb07348fce',4,1),
+(1558,1,1,4,0,0,1181,1797052900,1229,1159,'users/members/mira-kernel/text-editor-turns-25-and-still-starts-in-under-a-tenth-of-a-second','/1/5/12/1159/1229/',0,'c298fe864af9dcb3064537820af3f334',4,1),
+(1560,1,1,4,0,0,1183,1797052901,1230,1161,'users/members/pia-uplink/ask-slashnews-what-was-your-first-program','/1/5/12/1161/1230/',0,'b6556496c5e9b0550c90d34b8cad3a5c',4,1);
 /*!40000 ALTER TABLE `ezcontentobject_tree` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -11678,7 +11698,7 @@ CREATE TABLE `eznode_assignment` (
   KEY `eznode_assignment_coid_cov` (`contentobject_id`,`contentobject_version`),
   KEY `eznode_assignment_is_main` (`is_main`),
   KEY `eznode_assignment_parent_node` (`parent_node`)
-) ENGINE=InnoDB AUTO_INCREMENT=1886 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=1906 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -12068,7 +12088,27 @@ INSERT INTO `eznode_assignment` VALUES
 (1585,1,0,1882,1,2,1138,'5457a02aabd7ccb88cbc91972f24f2b8','0',1,1,0,0),
 (1586,1,0,1883,1,2,1138,'f925d0b78e5affc4db1a5a1aa3cb6658','0',1,1,0,0),
 (1587,1,0,1884,1,2,1138,'dddaafe06e97349c10a3ffa194da96b4','0',1,1,0,0),
-(756,12,-1,1885,1,2,710,'38686710c93d6c0ddc6b6a345c85bef9','0',1,1,0,0);
+(756,12,-1,1885,1,2,710,'38686710c93d6c0ddc6b6a345c85bef9','0',1,1,0,0),
+(1541,1,0,1886,0,2,1158,'450fb0039d26be8a14e0f463cee81e54','0',2,0,0,0),
+(1563,1,0,1887,0,2,1162,'fbc84f49a11c663a5cda83292e771360','0',2,0,0,0),
+(1564,1,0,1888,0,2,1163,'9821f292541b1033dbb6b249ccf66b52','0',2,0,0,0),
+(1566,1,0,1889,0,2,1160,'604ea5a7c2e4127586c77462e7a93738','0',2,0,0,0),
+(1568,1,0,1890,0,2,1158,'92983ccc905c167f97dfc0e4e48e71c3','0',2,0,0,0),
+(1569,1,0,1891,0,2,1161,'8bdc41d48c2d76466047033cc8cb61b9','0',2,0,0,0),
+(1571,1,0,1892,0,2,1159,'ff27f24abd740eee5676127b8cfc5f3c','0',2,0,0,0),
+(1572,1,0,1893,0,2,1162,'2005582f6d381913c3047828276adc36','0',2,0,0,0),
+(1574,1,0,1894,0,2,1163,'90b70b2cfe5c6bb3d8cfd722b47d68d9','0',2,0,0,0),
+(1576,1,0,1895,0,2,1160,'d1d5d690474209468bb59fe60185480b','0',2,0,0,0),
+(1577,1,0,1896,0,2,1161,'5f2daf51b15148292f430d49fb653ec1','0',2,0,0,0),
+(1544,1,0,1897,0,2,1162,'800f9c541550800f075268eb06b5e81b','0',2,0,0,0),
+(1579,1,0,1898,0,2,1158,'4e1e560096d36879a9c5efc7b1086613','0',2,0,0,0),
+(1548,1,0,1899,0,2,1161,'cac300a162511a76b1e59e23512e1e22','0',2,0,0,0),
+(1550,1,0,1900,0,2,1159,'5956e71686c222f651b2afc747996216','0',2,0,0,0),
+(1553,1,0,1901,0,2,1163,'a3f9d83c52946a50c12d929a208c0d69','0',2,0,0,0),
+(1555,1,0,1902,0,2,1160,'4ac9c7bfaf1b3e925ee18c4be1ce3d65','0',2,0,0,0),
+(1557,1,0,1903,0,2,1158,'5a95120a6d53a5d768d0d6bb07348fce','0',2,0,0,0),
+(1558,1,0,1904,0,2,1159,'c298fe864af9dcb3064537820af3f334','0',2,0,0,0),
+(1560,1,0,1905,0,2,1161,'b6556496c5e9b0550c90d34b8cad3a5c','0',2,0,0,0);
 /*!40000 ALTER TABLE `eznode_assignment` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -27448,6 +27488,26 @@ INSERT INTO `ezurlalias_ml` VALUES
 ('eznode:1209','eznode',1,1284,0,1,3,1284,1213,'a-backup-you-have-never-restored-is-only-a-hope-with-a-file-name','da4eeb57c5fd49e331d77c815301c27b'),
 ('eznode:1142','eznode',1,1217,0,1,3,1217,1213,'energy-and-persistence-conquer-all-things-benjamin-franklin','fd34d5c427580573b6541c4d54b32169'),
 ('eznode:1141','eznode',1,1216,0,1,3,1216,1213,'little-strokes-fell-great-oaks-benjamin-franklin-poor-richard-s-almanack','ffc52c442d97e24f33261a0ca918e11c'),
+('eznode:1228','eznode',1,1313,0,1,3,1313,1233,'amateur-astronomers-time-a-satellite-pass-to-the-millisecond-with-radio-receivers','03c11b7d05910164933b78a998aea459'),
+('eznode:1211','eznode',1,1296,0,1,3,1296,1233,'small-distribution-ships-a-30-mb-rescue-image-that-boots-on-ten-year-old-laptops','1110aaa111e14f38392e12cc9b80aac6'),
+('eznode:1215','eznode',1,1300,0,1,3,1300,1233,'data-center-heats-a-swimming-pool-with-its-waste-heat','79a3d81ff6181b1c30022b5f6c42ddaf'),
+('eznode:1223','eznode',1,1308,0,1,3,1308,1233,'ask-slashnews-how-do-you-test-a-backup','8353cf9564bb93871a2c890283f7996f'),
+('eznode:1225','eznode',1,1310,0,1,3,1310,1234,'password-managers-a-plain-language-guide-for-families','5043c2c8f5b1cd031fc8b1aa09426086'),
+('eznode:1229','eznode',1,1314,0,1,3,1314,1234,'text-editor-turns-25-and-still-starts-in-under-a-tenth-of-a-second','8475950e612efdfb3669cec1020c4104'),
+('eznode:1217','eznode',1,1302,0,1,3,1302,1234,'town-council-publishes-its-first-plain-language-data-protection-notice','f8cb57ed0eeec62051efb940af7364a8'),
+('eznode:1214','eznode',1,1299,0,1,3,1299,1235,'show-slashnews-a-command-line-tool-that-explains-cron-lines-in-plain-words','0d5347b5740e9f13acfec1ea64042762'),
+('eznode:1220','eznode',1,1305,0,1,3,1305,1235,'show-slashnews-my-shell-prompt-that-shows-the-build-status-of-the-current-branch','8408a22fa2b5a89e005af691420e26c1'),
+('eznode:1227','eznode',1,1312,0,1,3,1312,1235,'repair-cafe-reports-more-laptops-fixed-than-phones-for-the-first-time','d9cab890de4319413e01904058744d2f'),
+('eznode:1216','eznode',1,1301,0,1,3,1301,1236,'fans-restore-a-1990s-strategy-game-to-run-on-current-systems','747809f37c503bfff26307d0667fd21d'),
+('eznode:1221','eznode',1,1306,0,1,3,1306,1236,'volunteers-map-every-public-drinking-fountain-in-a-large-city','b240ecf5c2cab6a20cc6ea1876d5a3cb'),
+('eznode:1230','eznode',1,1315,0,1,3,1315,1236,'ask-slashnews-what-was-your-first-program','ca0e2812b730e48d6efbd23c2d1d072e'),
+('eznode:1224','eznode',1,1309,0,1,3,1309,1236,'students-build-a-weather-station-network-from-recycled-phone-parts','fc522cb633387f926624c155f381efb0'),
+('eznode:1218','eznode',1,1303,0,1,3,1303,1237,'ask-slashnews-which-science-book-changed-how-you-think-about-computers','87d872d3988f3cd431098029391f7a4e'),
+('eznode:1222','eznode',1,1307,0,1,3,1307,1237,'ask-slashnews-how-do-you-keep-a-ten-year-old-codebase-readable','e6aaf014a84ed0e2ebc97aa24106a2c9'),
+('eznode:1212','eznode',1,1297,0,1,3,1297,1237,'library-opens-a-public-mirror-for-free-software-downloads','f9fa5df53414346d0b619c0453cb1576'),
+('eznode:1226','eznode',1,1311,0,1,3,1311,1238,'show-slashnews-a-tiny-static-status-page-generator','1d0f04e08665a458fa5cc65f0c48b6e6'),
+('eznode:1219','eznode',1,1304,0,1,3,1304,1238,'train-operator-replaces-paper-timetables-with-solar-e-ink-signs','7d48e4e269e768c0877c91a1561d8778'),
+('eznode:1213','eznode',1,1298,0,1,3,1298,1238,'evening-course-teaches-retirees-to-run-their-own-home-server','b7316a3371c20c0b874bda55fe054b40'),
 ('eznode:1165','eznode',1,1240,0,1,2,1240,1239,'tried-it','d8dea3eaf2a3b7ed177b25409091b546'),
 ('eznode:1166','eznode',1,1241,0,1,2,1241,1239,'size','f7bd60b75b29d79b660a2859395c1a24'),
 ('eznode:1168','eznode',1,1243,0,1,2,1243,1242,'small-commits','4bb4b543579787fb67608f42a2ead154'),
@@ -27502,7 +27562,7 @@ DROP TABLE IF EXISTS `ezurlalias_ml_incr`;
 CREATE TABLE `ezurlalias_ml_incr` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=1296 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=1316 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -28730,7 +28790,27 @@ INSERT INTO `ezurlalias_ml_incr` VALUES
 (1292),
 (1293),
 (1294),
-(1295);
+(1295),
+(1296),
+(1297),
+(1298),
+(1299),
+(1300),
+(1301),
+(1302),
+(1303),
+(1304),
+(1305),
+(1306),
+(1307),
+(1308),
+(1309),
+(1310),
+(1311),
+(1312),
+(1313),
+(1314),
+(1315);
 /*!40000 ALTER TABLE `ezurlalias_ml_incr` ENABLE KEYS */;
 UNLOCK TABLES;
 
