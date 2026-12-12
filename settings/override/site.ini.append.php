@@ -15,7 +15,6 @@ ActiveExtensions[]=bcrssfeeds
 ActiveExtensions[]=createmultiplelocationruleevent
 ActiveExtensions[]=ezssp
 ActiveExtensions[]=autorss
-ActiveExtensions[]=powercontent
 ActiveExtensions[]=ezownerchange
 ActiveExtensions[]=sevenx_digg
 ActiveExtensions[]=sevenx_diggclone

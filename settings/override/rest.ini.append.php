@@ -124,7 +124,7 @@ ScopeNames[vote]=Digg and undigg stories
 RouteScopes[sevenxDiggRestController_submit]=publish
 RouteScopes[sevenxDiggRestController_digg]=vote
 RouteScopes[sevenxDiggRestController_undigg]=vote
-# The old generic create route (ezprestapi's /api/ezpl/v2/content/node/create) creates through nxc_powercontent
+# The old generic create route (ezprestapi's /api/ezpl/v2/content/node/create) creates content anywhere
 # without the member's subtree and class limitations: a key needs a scope of its own for it, which members' keys
 # are never given. Members post stories through /api/digg/v1/story/submit, which checks them.
 Scopes[legacy_create]=content/create

@@ -26,11 +26,12 @@ var
 # container classes there, which a -k run otherwise maps as kernel classes.
 \.devtools
 #
-# nxc_powercontent ships a copy of the kernel's content module from an older release. The extension
-# is not active, but its copies (eZContentFunctionCollection, eZContentOperationCollection,
-# ezpContentPublishingBehaviour) became kernel overrides and hid the kernel's newer methods
-# ("No method 'fetchViewBookmark' in class 'eZContentFunctionCollection'").
-extension/nxc_powercontent/modules
+# nxc_powercontent is deprecated and never active on slash. Where an old copy of it is still on disk, nothing
+# of it is mapped: its copy of the kernel's content module from an older release (eZContentFunctionCollection,
+# eZContentOperationCollection, ezpContentPublishingBehaviour) became kernel overrides and hid the kernel's
+# newer methods ("No method 'fetchViewBookmark' in class 'eZContentFunctionCollection'"), and its own classes
+# are not used: the kernel's expContentWriter writes content instead.
+extension/nxc_powercontent
 #
 # sevenx_smarty is the Smarty extension, installed by default (composer.json). Its engine is lib/smarty in this
 # kernel (same class names), so the generator must never map a copy of it from the extension: with this entry the
