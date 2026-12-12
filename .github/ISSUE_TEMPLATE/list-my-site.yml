@@ -1,0 +1,62 @@
+name: List my site
+description: Ask to have a site that runs slash or diggClone listed on the Network page of project.slashnews.earth.
+title: "List my site: "
+labels: ["network"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for running slash. Fill in the fields below and a maintainer will add your site to the
+        [Network page](https://project.slashnews.earth/network). Everything in this issue is public.
+  - type: input
+    id: site-url
+    attributes:
+      label: Site URL
+      description: The public address of the site, with https://.
+      placeholder: https://news.example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options:
+        - slash
+        - diggClone
+        - Hacker News Delta
+        - Other (say which in the description)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "The version the site runs, for example from composer show se7enxweb/slash (or se7enxweb/sevenx_diggclone)."
+      placeholder: "0.0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact
+      description: How the maintainers can reach the site's team. This is public, so use a project address, a contact page or your GitHub handle rather than a private e-mail address.
+      placeholder: "@your-handle or https://news.example.com/contact"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One or two sentences about the site and its audience, as they should appear on the Network page.
+      placeholder: Technology news for the Rust community in Berlin, run by volunteers since 2026.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you send
+      options:
+        - label: The site is publicly reachable and runs slash, diggClone or Hacker News Delta.
+          required: true
+        - label: The site has its own name and logo and does not present itself as slashnews.earth or the official slash project.
+          required: true
