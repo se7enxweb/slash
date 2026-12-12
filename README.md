@@ -75,7 +75,7 @@ composer install
 ```
 
 Composer installs the extensions into `extension/` and runs the kernel's autoload generator. slash's own packages,
-sevenx_slash and sevenx_themes_slash (both `~0.0.1.0`), always install from source: `extension/sevenx_slash` and
+sevenx_slash (`~0.0.1.1`) and sevenx_themes_slash (`~0.0.1.2`), always install from source: `extension/sevenx_slash` and
 `extension/sevenx_themes_slash` are Git clones with their full history, checked out at the release
 (`preferred-install` in `composer.json`), so a fix can be made, committed and sent back from the site itself. To get
 every other se7enxweb extension the same way, ask for sources before installing:
@@ -502,7 +502,7 @@ Exponential 6.0.15 und nutzt die diggClone-Engine (sevenx_digg, sevenx_diggclone
   dann Datenbank anlegen, den passenden Dump aus `dba/` importieren (PostgreSQL empfohlen, MariaDB/MySQL oder SQLite),
   `settings/override/site.ini-dist` nach `settings/override/site.ini` kopieren und ausfüllen, die Hostnamen in
   `settings/override/site.ini.append.php` eintragen. Die Schritte im Einzelnen stehen oben unter "Installation".
-- sevenx_slash und sevenx_themes_slash (`~0.0.1.0`) installiert Composer immer als Git-Klon mit voller Historie
+- sevenx_slash (`~0.0.1.1`) und sevenx_themes_slash (`~0.0.1.2`) installiert Composer immer als Git-Klon mit voller Historie
   (`preferred-install` in `composer.json`).
 - Das Administrator-Passwort der Startdatenbank (`admin` / `publish`) ist öffentlich bekannt: sofort ändern.
 - Die Startinhalte sind erfunden (fiktive Mitglieder, Adressen unter `example.invalid`), die Dumps enthalten keine

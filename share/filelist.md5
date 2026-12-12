@@ -30,7 +30,7 @@ c8b2b843b0b1ddd6e7aad6248c54466f  CONTRIBUTING.md
 761c87979ac8e92df40378abdecee23c  LICENSE
 70a6fb77793402ca3a6cb15cb42d56f2  LICENSE.md
 3d3ebb958deec1165585b963f3fdb0e7  Makefile
-0a61d20037c405a122ff19d5a116a3b6  README.md
+b54576bed3f17824f20a1c392e29988a  README.md
 edc8679bb8f166efb213766609d84034  SECURITY.md
 e47588123e94f7a00f4641be32cfb7ac  autoload.php
 273cb9d143b0c770a1e98b4abcf3d48a  autoload/ezp_kernel.php
@@ -333,7 +333,7 @@ bbaf8a3648252c445900da0976d68858  bin/startup/rhel/ezasynchronouspublisher
 48b0a8f89e5095abc1f6a0e056fd3108  bin/startup/rhel/ezasynchronouspublisher.defaults
 b974dde24700fd18ba9d30714509893a  composer.dev.json
 7e531407fc8efd6cf497d4260dd8897c  composer.dev.lock
-c57ea1d349873d3343de3d1abeb71f78  composer.json
+f2c23402f973f34b4e237b3b340c4cbb  composer.json
 c6a8ab130bde48b99099f2ddac0c1720  composer.json.dist
 493b236b88d569268b7381a695b9b22a  config.env.php.example
 41291f5ed06ef9f1031d746a24f7c112  config.php-RECOMMENDED

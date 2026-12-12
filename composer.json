@@ -141,7 +141,7 @@
         "se7enxweb/sevenx_digg": "^1.1.9",
         "se7enxweb/sevenx_diggclone": "^1.1.33",
         "se7enxweb/sevenx_slash": "~0.0.1.1",
-        "se7enxweb/sevenx_themes_slash": "~0.0.1.0"
+        "se7enxweb/sevenx_themes_slash": "~0.0.1.2"
     },
     "replace": {
         "se7enxweb/ezpublish": "6.0.15",
