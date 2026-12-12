@@ -10684,21 +10684,21 @@ INSERT INTO ezrss_export VALUES('wireless',1,1796971391,14,'Feed of User Submitt
 INSERT INTO ezrss_export VALUES('worldnews',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',212,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'slash / c / worldnews','');
 INSERT INTO ezrss_export VALUES('xbox',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',213,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'slash / c / xbox','');
 INSERT INTO ezrss_export VALUES('yro',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',214,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'slash / c / yro','');
-INSERT INTO ezrss_export VALUES('ada-reader',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',215,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ada Reader','');
-INSERT INTO ezrss_export VALUES('ben-tinker',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',216,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ben Tinker','');
-INSERT INTO ezrss_export VALUES('cleo-byte',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',217,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Cleo Byte','');
-INSERT INTO ezrss_export VALUES('dev-nightly',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',218,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Dev Nightly','');
-INSERT INTO ezrss_export VALUES('eli-orbit',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',219,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Eli Orbit','');
-INSERT INTO ezrss_export VALUES('fay-lantern',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',220,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Fay Lantern','');
-INSERT INTO ezrss_export VALUES('gus-pixel',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',221,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Gus Pixel','');
-INSERT INTO ezrss_export VALUES('ivy-signal',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',222,0,1,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ivy Signal','');
+INSERT INTO ezrss_export VALUES('ada-reader',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',215,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ada Reader','');
+INSERT INTO ezrss_export VALUES('ben-tinker',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',216,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ben Tinker','');
+INSERT INTO ezrss_export VALUES('cleo-byte',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',217,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Cleo Byte','');
+INSERT INTO ezrss_export VALUES('dev-nightly',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',218,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Dev Nightly','');
+INSERT INTO ezrss_export VALUES('eli-orbit',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',219,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Eli Orbit','');
+INSERT INTO ezrss_export VALUES('fay-lantern',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',220,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Fay Lantern','');
+INSERT INTO ezrss_export VALUES('gus-pixel',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',221,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Gus Pixel','');
+INSERT INTO ezrss_export VALUES('ivy-signal',1,1796971391,14,'Feed of User Submitted Content Submitted to slash',222,0,0,1796971681,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Ivy Signal','');
 INSERT INTO ezrss_export VALUES('stories',1,1797044064,14,'The stories of slash, newest first',223,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'slash / stories','');
-INSERT INTO ezrss_export VALUES('kai-terminal',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',224,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Kai Terminal','');
-INSERT INTO ezrss_export VALUES('mira-kernel',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',225,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Mira Kernel','');
-INSERT INTO ezrss_export VALUES('otto-patch',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',226,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Otto Patch','');
-INSERT INTO ezrss_export VALUES('pia-uplink',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',227,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Pia Uplink','');
-INSERT INTO ezrss_export VALUES('rex-compiler',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',228,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Rex Compiler','');
-INSERT INTO ezrss_export VALUES('suki-bitflip',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',229,0,1,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Suki Bitflip','');
+INSERT INTO ezrss_export VALUES('kai-terminal',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',224,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Kai Terminal','');
+INSERT INTO ezrss_export VALUES('mira-kernel',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',225,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Mira Kernel','');
+INSERT INTO ezrss_export VALUES('otto-patch',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',226,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Otto Patch','');
+INSERT INTO ezrss_export VALUES('pia-uplink',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',227,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Pia Uplink','');
+INSERT INTO ezrss_export VALUES('rex-compiler',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',228,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Rex Compiler','');
+INSERT INTO ezrss_export VALUES('suki-bitflip',1,1797044064,14,'Feed of User Submitted Content Submitted to slash',229,0,0,1797044064,14,0,250,'','','ATOM','slashnews',1,'Users / Members / Suki Bitflip','');
 CREATE TABLE ezrss_export_item (
   category varchar(255) DEFAULT NULL,
   class_id INTEGER(11) DEFAULT NULL,
